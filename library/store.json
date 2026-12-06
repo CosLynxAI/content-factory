@@ -1,5 +1,5 @@
 {
- "note": "The library's files that are ours or freely licensed, as the backend serves them (lib/store.js): written by node run.js --store-upload. Everything third-party is a recipe (library/recipes.json).",
+ "note": "The library's files that are ours or freely licensed, as the library release serves them (lib/store.js): written by node run.js --store-upload. Everything third-party is a recipe (library/recipes.json).",
  "files": {
   "models/birefnet-lite.onnx": {
    "bytes": 224005088,
