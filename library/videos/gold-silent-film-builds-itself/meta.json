@@ -1,0 +1,27 @@
+{
+  "title": "Launch film shown being cut by its own product (desk-to-dock match cut, live agent UI, eye flurry)",
+  "source": "x",
+  "url": "https://x.com/Marcos12345rico/status/2067264877463261400",
+  "author": "Marcos Rico Peng (@Marcos12345rico)",
+  "model": "unknown",
+  "engine": "unknown",
+  "formats": [
+    "reel"
+  ],
+  "tags": [
+    "match-cut",
+    "real-ui-capture",
+    "self-referential",
+    "strobe-flurry",
+    "typewriter-captions"
+  ],
+  "score": 5,
+  "role": "bar",
+  "why": "Filmed desk footage tilts down a monitor and match-cuts into a screen capture of its dock. Real chat-agent captures then sort, cut and generate clips in a timeline that holds the reel's own opening shots, and the film ends on a two-frame eye flurry. In the sound, a piano becomes a quickening tonal tick, real key clicks carry the typing, and a riser and thuds fall into silence on the logo.",
+  "video": "video.mp4",
+  "sha256": "7ac6a3f70d146b59e903b720587fd58a2ba49102c1068675c92a1a657be1faf1",
+  "study": {
+    "by": "cli",
+    "heard": true
+  }
+}

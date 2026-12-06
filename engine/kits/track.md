@@ -1,0 +1,11 @@
+# track
+footage kit | scene src/scenes/example-track.ts | plate plates/track.jpg
+MARK (the owner's selection): keep, as it is, into the kit track
+DOES: [takes clip] WORDS STUCK TO A SURFACE IN MOVING PICTURES (loadTrack + drawOnPlane).
+PLATE (a demo on made-up material: a beat draws its own subject): A laptop turning on a turntable; on 'ships' SHIPS TODAY types onto its dark screen and glows there, riding the glass in its perspective as the laptop turns, the screen's reflections kept.
+CALLS: clipped media, type on a surface, moving cut-out, surface track
+PARAMS: { clip: 'media/<frames dir>', track?: 'media/<clip>.<name>' (its track; default the clip's), text: string (the words; '\n' between lines), word?: string (they land on it; default 0.5 s in), mode?: 'screen' (default) | 'multiply' | 'normal', card?: string (a palette role or colour under the words, 'normal' mode; default the accent), matte?: 'media/<clip>.<name>' (what stands in front), focus?: [x, y], zoom?: number, fit?: 'cover' | 'contain' (the whole shot: a wide clip kept whole in a tall frame, the same shot soft and dark round it; default cover when the clip and the frame are both tall or both wide) } The surface's sheet takes its first frame's proportions; the frame is laid out from W and H.
+DIALS (each choice its code takes, its range and default; opts.<call>.<option> is set as params.opts.<call>.<option>, an option its calls share told on the first, set on each): mode: screen|multiply|normal (default screen); zoom (default 1); fit: cover|contain
+RECIPE (the plate's own setting: node run.js kits recipe track [--max]): {"kit":"track","params":{"clip":"media/laptop","track":"media/laptop.screen","text":"Ships\ntoday","word":"ships","mode":"screen"}}
+WITH (a menu, never a mandate; each is a few lines of glue): any kit on the tracked surface: `drawOnPlane(r, out, tex, quad)` takes any layer's texture (a chart, a sticker, a code window, a map) or a whole kit scene's (`Inner`, `targetMedia`); `planeLayer` and `drawPlane` a sheet at the surface's proportions; `trackAt(track, ct, loop)`; a `Matte` drawn after it stands in front; one point ridden instead: `ride` with `loadFollow`
+COST: about 122 ms a frame (a 4 s beat about 15 s)

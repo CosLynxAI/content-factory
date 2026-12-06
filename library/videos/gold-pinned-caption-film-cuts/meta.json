@@ -1,0 +1,28 @@
+{
+  "title": "Pins one caption word as borrowed film cuts beneath it (per-word serif, flash frames, glitch boxes)",
+  "source": "instagram",
+  "url": "https://www.instagram.com/reel/De7GHYYS6CW/",
+  "author": "Hackyard (@the.hackyard)",
+  "model": "unknown",
+  "engine": "unknown",
+  "formats": [
+    "reel"
+  ],
+  "tags": [
+    "per-word-captions",
+    "pinned-type",
+    "borrowed-footage-montage",
+    "flash-frames",
+    "glitch-boxes",
+    "sub-boom-end-card"
+  ],
+  "score": 5,
+  "role": "bar",
+  "why": "A founder-story manifesto told one spoken word at a time. A small glowing serif caption stays pinned at centre while borrowed speeches, feature films, archive and stock hard-cut beneath it, with inverted frames and grey glitch boxes hiding the joins. A soft electronic bed keeps its kicks under the cuts, designed ticks and scratches mark the glitches, and a deep sub boom lands the black logo card.",
+  "video": "video.mp4",
+  "study": {
+    "by": "cli",
+    "heard": true
+  },
+  "sha256": "245ff55f007513d06b82668a55ff1dd73616248d1a8dcbb03eca0d9a96062b0c"
+}

@@ -1,0 +1,26 @@
+{
+  "title": "Documentary parallax from one flat photo (tutorial)",
+  "source": "instagram",
+  "url": "https://www.instagram.com/p/DbvL7jFxG4x/",
+  "author": "Pratham (@prathm_edition)",
+  "model": "hand-made",
+  "engine": "after-effects",
+  "formats": [
+    "reel"
+  ],
+  "tags": [
+    "parallax",
+    "2.5d",
+    "photo",
+    "tutorial",
+    "cutout"
+  ],
+  "score": 5,
+  "role": "bar",
+  "why": "One real photo split into 3+ depth planes (cut-out subject, depth bands, edge-extended fill) moving at distinct speeds, the subject bobbing on its own path while the camera eases down and trucks after it: built in code, never with generated images.",
+  "video": "video.mp4",
+  "study": {
+    "by": "old",
+    "heard": true
+  }
+}

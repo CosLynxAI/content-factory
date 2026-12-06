@@ -1,0 +1,19 @@
+{
+  "title": "Zooming into a CPU",
+  "source": "youtube",
+  "url": "https://www.youtube.com/shorts/Bez-2cvYja0",
+  "author": "Branch Education",
+  "model": "hand-made",
+  "engine": "3d",
+  "formats": [
+    "reel"
+  ],
+  "tags": [
+    "scale",
+    "3d",
+    "hardware"
+  ],
+  "score": 5,
+  "why": "A powers-of-ten dive into an everyday device, each zoom landing on the next part inside the last.",
+  "video": "video.mp4"
+}

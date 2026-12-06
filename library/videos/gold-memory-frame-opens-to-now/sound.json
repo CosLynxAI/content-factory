@@ -1,0 +1,44 @@
+{
+ "v": 1,
+ "seconds": 93.16,
+ "hits": 200,
+ "hitsPerSec": 2.15,
+ "gap": [
+  86.14,
+  93.16
+ ],
+ "onBeat": 0.17,
+ "beatChance": 0.15,
+ "bpm": 87.3,
+ "coverage": null,
+ "designed": null,
+ "builds": {
+  "n": 24,
+  "onCut": 6
+ },
+ "musicEdits": [],
+ "silences": [
+  [
+   32.26,
+   32.51
+  ],
+  [
+   90.09,
+   90.31
+  ],
+  [
+   90.32,
+   90.72
+  ],
+  [
+   90.86,
+   91.41
+  ]
+ ],
+ "voiceShare": 0.78,
+ "master": {
+  "I": -19.1,
+  "TP": -1.7,
+  "LRA": 6.2
+ }
+}

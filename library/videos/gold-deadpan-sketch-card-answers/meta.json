@@ -1,0 +1,26 @@
+{
+  "title": "Funding news as a deadpan two-hander (wrong reason, dry product read, end card answers his question)",
+  "source": "x",
+  "url": "https://x.com/coderabbitai/status/2087525329132814524",
+  "author": "CodeRabbit (@coderabbitai)",
+  "model": "unknown",
+  "engine": "unknown",
+  "formats": [
+    "reel"
+  ],
+  "tags": [
+    "funding-news",
+    "comedy-sketch",
+    "two-hander",
+    "deadpan",
+    "end-card-payoff"
+  ],
+  "score": 5,
+  "role": "bar",
+  "why": "A live-action office sketch carries a funding announcement: an investor backed the company only because its name made him picture a coding rabbit, so his manager reads the real product description flatly while he plays with a desk toy. Locked shot and reverse shot, no music under the scene, and a black end card that answers his last outraged question with the news over the only music hit.",
+  "video": "video.mp4",
+  "study": {
+    "by": "old",
+    "heard": true
+  }
+}

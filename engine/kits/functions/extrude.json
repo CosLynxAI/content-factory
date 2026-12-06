@@ -1,0 +1,119 @@
+{
+  "kit": "extrude",
+  "cards": [
+    "extrude-dof",
+    "extrude"
+  ],
+  "hash": "1gz91gu",
+  "parts": [
+    {
+      "part": "word-in-photo",
+      "move": "reveal",
+      "takes": [
+        "photo",
+        "type"
+      ],
+      "job": "the viewer notices the word is in the place because its subject passes in front of it",
+      "fails": "When the photo has no clear subject to cut out or no visible floor: hold the photo with plain type over it instead.",
+      "code": "engine/src/engine/type3d.ts ExtrudedType | engine/src/engine/media.ts drawMedia | engine/src/engine/media.ts toScreen | kit extrude --alpha",
+      "composes": [
+        "any photo with its lift cut-out",
+        "a cutaway's room as its set",
+        "the place's own name from the line",
+        "a spoken word as its cue"
+      ],
+      "covers": [
+        "extruded type"
+      ],
+      "carry": [
+        "ALPS",
+        "Alps",
+        "Bernina",
+        "the red train",
+        "solid white bevelled letters",
+        "valley floor",
+        "passes in front of its last letters"
+      ],
+      "look": "The word's baseline across the lower middle of the photo, the subject crossing in front of its last letters; letters rise left to right from edge-on, then the word swings."
+    },
+    {
+      "part": "letter-flip",
+      "move": "strike",
+      "takes": [
+        "type",
+        "object"
+      ],
+      "job": "the viewer notices the word is solid because each letter spins round in turn, its depth showing",
+      "fails": "When the word must be read during the spin or has many letters: the flip smears it; hold the word still and cut.",
+      "code": "engine/src/engine/type3d.ts ExtrudedType | engine/src/engine/motion.ts EASE",
+      "composes": [
+        "an extruded word in any stage",
+        "a spoken word as its cue",
+        "a name or mark set in solid letters"
+      ],
+      "covers": [
+        "extruded type"
+      ],
+      "carry": [
+        "turns",
+        "its letters flip over one after another"
+      ],
+      "look": "After the word has settled, its letters spin a full turn one after another left to right on the second cue word."
+    },
+    {
+      "part": "photo-lit",
+      "move": "hold",
+      "takes": [
+        "photo",
+        "object",
+        "type"
+      ],
+      "job": "the viewer notices the thing is really there because its shadow falls as the photo's own do",
+      "fails": "When the photo is flat-lit or shows no floor, the shadow lands nowhere: cut to the photo plain, type laid flat over it.",
+      "code": "engine/src/engine/stage.ts World | engine/src/engine/stage.ts Stage | engine/src/engine/media.ts lumaMap | engine/src/engine/media.ts plateLight | engine/src/engine/media.ts loadGround | HF.world",
+      "composes": [
+        "an extruded word",
+        "a real object's .glb",
+        "any photo with a fitted horizon",
+        "a cut-out standing in front"
+      ],
+      "covers": [
+        "lit set",
+        "3D stage"
+      ],
+      "carry": [
+        "its shadow on the ground",
+        "a real photo of the Bernina pass"
+      ],
+      "look": "Key from the photo's light side about 35 degrees up, shadow thrown sideways along the floor, contact shadow at the letters' feet, the camera creeping in six percent."
+    },
+    {
+      "part": "lens-focus",
+      "move": "hold",
+      "takes": [
+        "object",
+        "type",
+        "drawn"
+      ],
+      "job": "the viewer notices one letter first because the rest soften by their distance from it",
+      "fails": "When every letter must be read, or the thing sits square to camera so nothing blurs: keep it all sharp and hold.",
+      "code": "engine/src/engine/stage.ts DepthOfField | engine/src/engine/stage.ts Stage",
+      "composes": [
+        "any stage's solid objects",
+        "an extruded word turning",
+        "a model's parts at their own depths"
+      ],
+      "covers": [
+        "3D stage"
+      ],
+      "carry": [
+        "brushed metal letters",
+        "seen through a lens",
+        "the first letter sharp",
+        "the Bernina photo"
+      ],
+      "look": "The leftmost letter held sharp, the far letters softening as the word turns away, the last letter most blurred."
+    }
+  ],
+  "not_parts": []
+}

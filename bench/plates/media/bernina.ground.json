@@ -1,0 +1,7 @@
+{
+ "horizon": 1077,
+ "slope": 1.691,
+ "fit": 0.924,
+ "depth": "bernina.depth.png",
+ "how": "the median background depth of each row of the lower 60 %, fitted linear in the row (inverse depth on a level ground); the horizon where it reaches the far end"
+}

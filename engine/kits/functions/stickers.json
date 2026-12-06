@@ -1,0 +1,226 @@
+{
+  "kit": "stickers",
+  "cards": [
+    "sticker-cover",
+    "sticker-photo",
+    "sticker-ride",
+    "sticker-travel",
+    "sticker"
+  ],
+  "hash": "7ejd0n",
+  "parts": [
+    {
+      "part": "slab-sticker",
+      "move": "strike",
+      "takes": [
+        "drawn",
+        "object",
+        "type"
+      ],
+      "job": "the viewer notices the named thing because it pops in on its word and acts that verb once",
+      "fails": "Reads as clip-art when the line names nothing it shows, or every icon gets one preset; hold the real object instead.",
+      "code": "engine/src/engine/graphics/sticker.ts sticker | engine/src/engine/graphics/sticker.ts StickerOpts | engine/src/engine/graphics/sticker.ts Move | engine/src/engine/graphics/sticker.ts stickerRect | engine/src/engine/graphics/sticker.ts stickerPill | engine/src/engine/graphics/sticker.ts stickerEllipse | engine/src/engine/graphics/sticker.ts stickerRing | engine/src/engine/graphics/sticker.ts stickerSpark | engine/src/engine/graphics/sticker.ts stickerText | kit sticker --alpha",
+      "composes": [
+        "a Lucide icon by name",
+        "the line's own glyph or figure",
+        "the film's own drawn path",
+        "its pop or ring borrowed by another kit's part",
+        "any photo or clip under it, its own alpha"
+      ],
+      "covers": [
+        "sticker icons"
+      ],
+      "carry": [
+        "the padlock's shackle swings open and slams",
+        "two coins drop onto the stack",
+        "the bell rings",
+        "the heart beats twice",
+        "the toggle throws and turns green"
+      ],
+      "look": "Six icons in two columns under the mark, all popped in a cascade, then each acting once together and resting."
+    },
+    {
+      "part": "mark-sticker",
+      "move": "strike",
+      "takes": [
+        "drawn"
+      ],
+      "job": "the viewer notices the maker's mark because it is cut out as a thick slab, popping and settling",
+      "fails": "Redrawn or recoloured, the mark lies; where the plain mark is enough, a flat hold on it does better.",
+      "code": "engine/src/engine/graphics/sticker.ts sticker | engine/src/engine/media.ts loadImage | engine/src/engine/media.ts mediaCanvas | kit sticker --alpha",
+      "composes": [
+        "the brand's own PNG or SVG, never redrawn",
+        "a close's line",
+        "any photo or clip under it"
+      ],
+      "covers": [
+        "sticker icons"
+      ],
+      "carry": [
+        "media/stage-mark.png",
+        "the brand's mark die-cut as a sticker pops in and wobbles"
+      ],
+      "look": "The mark alone near the top, centred, popped then wobbled before anything else arrives."
+    },
+    {
+      "part": "sticker-set",
+      "move": "reveal",
+      "takes": [
+        "drawn",
+        "photo",
+        "footage"
+      ],
+      "job": "the viewer notices several named things in turn because each pops in staggered, then acts its own verb",
+      "fails": "Becomes decoration under a line naming none of them; with fewer than three named things, one sticker or a plain hold does better.",
+      "code": "engine/src/engine/graphics/sticker.ts stickerWall | engine/src/engine/graphics/sticker.ts sticker | engine/src/engine/media.ts drawMedia | engine/src/engine/gl.ts Layer2D | kit sticker-photo --alpha",
+      "composes": [
+        "the things a line lists, each its own verb",
+        "a photo or clip under them, their own alpha",
+        "another kit's frame, laid over as an alpha file"
+      ],
+      "covers": [
+        "sticker icons"
+      ],
+      "carry": [
+        "icon wall",
+        "dotted paper",
+        "six icons cascade in from the middle with an overshoot",
+        "media/word-card.jpg",
+        "The same six slab stickers scattered over a real photo with their own alpha"
+      ],
+      "look": "Two columns of three under the mark in portrait; scattered and slightly turned over the photo in the other; cascading from the middle outward."
+    },
+    {
+      "part": "tossed",
+      "move": "carry",
+      "takes": [
+        "drawn",
+        "object"
+      ],
+      "job": "the viewer notices the thing land with weight because it tumbles in on an arc and hops",
+      "fails": "Every sticker tossed at once is noise; on a calm or exact line, a plain pop in place reads better.",
+      "code": "engine/src/engine/motion.ts flight | engine/src/engine/motion.ts EASE | engine/src/engine/graphics/sticker.ts sticker | HF.arc | kit sticker-travel --alpha",
+      "composes": [
+        "any slab sticker",
+        "the brand's mark",
+        "a cut-out picture on the same path",
+        "a keyed path with its nose along its heading"
+      ],
+      "covers": [
+        "sticker icons"
+      ],
+      "carry": [
+        "the brand's die-cut mark thrown up from below on an arc",
+        "tumbling a turn and a half and settling past its mark",
+        "four icons tossed in from both sides",
+        "the paper plane swooping in on a keyed path"
+      ],
+      "look": "Mark rises from lower left to top centre; four icons from both sides into a loose scatter below; the plane last, from upper right."
+    },
+    {
+      "part": "ride-point",
+      "move": "carry",
+      "takes": [
+        "footage",
+        "object"
+      ],
+      "job": "the viewer notices one spot on the moving thing because a sticker lands there and rides it",
+      "fails": "Drifts off and lies when the follow is loose or the point leaves frame; a push-in on the spot, or a callout, does better.",
+      "code": "engine/src/engine/media.ts Footage | engine/src/engine/media.ts loadFollow | engine/src/engine/media.ts followAt | engine/src/engine/media.ts toScreen | engine/src/engine/media.ts ride | engine/src/engine/media.ts rgbUnder | engine/src/engine/graphics/shadow.ts castShadow | engine/src/engine/graphics/sticker.ts sticker | HF.follow",
+      "composes": [
+        "a clip with the lift gate's follow",
+        "the brand's plain mark beside the point, its shadow from the footage",
+        "any icon or glyph sticker",
+        "the spoken word it lands on"
+      ],
+      "covers": [
+        "sticker icons"
+      ],
+      "carry": [
+        "media/laptop",
+        "media/laptop.key",
+        "here",
+        "TrackPoint",
+        "the brand's plain logo pops in above it"
+      ],
+      "look": "A small sticker on one key mid-keyboard, the plain mark up and to the right of it, the object turning on a white sweep."
+    },
+    {
+      "part": "surface-sticker",
+      "move": "carry",
+      "takes": [
+        "footage",
+        "screen",
+        "object"
+      ],
+      "job": "the viewer notices the mark belongs to the surface because it lies in its perspective as it moves",
+      "fails": "Swims and gives itself away on a loose track or a surface turning edge-on; a plain hold on the real thing does better.",
+      "code": "HF.plane | engine/src/engine/graphics/sticker.ts sticker | engine/src/engine/gl.ts Layer2D",
+      "composes": [
+        "a surface tracked in a clip",
+        "a screen or package face in footage",
+        "any slab sticker or the brand's mark"
+      ],
+      "covers": [
+        "sticker icons"
+      ],
+      "carry": [],
+      "look": "No plate: one sticker laid flat on a tracked quad, turning with the surface."
+    },
+    {
+      "part": "lens-whip",
+      "move": "transform",
+      "takes": [
+        "drawn",
+        "photo",
+        "footage"
+      ],
+      "job": "the viewer notices the change of subject because the mark whips across the lens and hides the cut",
+      "fails": "Twice in a film it is a gimmick; between two beats on one subject a plain cut does better.",
+      "code": "engine/src/engine/seams.ts seamInto | engine/src/engine/seams.ts inSeam | engine/src/engine/seams.ts pass | engine/src/engine/gl.ts Layer2D | engine/src/engine/graphics/sticker.ts sticker",
+      "composes": [
+        "the beat before's last frame",
+        "the next beat's own picture under it",
+        "the brand's mark or any slab sticker as the card"
+      ],
+      "covers": [
+        "seam"
+      ],
+      "carry": [
+        "the tower photo",
+        "whipping across the lens, tilted",
+        "hiding the cut from the tower photo to the icon wall",
+        "media/stage-mark.png"
+      ],
+      "look": "A huge tilted, motion-blurred mark crosses from the left over the outgoing photo; the next picture is there as it clears."
+    },
+    {
+      "part": "star-badge",
+      "move": "strike",
+      "takes": [
+        "drawn"
+      ],
+      "job": "the viewer notices a rating or reward because a creased star stamps onto the thing it rates",
+      "fails": "Reads as cheap praise on anything unrated; when the line gives a real score, show the figure plainly instead.",
+      "code": "engine/src/engine/graphics/sticker.ts sticker | engine/src/engine/graphics/sticker.ts StickerOpts",
+      "composes": [
+        "the thing it rates, in footage or a photo",
+        "a figure or glyph sticker beside it",
+        "a tracked point it rides"
+      ],
+      "covers": [
+        "stickerStar"
+      ],
+      "carry": [
+        "a gold slab star sticker pops onto its TrackPoint"
+      ],
+      "look": "A small star on one key, popped and wobbled, staying on the key as the object turns."
+    }
+  ],
+  "not_parts": [
+    {
+      "call": "dot ground",
+      "why": "The demo's stand-in under the stickers, not a move: a beat sets them on its own picture or the film's look."
+    }
+  ]
+}

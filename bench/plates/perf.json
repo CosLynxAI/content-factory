@@ -1,0 +1,295 @@
+[
+ {
+  "id": "perf-flat",
+  "look": "proof",
+  "scene": "example-charts",
+  "medium": "chart",
+  "seconds": 6,
+  "at": [
+   1.2,
+   4.8
+  ],
+  "params": {
+   "source": null,
+   "title": "Compounding saves its best for last",
+   "emphasis": [
+    "last"
+   ],
+   "material": "card",
+   "bars": [
+    {
+     "label": "Year 28",
+     "value": 30,
+     "figure": "$30.0K"
+    },
+    {
+     "label": "Year 32",
+     "value": 35.1,
+     "figure": "$35.1K",
+     "word": "32"
+    },
+    {
+     "label": "Year 36",
+     "value": 41,
+     "figure": "$41.0K",
+     "word": "36"
+    },
+    {
+     "label": "Year 40",
+     "value": 48,
+     "figure": "$48.0K",
+     "word": "forty",
+     "hero": true
+    }
+   ]
+  },
+  "what": "Perf suite (lib/machine.js): solid chart blocks of card stock rising on their words, the hero in the accent past the title (a flat 2D class of picture).",
+  "said": [
+   {
+    "w": "Ten",
+    "at": 0.2,
+    "end": 0.45
+   },
+   {
+    "w": "thousand",
+    "at": 0.45,
+    "end": 0.9
+   },
+   {
+    "w": "at",
+    "at": 0.95,
+    "end": 1.05
+   },
+   {
+    "w": "four",
+    "at": 1.05,
+    "end": 1.35
+   },
+   {
+    "w": "percent.",
+    "at": 1.35,
+    "end": 1.9
+   },
+   {
+    "w": "By",
+    "at": 2,
+    "end": 2.15
+   },
+   {
+    "w": "32,",
+    "at": 2.15,
+    "end": 2.6
+   },
+   {
+    "w": "then",
+    "at": 2.7,
+    "end": 2.85
+   },
+   {
+    "w": "36,",
+    "at": 2.85,
+    "end": 3.35
+   },
+   {
+    "w": "and",
+    "at": 3.45,
+    "end": 3.55
+   },
+   {
+    "w": "forty:",
+    "at": 3.6,
+    "end": 4.1
+   },
+   {
+    "w": "compounding",
+    "at": 4.3,
+    "end": 4.9
+   },
+   {
+    "w": "saves",
+    "at": 4.9,
+    "end": 5.2
+   },
+   {
+    "w": "its",
+    "at": 5.2,
+    "end": 5.3
+   },
+   {
+    "w": "best",
+    "at": 5.3,
+    "end": 5.6
+   },
+   {
+    "w": "for",
+    "at": 5.6,
+    "end": 5.7
+   },
+   {
+    "w": "last.",
+    "at": 5.7,
+    "end": 6
+   }
+  ]
+ },
+ {
+  "id": "perf-lit3d",
+  "look": "proof",
+  "scene": "example-capability-physics",
+  "medium": "3d",
+  "seconds": 5,
+  "at": [
+   1.5,
+   4.2
+  ],
+  "params": {
+   "show": "pour"
+  },
+  "said": [],
+  "what": "Perf suite (lib/machine.js): The physics stage lit in 3D with ambient occlusion: a pour of bodies falling and piling up, the camera on them."
+ },
+ {
+  "id": "perf-dof",
+  "look": "proof",
+  "scene": "example-extrude",
+  "medium": "type",
+  "seconds": 4,
+  "at": [
+   1.2,
+   2.6
+  ],
+  "params": {
+   "word": "ALPS",
+   "finish": "metal",
+   "dof": {
+    "letter": 0,
+    "range": 0.35,
+    "blur": 16
+   },
+   "riseWord": "Alps"
+  },
+  "said": [
+   {
+    "w": "Behind",
+    "at": 0.1,
+    "end": 0.35
+   },
+   {
+    "w": "it,",
+    "at": 0.35,
+    "end": 0.45
+   },
+   {
+    "w": "the",
+    "at": 0.5,
+    "end": 0.6
+   },
+   {
+    "w": "Alps",
+    "at": 0.6,
+    "end": 1
+   },
+   {
+    "w": "and",
+    "at": 3.2,
+    "end": 3.4
+   },
+   {
+    "w": "the",
+    "at": 3.4,
+    "end": 3.5
+   },
+   {
+    "w": "line",
+    "at": 3.5,
+    "end": 3.75
+   }
+  ],
+  "what": "Perf suite (lib/machine.js): The same giant word standing in the Bernina photo in brushed metal letters, seen through a lens: the first letter sharp, the others softenin"
+ },
+ {
+  "id": "perf-trace",
+  "look": "glass",
+  "scene": "example-cutaway",
+  "medium": "3d",
+  "seconds": 2,
+  "at": [
+   0.6,
+   1.4
+  ],
+  "params": {
+   "model": {
+    "file": "media/model-engine.glb",
+    "parts": [
+     {
+      "name": "cylinders",
+      "nodes": [
+       "n18",
+       "n22",
+       "n26",
+       "n30"
+      ],
+      "glass": true
+     },
+     {
+      "name": "piston",
+      "nodes": [
+       "n35"
+      ]
+     },
+     {
+      "name": "connecting rod",
+      "nodes": [
+       "n98",
+       "n102"
+      ]
+     },
+     {
+      "name": "crankshaft",
+      "nodes": [
+       "n91"
+      ],
+      "finish": "steel"
+     }
+    ],
+    "cutWord": "inside",
+    "apart": {
+     "word": "apart",
+     "axis": "x",
+     "gap": 0.12
+    }
+   }
+  },
+  "said": [
+   {
+    "w": "inside",
+    "at": 0.3,
+    "end": 0.6
+   }
+  ],
+  "what": "Perf suite (lib/machine.js): A heavy 3D hero shot: the engine model cut open, its glass cylinders and steel parts lit, the camera moving."
+ },
+ {
+  "id": "perf-hf",
+  "look": "proof",
+  "scene": "example-hyperframes",
+  "medium": "type",
+  "seconds": 4.4,
+  "at": [
+   0.5,
+   2.35,
+   3.5
+  ],
+  "params": {
+   "html": "<!doctype html>\n<html>\n<head>\n<meta charset=\"utf-8\">\n<link rel=\"stylesheet\" href=\"vendor/hfkit.css\">\n<script src=\"vendor/gsap.min.js\"></script>\n<script src=\"vendor/hfkit.js\"></script>\n<style>\n@font-face { font-family: 'Serif Display'; src: url(fonts/NotoSerifDisplay-VF.ttf); font-weight: 100 900; font-stretch: 62.5% 100%; }\n@font-face { font-family: 'Grotesk'; src: url(fonts/SchibstedGrotesk-VF.ttf); font-weight: 400 900; }\n#a { position: absolute; left: 96px; top: 330px; font: 500 54px/1 'HF Sans'; color: var(--fg); }\n#n { position: absolute; left: 84px; top: 410px; font: 800 250px/0.9 'Grotesk'; letter-spacing: -0.03em; color: var(--fg); }\n#n .u { font: 500 80px/1 'HF Sans'; letter-spacing: 0; color: var(--muted); margin-left: 18px; }\n#l1 { position: absolute; left: 96px; top: 760px; font: 600 118px/1 'HF Sans'; letter-spacing: -0.03em; color: var(--fg); }\n#l2 { position: absolute; left: 96px; top: 890px; font-size: 118px; line-height: 1; font-family: 'HF Sans'; letter-spacing: -0.03em; color: var(--hot); }\n</style>\n</head>\n<body>\n<div id=\"root\" data-composition-id=\"main\" data-start=\"0\" data-duration=\"4.6000000000000005\" data-width=\"1080\" data-height=\"1920\">\n  <div class=\"hf-ground paper\"></div>\n  <div id=\"a\">It weighs</div>\n  <div id=\"n\">4,000<span class=\"u\">tonnes</span></div>\n  <div id=\"l1\">less than half</div>\n  <div id=\"l2\">the Eiffel's.</div>\n</div>\n<script>\nconst tl = HF.timeline(4.6000000000000005);\nHF.ghost('#a', { at: 0.2 });\nconst ticks = HF.counter('#n', 4000, { at: 0.45, dur: 1.1 });\nHF.reveal('#l1', { at: 1.9, sheen: 3.0, out: 3.85 });\nHF.reveal('#l2', { at: 2.15, dur: 0.8 });\nHF.axis('#l2', { at: 2.45, dur: 0.9, from: { wght: 900, wdth: 112 }, to: { wght: 250, wdth: 88 } });\nHF.done();\nwindow.__timelines[\"main\"] = tl;\n</script>\n</body>\n</html>\n"
+  },
+  "what": "Perf suite (lib/machine.js): HyperFrames type moves on a paper ground: an accent plate wipes over the figure's slot and 4,000 tonnes steps up on twos under it (the near ",
+  "frames": {
+   "16:9": {
+    "params": {
+     "html": "<!doctype html>\n<html>\n<head>\n<meta charset=\"utf-8\">\n<link rel=\"stylesheet\" href=\"vendor/hfkit.css\">\n<script src=\"vendor/gsap.min.js\"></script>\n<script src=\"vendor/hfkit.js\"></script>\n<style>\n@font-face { font-family: 'Serif Display'; src: url(fonts/NotoSerifDisplay-VF.ttf); font-weight: 100 900; font-stretch: 62.5% 100%; }\n@font-face { font-family: 'Grotesk'; src: url(fonts/SchibstedGrotesk-VF.ttf); font-weight: 400 900; }\n#a { position: absolute; left: 96px; top: 180px; font: 500 54px/1 'HF Sans'; color: var(--fg); }\n#n { position: absolute; left: 84px; top: 250px; font: 800 250px/0.9 'Grotesk'; letter-spacing: -0.03em; color: var(--fg); }\n#n .u { font: 500 80px/1 'HF Sans'; letter-spacing: 0; color: var(--muted); margin-left: 18px; }\n#l1 { position: absolute; left: 96px; top: 540px; font: 600 118px/1 'HF Sans'; letter-spacing: -0.03em; color: var(--fg); }\n#l2 { position: absolute; left: 96px; top: 670px; font-size: 118px; line-height: 1; font-family: 'HF Sans'; letter-spacing: -0.03em; color: var(--hot); }\n</style>\n</head>\n<body>\n<div id=\"root\" data-composition-id=\"main\" data-start=\"0\" data-duration=\"4.6000000000000005\" data-width=\"1080\" data-height=\"1920\">\n  <div class=\"hf-ground paper\"></div>\n  <div id=\"a\">It weighs</div>\n  <div id=\"n\">4,000<span class=\"u\">tonnes</span></div>\n  <div id=\"l1\">less than half</div>\n  <div id=\"l2\">the Eiffel's.</div>\n</div>\n<script>\nconst tl = HF.timeline(4.6000000000000005);\nHF.ghost('#a', { at: 0.2 });\nconst ticks = HF.counter('#n', 4000, { at: 0.45, dur: 1.1 });\nHF.reveal('#l1', { at: 1.9, sheen: 3.0, out: 3.85 });\nHF.reveal('#l2', { at: 2.15, dur: 0.8 });\nHF.axis('#l2', { at: 2.45, dur: 0.9, from: { wght: 900, wdth: 112 }, to: { wght: 250, wdth: 88 } });\nHF.done();\nwindow.__timelines[\"main\"] = tl;\n</script>\n</body>\n</html>\n"
+    }
+   }
+  }
+ }
+]

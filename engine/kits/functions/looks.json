@@ -1,0 +1,341 @@
+{
+  "kit": "looks",
+  "cards": [
+    "looks-crt-chart",
+    "looks-datamosh",
+    "looks-dither",
+    "looks-flash-clip",
+    "looks-flash",
+    "looks-phosphor",
+    "looks-receipt",
+    "looks-tracker-clip",
+    "looks-tracker"
+  ],
+  "hash": "1twfos1",
+  "parts": [
+    {
+      "part": "datamosh",
+      "move": "transform",
+      "takes": [
+        "photo",
+        "footage",
+        "object",
+        "screen"
+      ],
+      "job": "the viewer notices the subject breaking because its blocks drag away while the rest stays clean",
+      "fails": "Even glitch over the whole frame, or no break in the line: hold the clean picture and cut on the word instead.",
+      "code": "engine/src/engine/looks.ts drawLook | engine/src/engine/media.ts loadImage | engine/src/engine/looks.ts lookCheck",
+      "composes": [
+        "the subject's lift cut-out as its mask",
+        "a keyframe word snapping it clean",
+        "another kit's render as material",
+        "a relook seam cutting into it"
+      ],
+      "covers": [
+        "looks"
+      ],
+      "carry": [
+        "media/tower-night.jpg",
+        "media/tower-night.cut.png",
+        "breaks",
+        "a lit tower at dusk",
+        "pale green or magenta",
+        "the sky, the trees and the street stay clean",
+        "[720,560]"
+      ],
+      "look": "Tall subject at full height, block runs smeared leftward off it into open sky, loose blocks floating, lower band untouched; runs lengthen after the word."
+    },
+    {
+      "part": "tracker",
+      "move": "reveal",
+      "takes": [
+        "photo",
+        "footage",
+        "object",
+        "screen",
+        "drawn"
+      ],
+      "job": "the viewer notices what a machine picks out because boxes lock onto its parts in turn",
+      "fails": "Reads as a neat sci-fi HUD, perfect boxes on nothing: a plain push in on the one part named does better.",
+      "code": "engine/src/engine/looks.ts drawLook | engine/src/engine/media.ts loadImage",
+      "composes": [
+        "the subject's cut-out kept brighter",
+        "a map or chart render in its sights",
+        "a clip's flow carrying the boxes",
+        "the beat's own words named by the voice"
+      ],
+      "covers": [
+        "looks"
+      ],
+      "carry": [
+        "media/bernina.jpg",
+        "media/bernina.cut.png",
+        "sees",
+        "a snowfield under its mountain",
+        "the train kept in its colour",
+        "30 imperfect 1 px boxes",
+        "inset crops at 2.2x",
+        "three marks in the accent"
+      ],
+      "look": "Picture darkened, subject band across the middle, boxes clustered on it with hairline links up to the peak, three inset crops below on leaders."
+    },
+    {
+      "part": "flash",
+      "move": "strike",
+      "takes": [
+        "photo",
+        "footage",
+        "person",
+        "object"
+      ],
+      "job": "the viewer notices the subject because it burns to a flat glow while the rest keeps its light",
+      "fails": "A face survives or the whole frame blows out: a plain hard cut to the subject alone does better.",
+      "code": "engine/src/engine/looks.ts drawLook | engine/src/engine/media.ts loadImage",
+      "composes": [
+        "the subject's lift cut-out or clip matte",
+        "a person on camera",
+        "the picture's own grade deepened round it"
+      ],
+      "covers": [
+        "looks"
+      ],
+      "carry": [
+        "media/tower-night.jpg",
+        "media/tower-night.cut.png",
+        "the tower burnt past white into a flat glowing silhouette",
+        "street lamps, trees and sky keep their own light",
+        "\"exposure\":0.6"
+      ],
+      "look": "Burnt spire rising centre-right to the top edge, halo round it, darkened sky filling the rest, lit buildings and walkers along the bottom."
+    },
+    {
+      "part": "receipt",
+      "move": "transform",
+      "takes": [
+        "photo",
+        "object",
+        "person"
+      ],
+      "job": "the viewer notices the subject as a purchase because it prints in thermal dots between a till's lines",
+      "fails": "A small slip sitting in a scene or smooth greys: when nothing is bought, hold the plain photo instead.",
+      "code": "engine/src/engine/looks.ts drawLook | engine/src/engine/looks.ts receiptPaper | engine/src/engine/media.ts loadImage",
+      "composes": [
+        "the beat's own till text: title, items, total, foot",
+        "the subject's cut-out printed alone",
+        "a feed speed matched to the line"
+      ],
+      "covers": [
+        "looks",
+        "receiptPaper"
+      ],
+      "carry": [
+        "media/cheetah.jpg",
+        "media/cheetah.cut.png",
+        "a running cheetah",
+        "[100,520,880,520]",
+        "[600,400]",
+        "a dark table"
+      ],
+      "look": "Slip filling the frame top to bottom: shop header, rule, printed picture, rule, three items, total, asterisks, thanks, barcode; paper rising."
+    },
+    {
+      "part": "crt",
+      "move": "transform",
+      "takes": [
+        "photo",
+        "screen",
+        "drawn",
+        "footage",
+        "type"
+      ],
+      "job": "the viewer notices the picture as a transmitted signal because its own light bends the scan lines",
+      "fails": "Scan lines laid over a tinted photo or so dense the type stops reading: hold the clean chart or picture.",
+      "code": "engine/src/engine/looks.ts drawLook | engine/src/engine/media.ts loadImage",
+      "composes": [
+        "another kit's chart or figure render",
+        "a screen capture",
+        "a pitch set to the type's size"
+      ],
+      "covers": [
+        "looks"
+      ],
+      "carry": [
+        "example-charts",
+        "Training loss fell tenfold",
+        "tenfold",
+        "Step 0",
+        "10k",
+        "20k",
+        "0.88",
+        "0.45",
+        "0.1",
+        "the training-loss chart building itself",
+        "the hero standing in the accent under the scan"
+      ],
+      "look": "Title and large key word at top left, three bars descending left to right below, the last a short stub with its large value above."
+    },
+    {
+      "part": "dither",
+      "move": "transform",
+      "takes": [
+        "photo",
+        "object",
+        "drawn",
+        "footage"
+      ],
+      "job": "the viewer notices the subject as printed matter because every tone collapses into two inks' ordered dots",
+      "fails": "Mid-tones collapse to mush and the subject vanishes: hold the clean photo, its grade alone carrying the pair.",
+      "code": "engine/src/engine/looks.ts drawLook | engine/src/engine/palette.ts parseColour | engine/src/engine/media.ts loadImage",
+      "composes": [
+        "the channel's own ink and paper pair",
+        "a cell size set to the subject's detail",
+        "another kit's render as material"
+      ],
+      "covers": [
+        "looks"
+      ],
+      "carry": [
+        "media/tower-lattice.jpg",
+        "deep green and cream",
+        "a tower's steel lattice seen from below",
+        "an ordered 8x8 Bayer pattern of 3 px cells"
+      ],
+      "look": "Upward view, structure rising from the bottom-left corner to the top, open sky in the top right pale and stippled."
+    },
+    {
+      "part": "phosphor",
+      "move": "hold",
+      "takes": [
+        "photo",
+        "object",
+        "screen",
+        "footage"
+      ],
+      "job": "the viewer notices an old machine's glow because the picture shows through one overdriven tube's dot matrix",
+      "fails": "Dark grey instead of black or the dot matrix smoothed away: hold the plain photo of the machine.",
+      "code": "engine/src/engine/looks.ts drawLook | engine/src/engine/media.ts loadImage",
+      "composes": [
+        "a real machine or screen photo",
+        "a cell size set to the detail",
+        "the picture's own grade lifted into the glow"
+      ],
+      "covers": [
+        "looks"
+      ],
+      "carry": [
+        "media/pet.jpg",
+        "an old computer",
+        "one overdriven magenta on absolute black",
+        "[700,1000]",
+        "\"exposure\":0.8"
+      ],
+      "look": "Machine seen from above at an angle, monitor housing in the top half, keyboard and keypad lower, corners dark."
+    },
+    {
+      "part": "clip",
+      "move": "carry",
+      "takes": [
+        "footage",
+        "person",
+        "object"
+      ],
+      "job": "the viewer notices the effect stays on the moving subject because it follows each frame's cut and motion",
+      "fails": "Matte or flow missing so burn spills or boxes hold still while the clip moves: cut to the clean footage.",
+      "code": "engine/src/engine/media.ts Footage | engine/src/engine/media.ts Matte | engine/src/engine/media.ts loadFlow | engine/src/engine/looks.ts drawLook",
+      "composes": [
+        "any of the seven looks",
+        "the lift gate's clip matte",
+        "the lift gate's --flow motion",
+        "a person speaking on camera"
+      ],
+      "covers": [
+        "Matte.load",
+        "loadFlow",
+        "looks"
+      ],
+      "carry": [
+        "media/talk",
+        "media/laptop",
+        "a speaker on camera",
+        "a laptop turning on its turntable",
+        "the ThinkPad mark",
+        "sees",
+        "\"boxes\":26",
+        "\"exposure\":0.7"
+      ],
+      "look": "Figure waist-up centred, burnt through every frame; or the object turning in frame, boxes locking on one by one then riding its parts."
+    },
+    {
+      "part": "inner-look",
+      "move": "transform",
+      "takes": [
+        "drawn",
+        "type",
+        "screen"
+      ],
+      "job": "the viewer notices another kit's figure as a signal because a look redraws its render live",
+      "fails": "The look buries the figure so its number stops reading: cut to the kit's own clean render.",
+      "code": "engine/src/engine/inner.ts Inner | engine/src/engine/media.ts targetMedia | engine/src/engine/looks.ts drawLook",
+      "composes": [
+        "a chart kit's render",
+        "a map kit's render",
+        "a count or figure kit's render"
+      ],
+      "covers": [
+        "looks"
+      ],
+      "carry": [
+        "example-charts",
+        "Training loss fell tenfold",
+        "tenfold",
+        "Another kit's render as material"
+      ],
+      "look": "The inner kit's own frame redrawn whole by the look, its build playing underneath."
+    },
+    {
+      "part": "look-dissolve",
+      "move": "reveal",
+      "takes": [
+        "photo",
+        "footage",
+        "drawn",
+        "screen"
+      ],
+      "job": "the viewer notices the mechanism taking hold because the look dissolves over the clean picture on its word",
+      "fails": "A slow fade reads as a filter switched on: a hard cut into the look on its word does better.",
+      "code": "engine/src/engine/looks.ts drawLook",
+      "composes": [
+        "the clean picture under it",
+        "another kit's render under it",
+        "the beat's spoken word timing it"
+      ],
+      "covers": [
+        "looks"
+      ],
+      "carry": [],
+      "look": "The clean picture first, the look rising over it in place from its word."
+    },
+    {
+      "part": "slip-words",
+      "move": "hold",
+      "takes": [
+        "type"
+      ],
+      "job": "the viewer notices the words belong to the slip because they sit on its paper beside the print",
+      "fails": "Words overlap the printed picture or leave the slip: set them as the till's own lines instead, or cut.",
+      "code": "engine/src/engine/looks.ts receiptPaper | engine/src/engine/looks.ts drawLook",
+      "composes": [
+        "the beat's own line in a till's mono",
+        "a figure or price beside the print"
+      ],
+      "covers": [
+        "receiptPaper"
+      ],
+      "carry": [
+        "name, address, date, items, total, asterisks, a barcode"
+      ],
+      "look": "Words held inside the slip's two x edges, level with the printed picture."
+    }
+  ],
+  "not_parts": []
+}

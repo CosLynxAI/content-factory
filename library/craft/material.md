@@ -1,0 +1,13 @@
+# Material
+
+Read when a beat's pictures are staged. Each line is about something: a person, an act, a place, an object. That thing, seen, is the shot; the page that proved the line is Prep's homework (tells.md). Rated 3: blurred documents behind words, a headshot card, thumbnails in glowing rounded cards; 8 to 8.5: the thing in motion, people on footage, frames built as a place from real pieces.
+
+1. **Name the thing, then where it is seen.** In notes, name each line's thing and the piece showing it being or doing it. In motion beats still. A number shows what was counted (`library/craft/infographics.md`).
+2. **The swap test.** With an unrelated company as the subject, something in the frame (a crop, scale, edge, place or move) must stop making sense; else it is a template.
+3. **A relation, never a card.** A picture earns its place by a relation in one space: a hand or person with the thing, the thing at human scale or before its place, words in the space of the work, a part enlarged against its whole. Its edge is what it is: the frame's, a hard crop, a screen's own corner, a real matte (`node run.js lift`). Never a picture centred alone on an empty or blurred ground in rounded corners, a rim or a glow.
+4. **The picture is a place:** footage or a full-bleed photo of the thing where it is; with none, a set built of Prep's parts and objects drawn in code, the line's noun as its real object resting on a surface the line belongs on (what it is written on, kept in, traded on), in the film's one light (class `hf-cut`; `--cast-x`, `--cast-y` in look.css). A piece only filling space is cut.
+5. **A person in footage beats a still of them** (`<video class="clip">`); else a cut-out (`lift --box`) on the set, at the scale the line gives them (dwarfed, beside the thing, holding it). The speaker's face is a layer (`media/aroll.mp4`; words behind: `HF.cutout`): full frame, shrunk among the words, or gone for the proof. Their name once, small; never a title over them.
+6. **A page, post or paper shows only when it is itself the news, once a film:** it racks focus (`HF.rack`), its said words near and lit, its chrome hidden, cropped between rows, no false author's name readable; posts from their own markup (`HF.post`). The marker (`HF.mark`) only on such a page's words while said.
+7. **One grade:** real material keeps its own colour under `--grade` (class `hf-mat`); the brand reaches it through the ground, the caption and a mark, never a wash.
+8. **Nothing rests tilted:** a heap turns in flight and settles square.
+9. **Many kinds.** No kind of material leads two beats running. Parts: the kits `matte`, `parts`, `plane`, `track`, `compare`, `props`, `collage` (`node run.js kits`).

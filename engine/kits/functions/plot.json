@@ -1,0 +1,175 @@
+{
+  "kit": "plot",
+  "cards": [
+    "plot"
+  ],
+  "hash": "7kpklc",
+  "parts": [
+    {
+      "part": "pen-curve",
+      "move": "reveal",
+      "takes": [
+        "drawn"
+      ],
+      "job": "the viewer notices the trend arriving as said because a live nib lays each reading in turn",
+      "fails": "With under six readings or one flat value it reads as a slow line; hold the stated figure instead.",
+      "code": "engine/src/scenes/example-plotter.ts ExamplePlotter | HF.draw",
+      "composes": [
+        "a beat's own measured readings in order",
+        "a log axis for values spanning decades",
+        "a spoken word that sets the nib off"
+      ],
+      "covers": [
+        "ink"
+      ],
+      "carry": [
+        "Stuck at 100",
+        "white-hot at the nib",
+        "18,26,35,44,53,61,69,76,83,89,94,98,100,100,100,100,100"
+      ],
+      "look": "Curve starts after the axes stand, grows left to right across the chart until the shot ends, sparks off its growing end."
+    },
+    {
+      "part": "chart-frame",
+      "move": "reveal",
+      "takes": [
+        "drawn",
+        "type"
+      ],
+      "job": "the viewer notices the scale before any value because the axes, ticks and levels shoot out first",
+      "fails": "Over a chart already on screen it doubles the frame; with no readings to follow, a plain stated number holds better.",
+      "code": "engine/src/scenes/example-plotter.ts ExamplePlotter | HF.draw",
+      "composes": [
+        "axis titles with their units",
+        "a short mono run header naming the measurement",
+        "clean ticks fitted to the readings"
+      ],
+      "covers": [
+        "plotter type"
+      ],
+      "carry": [
+        "kettle/temp   run: 1.7 L at 3 kW",
+        "time (s)",
+        "water (°C)",
+        "0-120 °C"
+      ],
+      "look": "Axes from the origin, ticks staggered up the left and along the bottom, dashed levels across, header typed above, x title with arrow at right."
+    },
+    {
+      "part": "curve-rider",
+      "move": "carry",
+      "takes": [
+        "type"
+      ],
+      "job": "the viewer notices the spoken claim tied to the data because each glyph springs up behind the trace",
+      "fails": "Past four words it shrinks or drops words; on a jagged trace it bobs unreadably. Cut to the line set alone instead.",
+      "code": "engine/src/scenes/example-plotter.ts ExamplePlotter | HF.follow",
+      "composes": [
+        "2-4 narrated words",
+        "any drawn trace or path it can sit over or under"
+      ],
+      "covers": [
+        "plotter type"
+      ],
+      "carry": [
+        "Stuck at 100"
+      ],
+      "look": "Heavy words tilted along the curve just over it, appearing left to right behind the growing end."
+    },
+    {
+      "part": "reading-mark",
+      "move": "strike",
+      "takes": [
+        "drawn",
+        "type"
+      ],
+      "job": "the viewer notices one reading singled out because a ring and leader land as the trace reaches it",
+      "fails": "More than two marks crowd the trace and none lands; a crowded chart reads better as a cut to the one value alone.",
+      "code": "engine/src/scenes/example-plotter.ts ExamplePlotter | HF.labels",
+      "composes": [
+        "a reading of any trace",
+        "a short mono figure of at most 24 characters",
+        "the spoken word that times it"
+      ],
+      "covers": [
+        "plotter type"
+      ],
+      "carry": [
+        "boils: 100 °C",
+        "boils"
+      ],
+      "look": "Small ring on the curve point, short leader, mono text set beside it inside the chart."
+    },
+    {
+      "part": "inked-subject",
+      "move": "reveal",
+      "takes": [
+        "drawn",
+        "object"
+      ],
+      "job": "the viewer notices what the numbers measure because its real parts are inked and named one by one",
+      "fails": "With a vague or invented subject, or under five parts, it reads as clip art; cut to a photo of the real thing.",
+      "code": "engine/src/scenes/example-plotter.ts ExamplePlotter | HF.draw | HF.labels",
+      "composes": [
+        "a measured object's 5-12 real parts in true proportion",
+        "one hatched hero part",
+        "names on short leaders"
+      ],
+      "covers": [
+        "ink",
+        "plotter type"
+      ],
+      "carry": [
+        "its water hatched as the hero",
+        "the element, handle and spout named on short leaders",
+        "A kettle's water temperature"
+      ],
+      "look": "Line drawing under the chart, parts inked in turn, names in capitals left and right on leaders."
+    },
+    {
+      "part": "flow-pulses",
+      "move": "carry",
+      "takes": [
+        "drawn"
+      ],
+      "job": "the viewer notices what the mechanism moves because pulses keep running along its path after drawing",
+      "fails": "On a still subject with nothing moving through it the pulses read as decoration; hold the drawing plain.",
+      "code": "engine/src/scenes/example-plotter.ts ExamplePlotter | HF.flow",
+      "composes": [
+        "a path through any drawn mechanism",
+        "a one-word name on its end"
+      ],
+      "covers": [
+        "ink"
+      ],
+      "carry": [
+        "steam",
+        "steam pulsing out of the spout",
+        "[[45,44],[58,50],[74,53],[88,62],[94,74]]"
+      ],
+      "look": "Path drawn in the accent from the hero out of the drawing, arrowhead at its end, labelled beside it, pulses looping."
+    },
+    {
+      "part": "detail-inset",
+      "move": "transform",
+      "takes": [
+        "drawn"
+      ],
+      "job": "the viewer notices the hero part's inside because it is drawn again enlarged inside a ringed detail",
+      "fails": "On a round lone hero or one already large it reads as an empty box; a push in on the drawing does better.",
+      "code": "engine/src/scenes/example-plotter.ts ExamplePlotter",
+      "composes": [
+        "the hero part of any line drawing",
+        "its neighbours' lines cut at the inset's edge"
+      ],
+      "covers": [
+        "ink"
+      ],
+      "carry": [
+        "its water hatched as the hero"
+      ],
+      "look": "Dashed circle round the hero, dashed tie down to a framed enlargement below the drawing, neighbours' lines clipped at the frame."
+    }
+  ],
+  "not_parts": []
+}

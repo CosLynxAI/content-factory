@@ -1,0 +1,220 @@
+/*
+ * hfkit.css: the base of a HyperFrames beat (the gate copies it in as vendor/hfkit.css, beside vendor/hfkit.js): the
+ * root at the film's frame, grounds in this film's palette (the gate writes src/look.ts PALETTE over the :root values
+ * below, and its TYPE over the two faces) and plain type and drawing classes. It has no look of its own: the beat's look
+ * is this film's cast.
+ *
+ * Copyright 2026 HeyGen, Inc. (the HyperFrames recipes this kit adapts); modifications copyright 2026 the factory's authors.
+ * Licensed under the Apache License, Version 2.0 (the "License"); you may not use this file except in compliance with
+ * the License. You may obtain a copy of the License in library/licences/Apache-2.0.txt. Unless required by
+ * applicable law or agreed to in writing, software distributed under the License is distributed on an "AS IS" BASIS,
+ * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the License for the specific language
+ * governing permissions and limitations under the License.
+ */
+/* The kit's two faces: in a film the gate sets 'HF Cond' in its cast's key face and 'HF Sans' in its label face
+   (a Build film's look.css --type-key and --type-label, else src/look.ts TYPE: hfguard.js castOf, kitFor); these files
+   are the plates' look only. Any other face of the cast is set by
+   its family key. */
+@font-face { font-family: 'HF Cond'; src: url(../fonts/Anybody-w620-900.ttf); }
+@font-face { font-family: 'HF Sans'; font-weight: 200 900; font-stretch: 75% 125%; src: url(../fonts/MonaSans-VF.ttf); }
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+html, body { margin: 0; background: transparent; }
+#root { position: relative; width: 1080px; height: 1920px; overflow: hidden; color: var(--fg); font-family: 'HF Sans'; font-weight: 700; }
+
+/* This film's palette (src/look.ts PALETTE: ink, bone, ash, signal), written in by the gate */
+:root { --ink: #0A0A0B; --bone: #D8DCD3; --ash: #999E97; --accent: #FF4D12; }
+/* The grounds: any element (the root, a card wiped in over it) takes one, and its type and lines follow it
+   (set on :root, so a class on #root wins). A class on a .hf-ground alone is its card's too: the words over a
+   paper ground are never left in the ink ground's colours. */
+:root, .ink, :has(> .hf-ground.ink) { --bg: var(--ink); --fg: var(--bone); --muted: var(--ash); }
+.paper, :has(> .hf-ground.paper) { --bg: var(--bone); --fg: var(--ink); --muted: color-mix(in srgb, var(--ink) 60%, var(--bone)); }
+.accent, :has(> .hf-ground.accent) { --bg: var(--accent); --fg: var(--ink); --muted: color-mix(in srgb, var(--ink) 62%, transparent); }
+/* the film's deep ground (staged scenes): the accent near black */
+.deep, :has(> .hf-ground.deep) { --bg: var(--deep); --fg: var(--bone); --muted: color-mix(in srgb, var(--bone) 62%, var(--deep)); }
+/* the faint lines and the two tones of a drawing, mixed from the ground's own type and ground */
+:root, .ink, .paper, .accent, .deep, :has(> .hf-ground) { --faint: color-mix(in srgb, var(--fg) 7%, transparent); --tone: color-mix(in srgb, var(--fg) 14%, var(--bg)); --tone2: color-mix(in srgb, var(--fg) 24%, var(--bg)); }
+/* --hot: the accent as marks on this ground (the ground's type on the accent's own ground), resolved where the ground is set */
+:where(#root), .ink, .paper, .deep, :has(> .hf-ground.ink), :has(> .hf-ground.paper), :has(> .hf-ground.deep) { --hot: var(--accent); }
+.accent, :has(> .hf-ground.accent) { --hot: var(--fg); }
+/* a flat ground; .hf-grid lays graph paper on it and .hf-dots a dot field, for a beat that is a technical sheet */
+.hf-ground { position: absolute; inset: 0; background-color: var(--bg); color: var(--fg); }
+.hf-ground.hf-grid { background-image: linear-gradient(var(--faint) 1.5px, transparent 1.5px), linear-gradient(90deg, var(--faint) 1.5px, transparent 1.5px); background-size: 60px 60px; background-position: -1px -1px; }
+.hf-ground.hf-dots { background-image: radial-gradient(var(--faint) 2px, transparent 2.2px); background-size: 36px 36px; }
+.hf-card { position: absolute; inset: 0; overflow: hidden; }
+
+/* The type, in sentence case: HF Cond for a figure or a headline slam (120 px and up), HF Sans for every label, key and
+   line. A mono voice is for code, a terminal or a device's own readout: the cast's mono, set by the beat itself. */
+.hf-tag { position: absolute; font: 500 32px/1.2 'HF Sans'; color: var(--fg); white-space: nowrap; }
+.hf-note { position: absolute; font: 500 30px/1.35 'HF Sans'; color: var(--muted); }
+.hf-figure { position: absolute; font: 900 260px/0.86 'HF Cond'; letter-spacing: -0.01em; color: var(--fg); white-space: nowrap; font-variant-numeric: tabular-nums; transform-origin: 0 100%; }
+.hf-figure .unit { font-size: 0.42em; color: var(--hot); margin-left: 0.08em; letter-spacing: 0; }
+.hf-head { position: absolute; font: 900 150px/0.9 'HF Cond'; text-transform: uppercase; color: var(--fg); }
+.hf-line { position: absolute; font: 700 44px/1.15 'HF Sans'; color: var(--fg); }
+.hf-key { position: absolute; font: 500 36px/1.2 'HF Sans'; color: var(--fg); white-space: nowrap; }
+.hf-key i { display: inline-block; width: 22px; height: 22px; border-radius: 50%; background: var(--hot); margin-right: 16px; vertical-align: -2px; }
+.hf-key i.bar { border-radius: 0; width: 30px; height: 10px; vertical-align: 6px; }
+
+/* SVG: a part is drawn at three weights (outline, inner part, detail); a label is HF Sans 40 px */
+svg.hf-svg { position: absolute; left: 0; top: 0; overflow: visible; }
+.hf-svg text { font-family: 'HF Sans'; font-weight: 700; font-size: 40px; fill: var(--fg); }
+.hf-svg .o { fill: none; stroke: var(--fg); stroke-width: calc(7px * var(--k, 1)); stroke-linejoin: round; stroke-linecap: round; }
+.hf-svg .p { stroke: var(--fg); stroke-width: calc(3.5px * var(--k, 1)); stroke-linejoin: round; stroke-linecap: round; }
+.hf-svg .d { fill: none; stroke: var(--fg); stroke-width: calc(2.2px * var(--k, 1)); opacity: 0.8; }
+/* a closed detail shape (a bar, a tooth, a rivet) is solid, never a faint outline */
+.hf-svg :is(rect, circle, ellipse, polygon).d:not(.t1, .t2, .ta, .tb) { fill: var(--fg); }
+.hf-svg .hot { stroke: var(--hot); }
+.hf-svg .t1 { fill: var(--tone); } .hf-svg .t2 { fill: var(--tone2); } .hf-svg .ta { fill: var(--hot); } .hf-svg .tb { fill: var(--bg); }
+/* a part's name: an accent dot on the part and a hairline to the name */
+.hf-svg text.hf-label { font-weight: 600; }
+.hf-label-leader { fill: none; stroke: var(--fg); stroke-width: 2; opacity: 0.6; }
+.hf-label-dot { fill: var(--hot); stroke: var(--bg); stroke-width: 4; }
+.hf-label.hot { fill: var(--hot); }
+.hf-label-plate { fill: var(--bg); opacity: 0.9; }
+
+/* bars (HF.bars) */
+.hf-bars { position: absolute; display: flex; align-items: flex-end; }
+.hf-bars .col { position: relative; display: flex; flex-direction: column; align-items: center; justify-content: flex-end; height: 100%; }
+.hf-bars .val { font: 900 92px/1 'HF Cond'; color: var(--fg); font-variant-numeric: tabular-nums; }
+.hf-bars .tag { font: 500 28px/1.2 'HF Sans'; color: var(--muted); margin: 6px 0 14px; text-align: center; }
+.hf-bars .bar { position: relative; width: 100%; background: var(--tone2); transform-origin: 50% 100%; }
+.hf-bars .bar .edge { position: absolute; left: 0; right: 0; top: 0; height: 8px; background: var(--fg); }
+.hf-bars .col.hot .bar .edge { background: var(--fg); }
+.hf-bars .col.hot .bar { background: var(--hot); }
+.hf-bars .lab { font: 700 38px/1.1 'HF Sans'; color: var(--fg); margin-top: 16px; text-align: center; min-height: 44px; }
+
+/* a ring's share in its hole (HF.ring's middle) */
+.hf-ring-mid { position: absolute; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; }
+.hf-ring-mid b { font: 900 160px/0.9 'HF Cond'; color: var(--fg); white-space: nowrap; }
+.hf-ring-mid i { font-style: normal; font-variant-numeric: tabular-nums; }
+.hf-ring-mid .unit { font-size: 0.5em; color: var(--hot); margin-left: 0.04em; }
+.hf-ring-mid small { font: 500 30px/1.3 'HF Sans'; color: var(--muted); margin-top: 14px; }
+
+/* type craft (hfkit.js: HF.split and the moves on it). A split line stays one line; each glyph moves on its own. */
+[data-hf-split] { white-space: nowrap; }
+.hf-g { display: inline-block; white-space: pre; }
+.hf-w { display: inline-block; }
+/* the light sweep over a landed line (HF.reveal sheen): its own words, lit by a band that crosses once */
+.hf-sheen { position: absolute; left: 0; top: 0; white-space: pre; color: transparent; background-size: 300% 100%; background-position: 100% 0; -webkit-background-clip: text; background-clip: text; mix-blend-mode: plus-lighter; pointer-events: none; }
+/* the glyphs' own contour (HF.contour), the word's echoes (HF.echo) and the frame inverted for a hit (HF.swap) */
+.hf-contour { position: absolute; left: 0; top: 0; overflow: visible; pointer-events: none; }
+.hf-contour text { fill: none; stroke-linecap: butt; }
+.hf-echo { position: absolute; left: 50%; top: 50%; white-space: pre; opacity: 0; pointer-events: none; -webkit-text-fill-color: currentColor; }
+.hf-invert { position: absolute; inset: 0; display: none; background: #fff; mix-blend-mode: difference; z-index: 50; pointer-events: none; }
+/* the lockup's bar of light behind the key's lower half (HF.lockup), in the colour the call gives it */
+.hf-lock-bar { position: absolute; left: -0.06em; right: -0.08em; top: 52%; height: 40%; z-index: -1; transform-origin: 0 50%; background: color-mix(in srgb, var(--bar) 86%, white); box-shadow: 0 0 0.12em var(--bar), 0 0 0.45em color-mix(in srgb, var(--bar) 55%, transparent); }
+/* type as a window (HF.window): the picture under the ink, the letters white in it, the ink multiplied */
+.hf-window { position: absolute; inset: 0; isolation: isolate; overflow: hidden; }
+.hf-window > img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+.hf-window-ink { position: absolute; inset: 0; background: var(--ink); mix-blend-mode: multiply; }
+.hf-window-ink > div { position: absolute; inset: 0; transform-origin: 0 0; }
+/* a counter's plate (HF.counter) */
+.hf-count-plate { position: absolute; left: -0.04em; right: -0.04em; top: 0.06em; bottom: 0.02em; transform: scaleX(0); }
+/* a callout on a real capture (HF.callout): the camera in the capture's px, the spotlight, the box, the leader, the label, the cursor */
+.hf-callout-cam { position: absolute; left: 0; top: 0; transform-origin: 0 0; }
+.hf-callout-cam > img { display: block; }
+.hf-callout { position: absolute; inset: 0; pointer-events: none; }
+.hf-callout .spot { position: absolute; }
+.hf-callout .box { position: absolute; overflow: visible; }
+.hf-callout .box rect { stroke: var(--mark); stroke-width: 2; }
+.hf-callout .box path { stroke: var(--mark); stroke-width: 3; stroke-linecap: square; }
+.hf-callout .lead { position: absolute; width: 2px; background: color-mix(in srgb, var(--mark) 80%, transparent); }
+.hf-callout-label { position: absolute; }
+.hf-callout-label .t { font: 500 52px/1.05 'HF Sans'; letter-spacing: -0.02em; color: var(--fg); white-space: nowrap; }
+.hf-callout-label .m { margin-top: 14px; font: 500 30px/1.2 'HF Sans'; color: var(--muted); white-space: nowrap; }
+.hf-callout .cursor { position: absolute; left: 0; top: 0; overflow: visible; transform-origin: 2px 2px; }
+.hf-callout .cursor path { fill: #fff; stroke: #000; stroke-width: 1.6; stroke-linejoin: round; }
+.hf-callout .cursor .ripple { fill: none; stroke: var(--mark); stroke-width: 2; }
+
+/* the launch grammar (HF.type, HF.theater, HF.pointer): a caret, a chip, a shimmering status phrase, the pointer */
+.hf-caret { display: inline-block; width: 0.08em; height: 1.05em; margin-left: 0.04em; vertical-align: -0.16em; background: var(--hot); }
+.hf-chip { display: inline-block; font-weight: inherit; padding: 0 0.32em; border-radius: 0.3em; background: color-mix(in srgb, var(--hot) 22%, transparent); color: var(--hot); }
+.hf-shimmer { background: linear-gradient(100deg, var(--muted) 35%, var(--fg) 50%, var(--muted) 65%) 120% 0 / 250% 100% no-repeat; -webkit-background-clip: text; background-clip: text; color: transparent; }
+.hf-pointer { position: absolute; left: 0; top: 0; z-index: 50; pointer-events: none; transform-origin: 0 0; --ring: var(--hot); }
+.hf-pointer svg { overflow: visible; margin: -6px 0 0 -6px; }
+.hf-pointer path { fill: #fff; stroke: #000; stroke-width: 1.6; stroke-linejoin: round; }
+.hf-pointer .ripple { fill: none; stroke: var(--ring); stroke-width: 2; }
+
+/* the gold shelf's type moves (hfkit.js: HF.highlight, .strike, .roll, .select, .slice, .flood) */
+.hf-hl { position: absolute; z-index: 1; overflow: hidden; pointer-events: none; }
+.hf-hl-ink { position: absolute; white-space: pre; }
+.hf-strike { position: absolute; z-index: 2; transform-origin: 0 50%; pointer-events: none; }
+.hf-strike-label { position: absolute; z-index: 2; white-space: nowrap; line-height: 1; pointer-events: none; }
+.hf-roll { display: inline-block; position: relative; vertical-align: top; }
+.hf-roll-col { position: absolute; left: 0; top: 0; display: flex; flex-direction: column; white-space: pre; }
+.hf-roll-col > span { display: block; }
+.hf-select { position: absolute; left: 0; top: 0; overflow: visible; pointer-events: none; z-index: 5; }
+.hf-select .b { fill: none; stroke: currentColor; }
+.hf-select .h { fill: var(--bg); stroke: currentColor; }
+.hf-select .g { stroke: currentColor; opacity: .75; }
+.hf-band { position: absolute; left: 0; top: 0; width: 100%; height: 100%; white-space: inherit; pointer-events: none; }
+.hf-flood { overflow: hidden; }
+.hf-flood-layer { position: absolute; left: 0; right: 0; top: 0; line-height: 1.3; white-space: pre; }
+
+/* ---- The film's look (hfkit.js THE FILM'S LOOK; take 6's film.css as roles). tokens.css (node run.js brand tokens) sets
+   the roles from the brand; these defaults follow the palette above. No colour of its own: every one is a role or a mix. */
+:root { --ground: var(--ink); --page: var(--bone); --deep: color-mix(in oklab, var(--accent) 24%, var(--ink)); --tint-1: color-mix(in srgb, var(--accent), #fff 35%); --tint-2: color-mix(in srgb, var(--accent), #fff 55%); --tint-3: color-mix(in srgb, var(--accent), #fff 85%); --grade: contrast(1.05) saturate(.92); }
+/* by tone: the lit fill (ink into the pale tints on dark, into deep on paper), its bloom, its drop, the staging, the caption's shadow */
+:root, .ink, .deep, :has(> .hf-ground.ink), :has(> .hf-ground.deep) {
+  --lit: linear-gradient(180deg, var(--fg) 22%, var(--tint-3) 58%, var(--tint-2) 92%); --glow: color-mix(in srgb, var(--tint-2) 42%, transparent); --drop: color-mix(in srgb, var(--ink) 60%, transparent); --contact: color-mix(in srgb, var(--ink) 85%, transparent);
+  --on: 0 0 0 1.5px color-mix(in srgb, var(--fg) 16%, transparent);
+  --cap-shadow: 0 2px 14px color-mix(in srgb, var(--ink) 85%, transparent), 0 0 3px color-mix(in srgb, var(--ink) 90%, transparent); }
+.deep, :has(> .hf-ground.deep) { --on: 0 0 0 1.5px color-mix(in srgb, var(--fg) 14%, transparent), 0 50px 80px -30px color-mix(in srgb, var(--ink) 75%, transparent); }
+.paper, .accent, :has(> .hf-ground.paper), :has(> .hf-ground.accent) {
+  --lit: linear-gradient(180deg, var(--fg) 30%, color-mix(in oklab, var(--deep), var(--accent) 30%) 96%); --glow: transparent; --drop: color-mix(in srgb, var(--ink) 24%, transparent); --contact: color-mix(in srgb, var(--ink) 55%, transparent);
+  --on: 0 1px 2px color-mix(in srgb, var(--ink) 28%, transparent), 0 18px 28px -10px color-mix(in srgb, var(--ink) 30%, transparent), 0 60px 90px -40px color-mix(in srgb, var(--ink) 35%, transparent);
+  --cap-shadow: none; }
+.accent, :has(> .hf-ground.accent) { --lit: linear-gradient(var(--fg), var(--fg)); }
+
+/* a shot (HF.shot): its ground, hidden until its time */
+.hf-shot { position: absolute; inset: 0; overflow: hidden; visibility: hidden; background: var(--bg); color: var(--fg); }
+/* real material: one grade, never washed */
+.hf-mat { filter: var(--grade); }
+img.hf-mat, video.hf-mat { display: block; }
+/* staging a framed capture on its ground: a hairline on dark, contact and cast shadow on paper; never outline and blur together */
+.hf-on { box-shadow: var(--on); overflow: hidden; }
+/* a cut-out resting on its set: a tight contact shadow and a soft cast one, both following its alpha (hf-on's box-shadow
+   would draw its rectangle); every one falls the same way, by the film's --cast-x / --cast-y (look.css). On a wrapper
+   when the piece is clipped (a clip cuts its own shadow off). */
+:root { --cast-x: 14px; --cast-y: 22px; }
+.hf-cut { --cut-shadow: drop-shadow(calc(var(--cast-x) * .12) calc(var(--cast-y) * .12) 3px var(--contact)) drop-shadow(var(--cast-x) var(--cast-y) 22px var(--drop)); filter: var(--cut-shadow); }
+.hf-cut.hf-mat { filter: var(--grade) var(--cut-shadow); }
+
+/* lit type (HF.lit): each word filled on its own line, a same-tint bloom and a soft drop; a dark halo over footage */
+.hf-lit { filter: drop-shadow(0 0 20px var(--glow)) drop-shadow(0 4px 9px var(--drop)); }
+.hf-lw { background-image: var(--lit); -webkit-background-clip: text; background-clip: text; -webkit-text-fill-color: transparent; -webkit-box-decoration-break: clone; box-decoration-break: clone; }
+.hf-lit.hf-shade, .hf-shade .hf-lit { filter: drop-shadow(0 0 26px color-mix(in srgb, var(--ink) 60%, transparent)) drop-shadow(0 4px 10px color-mix(in srgb, var(--ink) 70%, transparent)); }
+/* the marker (HF.mark, a rack's mark): a pale tint wiped under a real page's own words; once down, lit words go flat ink */
+.hf-mk { background-image: linear-gradient(var(--tint-2), var(--tint-2)); background-repeat: no-repeat; background-position: 0 88%; background-size: 0% 78%; border-radius: 4px; box-decoration-break: clone; -webkit-box-decoration-break: clone; }
+.hf-mk.on .hf-lw { background-image: none; -webkit-text-fill-color: var(--ink); }
+
+/* rack focus (HF.rack): the page behind, soft, dim and slow; the said words lifted near, sharp, lit, with their own shadow */
+.hf-rk { position: absolute; inset: 0; }
+.hf-rk-back { position: absolute; inset: 0; z-index: 1; }
+.hf-rk-front { position: absolute; inset: 0; z-index: 3; }
+.hf-rk-under .hf-rk-back { z-index: 0; } .hf-rk-under .hf-rk-front { z-index: 1; }
+.hf-rk-at, .hf-rk-item { position: absolute; }
+.hf-rk-at { filter: var(--grade); }
+.hf-rk-item { transform-origin: 0 50%; }
+.hf-shade .hf-rk-at::before { content: ''; position: absolute; inset: -260px -300px; z-index: -1; background: radial-gradient(closest-side, color-mix(in srgb, var(--ink) 82%, transparent), color-mix(in srgb, var(--ink) 60%, transparent) 55%, transparent); }
+.hf-rk-sheet { position: absolute; }
+.hf-rk-sheet > div, .hf-rk-strip > * { position: absolute; overflow: hidden; }
+.hf-rk-sheet img, .hf-rk-strip img, .hf-rk-hole { position: absolute; display: block; max-width: none; }
+.hf-rk-strip { position: relative; overflow: hidden; isolation: isolate; border-radius: 4px; margin-bottom: 14px; box-shadow: 0 1px 2px color-mix(in srgb, var(--ink) 28%, transparent), 0 18px 30px -10px color-mix(in srgb, var(--ink) 38%, transparent), 0 54px 80px -34px color-mix(in srgb, var(--ink) 42%, transparent); }
+.hf-rk-strip img { mix-blend-mode: multiply; }   /* the marker shows through the page's paper; ink stays ink */
+.hf-rk-mark { left: 0; width: 100%; top: 12%; height: 78%; background: var(--tint-2); transform-origin: 0 50%; }
+/* a dark page: the tint lies over the lifted ink (light glyphs turn to the tint as said; the dark paper stays dark) */
+.hf-rk-dark { box-shadow: none; } .hf-rk-dark img { mix-blend-mode: normal; } .hf-rk-dark .hf-rk-mark { z-index: 2; mix-blend-mode: multiply; background: var(--tint-1); }
+.hf-say { line-height: 1.04; letter-spacing: -.02em; text-wrap: balance; }
+
+/* the one caption (HF.done on a beat of the film): small, in the band, word by word, cleared on cuts, ink on its shot's ground */
+#hf-cap { position: absolute; z-index: 50; font-family: var(--cap-face, 'HF Sans'); font-weight: var(--cap-weight, 700); line-height: 1.12; letter-spacing: -.01em; text-wrap: balance; pointer-events: none; }
+.hf-capline { position: absolute; left: 0; right: 0; bottom: 0; color: var(--fg); text-shadow: var(--cap-shadow); }
+.hf-cw { visibility: hidden; }
+/* the voice's stressed words (timeline `key`): look.css sets them, or they stay the caption's own */
+.hf-cw.key { font-family: var(--cap-key-face, inherit); font-weight: var(--cap-key-weight, inherit); color: var(--cap-key, inherit); font-size: var(--cap-key-size, 1em); }
+/* a racked page has no card (HF.rack): its fill, border and shadow go; a page in a face with no file is set in the cast's text face */
+.hf-rk-page { background: transparent !important; border: 0 !important; box-shadow: none !important; }
+.hf-rk-page a { text-decoration: none !important; }
+.hf-rk-page * { z-index: auto !important; }   /* its parts paint in page order: a picture sunk under its plate (z -1) comes back */
+.hf-rk-face, .hf-rk-face * { font-family: 'HF Sans' !important; }

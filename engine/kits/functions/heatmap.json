@@ -1,0 +1,105 @@
+{
+  "kit": "heatmap",
+  "cards": [
+    "heatmap-password",
+    "heatmap"
+  ],
+  "hash": "7aoc16",
+  "parts": [
+    {
+      "part": "sweep",
+      "move": "reveal",
+      "takes": [
+        "drawn"
+      ],
+      "job": "the viewer notices each row's values arriving because a cursor fills the row the voice names",
+      "fails": "On values the source never measured, or a few numbers one figure says faster: cut to that figure held instead.",
+      "code": "engine/src/engine/graphics/heatmap.ts Heatmap | engine/src/engine/graphics/heatmap.ts HeatmapTick | engine/src/engine/graphics/statement.ts keyWords | engine/src/engine/graphics/cam2d.ts Cam2D | kit heatmap --alpha",
+      "composes": [
+        "the beat's own measured table",
+        "a key naming its source",
+        "a statement title landing on its word",
+        "laid --alpha over a photo or screen"
+      ],
+      "covers": [
+        "heatmap"
+      ],
+      "carry": [
+        "time to try every password by length and character set on a log heatmap",
+        "attention weights over a nine-token sentence as a lower-triangular heatmap",
+        "cursor on sixteen",
+        "cursor on the row of it"
+      ],
+      "look": "Title over a ramp key with ticks; grid below, row labels left, column labels on top or down the diagonal; a boxed row with a pointer at its right end."
+    },
+    {
+      "part": "ring",
+      "move": "compare",
+      "takes": [
+        "drawn"
+      ],
+      "job": "the viewer notices one cell's value because it is ringed as named while every other cell dims",
+      "fails": "Ringing a cell the voice never names, or several at once; when one number is the point, hold that figure alone.",
+      "code": "engine/src/engine/graphics/heatmap.ts Heatmap | HF.draw",
+      "composes": [
+        "any cell of the beat's own matrix",
+        "HF.count on the ringed value",
+        "the swept row it is weighed against"
+      ],
+      "covers": [
+        "heatmap"
+      ],
+      "carry": [
+        "eight characters with symbols ringed",
+        "it to cat ringed"
+      ],
+      "look": "A hand-drawn oval round one cell, its value printed inside; the rest of the grid fades back while the ring holds."
+    },
+    {
+      "part": "frontier",
+      "move": "reveal",
+      "takes": [
+        "drawn"
+      ],
+      "job": "the viewer notices which cells pass the threshold because a border traces where values cross it",
+      "fails": "A threshold the narration never states, or one that splinters the grid into noise; hold the plain matrix with the key's tick instead.",
+      "code": "engine/src/engine/graphics/heatmap.ts Heatmap | engine/src/engine/graphics/heatmap.ts HeatmapTick | HF.draw",
+      "composes": [
+        "a limit stated by the source",
+        "the key's tick at the same value",
+        "a short label riding the border"
+      ],
+      "covers": [
+        "heatmap"
+      ],
+      "carry": [
+        "the one-year frontier drawn round the cells",
+        "every weight past 0.4 boxed"
+      ],
+      "look": "A stroke drawn along cell edges round the passing region, or a box round each scattered passing cell; the matching tick on the key stressed."
+    },
+    {
+      "part": "readout",
+      "move": "transform",
+      "takes": [
+        "drawn"
+      ],
+      "job": "the viewer notices how one row rises and falls because its values are redrawn as bars",
+      "fails": "A short or flat row makes the bars repeat the grid; a plain hold on the swept row reads better.",
+      "code": "engine/src/engine/graphics/heatmap.ts Heatmap | HF.bars",
+      "composes": [
+        "the row the cursor holds",
+        "a threshold line across the bars",
+        "HF.bars for a row from any table"
+      ],
+      "covers": [
+        "heatmap"
+      ],
+      "carry": [
+        "the cursor row as bars under the matrix"
+      ],
+      "look": "Unlabelled bars hanging under the grid, one per column, below the caption band, a dashed line across them at the threshold."
+    }
+  ],
+  "not_parts": []
+}

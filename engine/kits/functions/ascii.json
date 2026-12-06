@@ -1,0 +1,245 @@
+{
+  "kit": "ascii",
+  "cards": [
+    "ascii-field",
+    "ascii-logo",
+    "ascii-relook"
+  ],
+  "hash": "1m3jgqs",
+  "parts": [
+    {
+      "part": "relook",
+      "move": "transform",
+      "takes": [
+        "photo",
+        "object",
+        "person"
+      ],
+      "job": "the viewer notices the subject alone burning as dense glyphs because everything round it drains to faint characters",
+      "fails": "Without a clean cut-out or a strong silhouette the glyphs blur into the scene; hold the plain photo with a push instead.",
+      "code": "engine/src/engine/graphics/ascii.ts AsciiRelook | engine/src/engine/media.ts loadImage | engine/src/engine/media.ts mediaCanvas | engine/src/engine/gl.ts Layer2D",
+      "composes": [
+        "any photo with its lift .cut.png",
+        "a person's or product's cut-out",
+        "a seam's cover between a photo and a drawn beat",
+        "a spoken word timing its drain, trace or flood"
+      ],
+      "covers": [
+        "ascii"
+      ],
+      "carry": [
+        "Tokyo Tower at night framed tall",
+        "drained into characters cell by cell in a wave across the frame",
+        "glowing reds and creams",
+        "the night round it in one dim grey",
+        "a glint crossing it",
+        "its outline traced in the accent along its own contour",
+        "then flooded back into the photo",
+        "\"focus\":[844,540]"
+      ],
+      "look": "Tall subject centred over a dim grey character scene filling the frame; drain wave, glint, contour trace, then flood back to the photo within about five seconds."
+    },
+    {
+      "part": "char-picture",
+      "move": "transform",
+      "takes": [
+        "drawn",
+        "screen",
+        "page",
+        "photo"
+      ],
+      "job": "the viewer notices any picture rebuilt in characters because each cell's glyph density follows its brightness",
+      "fails": "Fine detail, small text or a screen to be read dies in coarse cells; show the real capture plainly and relook only its texture.",
+      "code": "engine/src/engine/graphics/ascii.ts asciiPicture | engine/src/engine/graphics/ascii.ts AsciiGrid | engine/src/engine/gl.ts Layer2D",
+      "composes": [
+        "another kit's Layer2D canvas: a chart, a map, a word",
+        "a Stage plane",
+        "under a Cam2D push",
+        "behind a matte subject",
+        "a seam's cover"
+      ],
+      "covers": [
+        "ascii",
+        "ramp"
+      ],
+      "carry": [],
+      "look": "Any canvas redrawn as a cell grid over its own rect; its ramp blocks, dots, lines or any string."
+    },
+    {
+      "part": "glyph-word",
+      "move": "reveal",
+      "takes": [
+        "type",
+        "drawn"
+      ],
+      "job": "the viewer notices a word or mark built from text because a scan sets edge-matched glyphs in",
+      "fails": "Long lines or thin letters turn to noise at cell size; set one short word large, or cut to the plain type.",
+      "code": "engine/src/engine/graphics/ascii.ts asciiText | engine/src/engine/graphics/ascii.ts asciiPicture | engine/src/engine/graphics/ascii.ts asciiScan | engine/src/engine/graphics/ascii.ts AsciiGrid | engine/src/engine/type.ts F",
+      "composes": [
+        "the brand's own logo PNG",
+        "the line's one key word",
+        "over another kit's layer or a field",
+        "a close lockup's mark"
+      ],
+      "covers": [
+        "ascii"
+      ],
+      "carry": [
+        "SIGNAL set as an ASCII logo",
+        "A logo as characters",
+        "its square mark the hero across the frame in big glowing cells",
+        "its name over it on fine cells",
+        "the logo scanned in in its own four colours and grey",
+        "each cell the glyph matching its edge",
+        "\"word\":\"SIGNAL\""
+      ],
+      "look": "Name on fine cells above, mark across the safe width on big cells, scanned in after the typed line; in field mode the word centred in the upper third."
+    },
+    {
+      "part": "field",
+      "move": "hold",
+      "takes": [
+        "drawn"
+      ],
+      "job": "the viewer notices the frame alive behind words because a looping character field keeps moving while they hold",
+      "fails": "A busy full-frame field fights a word or line meant to land; use a plain still hold with the word alone.",
+      "code": "engine/src/engine/graphics/ascii.ts asciiField | engine/src/engine/graphics/ascii.ts FIELDS | engine/src/engine/graphics/ascii.ts asciiStars | engine/src/engine/graphics/ascii.ts AsciiGrid",
+      "composes": [
+        "a region: a field inside one panel of another kit",
+        "behind any HF type move",
+        "a Stage plane",
+        "a seam's cover"
+      ],
+      "covers": [
+        "ascii",
+        "ramp"
+      ],
+      "carry": [
+        "the frame-filling plasma field",
+        "a storm drawn by its wind",
+        "then the sea",
+        "a thin frame of twinkling stars and sea"
+      ],
+      "look": "Field fills the whole frame with a clear margin knocked out round the word; plasma, storm, then sea, each held about two and a half seconds."
+    },
+    {
+      "part": "dissolve",
+      "move": "transform",
+      "takes": [
+        "drawn",
+        "photo",
+        "type"
+      ],
+      "job": "the viewer notices one picture becoming another because cells flip over in blobs, not as a fade",
+      "fails": "Between two unrelated pictures it reads as a glitchy wipe; a plain cut is cleaner unless both are already characters.",
+      "code": "engine/src/engine/graphics/ascii.ts asciiDissolve | engine/src/engine/graphics/ascii.ts dissolveRanks | engine/src/engine/graphics/ascii.ts AsciiGrid",
+      "composes": [
+        "any two character grids",
+        "a relooked chart into a character word",
+        "a seam's cover between two beats"
+      ],
+      "covers": [
+        "ascii"
+      ],
+      "carry": [
+        "the plasma dissolving cell by cell into a storm drawn by its wind"
+      ],
+      "look": "Whole frame, about 0.8 s, seeded blob ranks of size 6."
+    },
+    {
+      "part": "glint",
+      "move": "hold",
+      "takes": [
+        "type",
+        "drawn"
+      ],
+      "job": "the viewer notices a held word stay alive because a light sweeps across its glyphs",
+      "fails": "A sweep on every hold becomes wallpaper; while the voice reads a held line, keep it still.",
+      "code": "engine/src/engine/graphics/ascii.ts asciiGlint",
+      "composes": [
+        "any character grid",
+        "a relooked subject",
+        "a character word or mark"
+      ],
+      "covers": [
+        "ascii"
+      ],
+      "carry": [
+        "scanned in, glinting"
+      ],
+      "look": "One sweep of about 0.9 s once the scan settles, a second near the end."
+    },
+    {
+      "part": "glitch",
+      "move": "strike",
+      "takes": [
+        "type",
+        "drawn"
+      ],
+      "job": "the viewer notices the hit because the word's cells jump and scramble for a few frames",
+      "fails": "Glitching a word the viewer still has to read loses it; on a calm line cut to it clean.",
+      "code": "engine/src/engine/graphics/ascii.ts asciiGlitch",
+      "composes": [
+        "a character word or mark",
+        "a sound cue's impact",
+        "a seam: glitched out, then cut"
+      ],
+      "covers": [
+        "ascii"
+      ],
+      "carry": [
+        "the word glitching",
+        "two glitch bursts"
+      ],
+      "look": "Bursts of 0.25 to 0.35 s, amounts 0.3 to 0.85, on the mark only, the name never."
+    },
+    {
+      "part": "type-in",
+      "move": "reveal",
+      "takes": [
+        "type",
+        "screen"
+      ],
+      "job": "the viewer notices a line being entered because characters appear behind a blinking cursor at typing pace",
+      "fails": "A long line typed out stalls the beat; past three seconds cut to the finished line, or use HF.type for a real interface.",
+      "code": "engine/src/engine/graphics/ascii.ts asciiTypeIn | engine/src/engine/graphics/ascii.ts AsciiGrid",
+      "composes": [
+        "the subject's own prompt or terminal line",
+        "over any field or relook layer",
+        "timed by typeInSeconds to a spoken word"
+      ],
+      "covers": [
+        "typeInSeconds"
+      ],
+      "carry": [
+        "a command typed in behind a cursor"
+      ],
+      "look": "One line top left above the mark, first glyph accented, 34 characters a second, cursor blinking after."
+    },
+    {
+      "part": "reflect",
+      "move": "hold",
+      "takes": [
+        "drawn",
+        "type",
+        "object"
+      ],
+      "job": "the viewer notices a mark standing on water because its rows mirror below it, rippling row by row",
+      "fails": "With no room below the mark, or over a busy field, it reads as clutter; hold the mark alone.",
+      "code": "engine/src/engine/graphics/ascii.ts asciiReflect | engine/src/engine/graphics/ascii.ts AsciiGrid",
+      "composes": [
+        "a character mark or word",
+        "a relooked object",
+        "a field region under it"
+      ],
+      "covers": [
+        "ascii"
+      ],
+      "carry": [
+        "the mark's reflection rippling on it"
+      ],
+      "look": "Mirror from the mark's base to the frame's bottom at half alpha, each row shifting on a sine."
+    }
+  ],
+  "not_parts": []
+}

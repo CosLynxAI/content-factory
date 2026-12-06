@@ -1,0 +1,62 @@
+{
+  "kit": "constellation",
+  "cards": [
+    "capability-constellation"
+  ],
+  "hash": "1v2dans",
+  "parts": [
+    {
+      "part": "burst-web",
+      "move": "reveal",
+      "takes": [
+        "type"
+      ],
+      "job": "the viewer notices how many things one product joins because each word springs out of one shared centre",
+      "fails": "Under six words, a ranking or sequence, or words each to be read: near cards cover far ones; type the list held instead.",
+      "code": "engine/src/engine/mograph.ts Constellation | engine/src/engine/stage.ts Stage | kit capability-constellation --alpha",
+      "composes": [
+        "the beat's own concept words (6-24)",
+        "a real object's .glb at its centre (HF.world)",
+        "one title line over it",
+        "laid --alpha over footage or a photo",
+        "a spoken word timing the burst"
+      ],
+      "covers": [],
+      "carry": [
+        "boxed labels in 3D round a lit hub",
+        "cards filled with the accent's gradient",
+        "hairline edges and white corner handles",
+        "they burst out of the hub on a spring, near ring first",
+        "everything"
+      ],
+      "look": "A small lit square in the centre; words in boxes burst out on springs, near ring first then its children, tied by hairlines, filling the tall frame above the captions."
+    },
+    {
+      "part": "orbit-depth",
+      "move": "push",
+      "takes": [
+        "object",
+        "drawn",
+        "type"
+      ],
+      "job": "the viewer notices depth between things because near ones sweep past far ones as the camera circles",
+      "fails": "On a flat screen, page or photo the turn bares its edge and blurs words; a slow push or held frame does better.",
+      "code": "engine/src/engine/mograph.ts orbitShots | engine/src/engine/shots.ts Shots | engine/src/engine/stage.ts Stage | HF.world",
+      "composes": [
+        "a real object's .glb (HF.world)",
+        "words or cards set at depths",
+        "a drawn 3D graph or mechanism",
+        "a title line held flat over it"
+      ],
+      "covers": [
+        "3D stage"
+      ],
+      "carry": [
+        "as the camera turns round it",
+        "boxed labels in 3D round a lit hub"
+      ],
+      "look": "The camera circles the centre the whole beat at a narrow lens, easing off early and settling slow, rising a little and pulling back as it turns."
+    }
+  ],
+  "not_parts": []
+}

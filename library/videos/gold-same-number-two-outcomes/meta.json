@@ -1,0 +1,25 @@
+{
+  "title": "Quality over quantity of viewers (same views, two outcomes)",
+  "source": "instagram",
+  "url": "https://www.instagram.com/p/DepuIDpRNjn/",
+  "author": "Evan Thompson (@officialevanthompson)",
+  "model": "unknown",
+  "engine": "unknown",
+  "formats": [
+    "reel"
+  ],
+  "tags": [
+    "data-viz",
+    "product-ui",
+    "explainer",
+    "dark"
+  ],
+  "score": 5,
+  "role": "bar",
+  "why": "Two real reels whose view counters race to the same 80.0k, then flood green and red by outcome; each step is shown where the viewer will act (the real share screen, their own profile grid flooded red, a calendar).",
+  "video": "video.mp4",
+  "study": {
+    "by": "old",
+    "heard": true
+  }
+}

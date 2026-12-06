@@ -1,0 +1,188 @@
+{
+  "kit": "network",
+  "cards": [
+    "network"
+  ],
+  "hash": "18d3ja1",
+  "parts": [
+    {
+      "part": "mesh",
+      "move": "reveal",
+      "takes": [
+        "drawn"
+      ],
+      "job": "the viewer notices which links carry most because every cable is drawn as wide as its capacity",
+      "fails": "Under five nodes, or links with no real capacities, the widths say nothing; a plain labelled diagram held still reads faster.",
+      "code": "engine/src/engine/graphics/network.ts Network | engine/src/engine/graphics/network.ts netMesh | engine/src/engine/graphics/network.ts NetNode | engine/src/engine/graphics/network.ts NetEdge | kit network --alpha",
+      "composes": [
+        "any graph the story's source gives as nodes and edges",
+        "laid over another kit's picture with --alpha",
+        "a spoken word timing its draw-in"
+      ],
+      "covers": [
+        "network"
+      ],
+      "carry": [
+        "A mesh of routers",
+        "mesh of routers",
+        "the off-white page"
+      ],
+      "look": "The graph fills the frame under a two-line title and a row of figures, drawn in from the cut, a slow camera creep over the whole."
+    },
+    {
+      "part": "wave",
+      "move": "reveal",
+      "takes": [
+        "drawn"
+      ],
+      "job": "the viewer notices how far everything sits from one source because each node lights at its step count",
+      "fails": "When distance from one point is not the story the spreading numbers are noise; cut straight to the drawn graph and hold it.",
+      "code": "engine/src/engine/graphics/network.ts Network",
+      "composes": [
+        "any node as the source",
+        "a graph pinned on a map's points",
+        "a spoken word timing its start"
+      ],
+      "covers": [
+        "network"
+      ],
+      "carry": [
+        "a wave of hop counts spreading from the phone",
+        "hop counts",
+        "the phone"
+      ],
+      "look": "Rings pulse out from a low left node, each node's step number typed beside it, the spreading tree drawn hot before the route sets off."
+    },
+    {
+      "part": "route",
+      "move": "carry",
+      "takes": [
+        "drawn"
+      ],
+      "job": "the viewer notices the one path taken because it lights step by step while the rest falls back",
+      "fails": "A route of one or two legs is slower than a held drawing of both ends joined by one line.",
+      "code": "engine/src/engine/graphics/network.ts Network | engine/src/engine/graphics/network.ts NetTrip",
+      "composes": [
+        "a word landing on each stop",
+        "each leg's cost typed beside the node it reaches",
+        "a graph from any kit's nodes and edges",
+        "a rolling figure fed by its readout"
+      ],
+      "covers": [
+        "network"
+      ],
+      "carry": [
+        "the fastest route lit hop by hop to the server",
+        "lit hop by hop",
+        "the server"
+      ],
+      "look": "The route crosses low left to high right, a dot riding each lit leg, costs typed at each landing, the rest of the graph dimming."
+    },
+    {
+      "part": "rolling-figure",
+      "move": "push",
+      "takes": [
+        "type"
+      ],
+      "job": "the viewer notices the running total because it climbs only as the traveller completes each leg",
+      "fails": "If only the final sum matters the climbing figures pull the eye off the path; type the total once on arrival and hold.",
+      "code": "engine/src/engine/graphics/network.ts Network | engine/src/engine/graphics/statement.ts drawFigure | engine/src/engine/graphics/source.ts label | HF.count",
+      "composes": [
+        "any trip's readout: steps taken and summed weight",
+        "a unit of the beat's own",
+        "a moving thing from another kit as what is counted"
+      ],
+      "covers": [
+        "rolling figure"
+      ],
+      "carry": [
+        "hops and latency rolled up above"
+      ],
+      "look": "Two figures side by side under the title, small labels over large numerals, the second accented on arrival."
+    },
+    {
+      "part": "tiers",
+      "move": "reveal",
+      "takes": [
+        "drawn"
+      ],
+      "job": "the viewer notices what feeds what because every link runs down from one tier into the next",
+      "fails": "With one tier or a plain chain the tiers add nothing; a single labelled line of steps held still reads faster.",
+      "code": "engine/src/engine/graphics/network.ts Network | engine/src/engine/graphics/network.ts NetNode | engine/src/engine/graphics/network.ts NetEdge",
+      "composes": [
+        "a model's layers",
+        "an org chart's people as cut-outs on nodes",
+        "a route travelling down through the tiers"
+      ],
+      "covers": [
+        "layout"
+      ],
+      "carry": [],
+      "look": "Rows top to bottom with links between neighbouring rows; no plate draws it."
+    },
+    {
+      "part": "pinned",
+      "move": "reveal",
+      "takes": [
+        "photo",
+        "page"
+      ],
+      "job": "the viewer notices real places linked because each node sits on its own point in the picture",
+      "fails": "When where things are does not matter, pinning cramps the names; let the force arrangement spread the graph, or hold the map plain.",
+      "code": "engine/src/engine/graphics/network.ts Network | engine/src/engine/graphics/network.ts NetNode | kit network --alpha",
+      "composes": [
+        "a map or photo's own points under the nodes",
+        "the graph laid over a still with --alpha",
+        "a route crossing the picture"
+      ],
+      "covers": [
+        "layout"
+      ],
+      "carry": [],
+      "look": "Nodes placed at given points over a picture; no plate draws it."
+    },
+    {
+      "part": "node-stand",
+      "move": "hold",
+      "takes": [
+        "photo",
+        "person",
+        "object"
+      ],
+      "job": "the viewer notices who is most connected because their picture stands on the node with most cables",
+      "fails": "With more than a handful of pictures the nodes crowd and shrink; a plain cut to each one, named, does better.",
+      "code": "engine/src/engine/graphics/network.ts Network",
+      "composes": [
+        "a logo, avatar or cut-out on a node",
+        "a name typed beside a node on a word",
+        "a node's degree sizing its picture"
+      ],
+      "covers": [
+        "network"
+      ],
+      "carry": [],
+      "look": "Pictures stand on node spots with their names beside them; no plate draws it."
+    },
+    {
+      "part": "ride",
+      "move": "carry",
+      "takes": [
+        "drawn"
+      ],
+      "job": "the viewer notices the journey's direction because the camera rides the traveller's spot and heading",
+      "fails": "On a short route the ride is a lurch; a locked hold on the whole graph with the dot moving reads clearer.",
+      "code": "engine/src/engine/graphics/network.ts Network | engine/src/engine/graphics/cam2d.ts Cam2D | engine/src/engine/graphics/cam2d.ts CamKey",
+      "composes": [
+        "a match cut out of the traveller into the next shot",
+        "another kit's element riding the anchor",
+        "words carried along by HF.follow"
+      ],
+      "covers": [
+        "network"
+      ],
+      "carry": [],
+      "look": "The camera follows the moving dot along its route; no plate draws it, the demo only pushes in slightly as the route starts."
+    }
+  ],
+  "not_parts": []
+}

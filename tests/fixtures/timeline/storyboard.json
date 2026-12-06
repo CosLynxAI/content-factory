@@ -1,0 +1,51 @@
+{
+ "tail": 1.71,
+ "scenes": [
+  {
+   "id": "hook",
+   "voiceover": "[brisk, wry] Two weeks before ChatGPT, Meta launched its own AI. Two days later, it was offline.",
+   "beat": "B1"
+  },
+  {
+   "id": "fakes",
+   "voiceover": "It was called Galactica, and it wrote fake research papers that sounded real, so scientists posted them.",
+   "beat": "B2"
+  },
+  {
+   "id": "happy",
+   "voiceover": "Meta's chief AI scientist broke the news, and ended with one word. [deadpan] Happy?",
+   "beat": "B2"
+  },
+  {
+   "id": "jokes",
+   "voiceover": "[brisk] Then ChatGPT made things up too, and people posted those as jokes.",
+   "beat": "B3"
+  },
+  {
+   "id": "gap",
+   "voiceover": "Same mistake. Meta's research chief later said the gap between the expectation and the research was too big.",
+   "beat": "B4",
+   "beatFrom": "Meta's"
+  },
+  {
+   "id": "promise",
+   "voiceover": "The expectation came from the launch post. Summarize papers, solve math.",
+   "beat": "B4"
+  },
+  {
+   "id": "tweet",
+   "voiceover": "Sam Altman's post said, try talking with it.",
+   "beat": "B5"
+  },
+  {
+   "id": "play",
+   "voiceover": "So people played, and to a player, a wrong answer is a screenshot.",
+   "beat": "B5"
+  },
+  {
+   "id": "close",
+   "voiceover": "Four years on, the launch posts say strongest, most intelligent, most capable. [warm, plain] Promise less, and let them play.",
+   "beat": "B6"
+  }
+ ]
+}

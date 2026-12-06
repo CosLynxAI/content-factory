@@ -1,0 +1,146 @@
+{
+  "kit": "device",
+  "cards": [
+    "device"
+  ],
+  "hash": "r0u01y",
+  "parts": [
+    {
+      "part": "held-phone",
+      "move": "hold",
+      "takes": [
+        "drawn",
+        "screen"
+      ],
+      "job": "the viewer notices the app lives in a pocket because a hand grips the phone, thumb ready",
+      "fails": "Reads as clip art when the screen holds a real capture or a desktop page; hold the capture flat instead.",
+      "code": "engine/src/engine/graphics/objects.ts heldPhone | engine/src/engine/graphics/objects.ts Skin | kit device --alpha",
+      "composes": [
+        "any drawn screen in its content slot",
+        "a rebuilt app screen",
+        "a thumb tap on a word",
+        "laid over footage or a set with --alpha"
+      ],
+      "covers": [
+        "everyday objects"
+      ],
+      "carry": [
+        "A hand holds a phone",
+        "the thumb reaches in"
+      ],
+      "look": "Upright phone held in one hand, centred, from the safe top down past the frame's foot; fingers wrap the left edge, thumb at the right."
+    },
+    {
+      "part": "notification-drop",
+      "move": "reveal",
+      "takes": [
+        "screen",
+        "type"
+      ],
+      "job": "the viewer notices the news arriving because a banner drops onto an idle lock screen on its word",
+      "fails": "Fake if the message is invented rather than the app's own wording; hold a real capture of that notification instead.",
+      "code": "engine/src/engine/graphics/screens.ts lockScreen | engine/src/engine/graphics/screens.ts notification",
+      "composes": [
+        "rides inside held-phone's glass",
+        "the app's own alert text",
+        "a sound cue on its drop"
+      ],
+      "covers": [
+        "app screens"
+      ],
+      "carry": [
+        "its lock screen takes a notification",
+        "9:41",
+        "Thursday 30 October",
+        "Markets",
+        "Your watchlist moved: NVDA is up 6.2% in the last hour."
+      ],
+      "look": "Big clock with date above it high on the lock screen, the banner landing just under the clock, torch and camera buttons at the foot."
+    },
+    {
+      "part": "open-from-banner",
+      "move": "transform",
+      "takes": [
+        "screen"
+      ],
+      "job": "the viewer notices one tap takes them in because the app grows out of the banner's box",
+      "fails": "Lost when nothing was tapped or no banner came first; a plain cut to the app screen reads cleaner.",
+      "code": "engine/src/engine/graphics/screens.ts openApp | engine/src/engine/motion.ts EASE",
+      "composes": [
+        "any rebuilt app body it opens onto",
+        "a thumb or HF.pointer tap",
+        "a press cue on the tap"
+      ],
+      "covers": [
+        "app screens"
+      ],
+      "carry": [
+        "the app opens out of the banner"
+      ],
+      "look": "The banner rectangle expands over 0.4 s to fill the glass, the thumb dipping onto it just before and lifting after."
+    },
+    {
+      "part": "app-shell",
+      "move": "hold",
+      "takes": [
+        "screen",
+        "type"
+      ],
+      "job": "the viewer notices which app this is because its own bars and title frame the body",
+      "fails": "Reads as a mock-up if rebuilt from no capture or styled as the kit's own interface; show the real capture instead.",
+      "code": "engine/src/engine/graphics/screens.ts appScreen | engine/src/engine/graphics/screens.ts UiTheme",
+      "composes": [
+        "any drawn body: a list, a tape, a figure",
+        "rides inside held-phone or alone",
+        "light or dark to match the app"
+      ],
+      "covers": [
+        "app screens"
+      ],
+      "carry": [
+        "Markets",
+        "Watchlist"
+      ],
+      "look": "Status bar on top, a small centred nav title, then a large left-set title, the body beneath."
+    },
+    {
+      "part": "ticker-tape",
+      "move": "carry",
+      "takes": [
+        "screen",
+        "type"
+      ],
+      "job": "the viewer notices one figure among many because the tape slides and only it lights up",
+      "fails": "Unreadable when held under two seconds or carrying over eight entries; a held row with one figure marked does better.",
+      "code": "engine/src/engine/graphics/screens.ts tickerTape",
+      "composes": [
+        "any list of names with values and changes",
+        "rides an app body or a strip across a frame",
+        "HF.count on the lit figure"
+      ],
+      "covers": [
+        "app screens"
+      ],
+      "carry": [
+        "looping price tape",
+        "the hero symbol lit",
+        "NVDA",
+        "AAPL",
+        "MSFT",
+        "TSLA",
+        "AMZN"
+      ],
+      "look": "One band near the body's top, entries sliding left without a seam, each symbol, price, arrow and change; the lit one turns accent."
+    }
+  ],
+  "not_parts": [
+    {
+      "call": "useIcons",
+      "why": "A film-wide setting called once in init() matching icon stroke and corner to the UI type; it has no move a beat shows."
+    },
+    {
+      "call": "HF.world",
+      "why": "The route for a real capture on a lit phone's glass, another move's job; this kit draws a rebuilt screen, never a capture."
+    }
+  ]
+}

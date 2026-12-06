@@ -1,0 +1,13 @@
+# letters-flight
+type kit | scene src/scenes/example-letters.ts | plate plates/letters-flight.jpg | motion strip plates/strips/letters-flight.jpg (frames at 0.00, 1.40, 2.40, 3.40, 4.20, 4.90 s, left to right)
+MARK (the owner's selection): merge, with its group, into the kit letters
+DOES: [takes clip, image] LETTERS THAT FLY INTO THEIR NEW WORD (`from`), or THE WORD IS THE WINDOW.
+PLATE (a demo on made-up material: a beat draws its own subject): A stream stepping down as its signal drops, set as key type over the phone's dim print under a handheld drift: 1080p flying into 720p on its cue and 720p into 480p on the next (Remocn's phrase timeline), the p kept, the changed digits landing in the accent; mid-flight the moving digits soft by their speed; over the landed word the one it was, small.
+CALLS: letter flight, clipped media
+PARAMS: { clip?: 'media/<frames dir>', image?: 'media/<file>' (one of them; the flight may have none), from?: string (the word the flight starts from: 1-2 words, '\n' between lines), text: string (the flight: the word it lands on, or a chain of them 'a|b' each a flight on its own cue; the window: 1-2 words), word?: string (the cue the flight, or the window's word, happens on; default the cut), words?: string[] (a chain's cues, one a word of `text`), y?: number (the letters' middle; default 900 for the flight, 960 (the frame's middle) for the window: on 9:16, the same shares of H on another frame), focus?: [x, y] (source px: the part of the picture the letters show; default its centre. Name the picture's telling part, a screen and not the dark keyboard under it), dive?: string (the window only: the word the camera dives through the letters on: they scale 12^p about `into` over 1.6 s, accelerating, the picture's band opening to the whole frame: dive into a portrait or 4K clip), into?: [x, y] (screen px: a point inside the thickest stroke; default the first letter's stem) }
+DIALS (each choice its code takes, its range and default; opts.<call>.<option> is set as params.opts.<call>.<option>, an option its calls share told on the first, set on each): y (default 900)
+RECIPE (the plate's own setting: node run.js kits recipe letters-flight [--max]): {"kit":"letters-flight","params":{"image":"media/word-phone2.jpg","from":"1080p","text":"720p|480p","words":["drops,","again."]}}
+COST: about 272 ms a frame (a 4 s beat about 33 s)
+CLIP (node run.js kit letters-flight): opaque-only: it draws its own ground, so never --alpha
+FAILS / KEEP OFF:
+- Never a bare word; for the stills, one mid-flight (0.35-0.6 s after a cue: the letters in the air, soft, some landed) and one 1.2 s and more after another cue (the new word landed under the one it was).

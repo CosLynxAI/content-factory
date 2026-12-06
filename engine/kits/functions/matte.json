@@ -1,0 +1,223 @@
+{
+  "kit": "matte",
+  "cards": [
+    "matte-integrate",
+    "matte-kit",
+    "matte-lens",
+    "matte-object",
+    "matte"
+  ],
+  "hash": "1wem9k3",
+  "parts": [
+    {
+      "part": "cutout",
+      "move": "carry",
+      "takes": [
+        "footage",
+        "person",
+        "object"
+      ],
+      "job": "the viewer notices the subject itself because it keeps moving while everything round it is gone",
+      "fails": "Reads wrong when the matte chatters or the subject barely moves; a plain cut to the clip itself does better.",
+      "code": "engine/src/engine/media.ts Footage | engine/src/engine/media.ts Matte | engine/src/engine/media.ts drawMedia | engine/src/engine/media.ts toScreen | kit matte --alpha",
+      "composes": [
+        "any kit's layer under it",
+        "a Cam2D push",
+        "a 3D MediaPlane",
+        "a second subject cut --as a name",
+        "any seam"
+      ],
+      "covers": [
+        "moving cut-out",
+        "clipped media"
+      ],
+      "carry": [
+        "media/talk",
+        "media/laptop",
+        "cut out of its white studio as it turns"
+      ],
+      "look": "The clip plays whole at full frame under a slow push; the subject keeps its own framing and View while what surrounds it is replaced."
+    },
+    {
+      "part": "swap",
+      "move": "reveal",
+      "takes": [
+        "footage",
+        "person",
+        "object",
+        "photo"
+      ],
+      "job": "the viewer notices the subject's new world because it opens outward from the body on the word",
+      "fails": "Reads wrong without a spoken word to land on or on a still subject; a straight cut to the new picture does better.",
+      "code": "engine/src/engine/media.ts drawMedia | engine/src/engine/graphics/props.ts paperGround | engine/src/engine/graphics/props.ts paperColour | engine/src/engine/motion.ts EASE | engine/src/engine/media.ts loadImage",
+      "composes": [
+        "a paper sheet",
+        "a colour card",
+        "the clip's own room emptied and darkened",
+        "a photo",
+        "another clip",
+        "any kit's full-frame layer"
+      ],
+      "covers": [
+        "paper collage"
+      ],
+      "carry": [
+        "the blue studio behind her opens from her outward to cream paper",
+        "the ground opens to a card in the accent",
+        "laid on newsprint",
+        "newsprint",
+        "card",
+        "paper"
+      ],
+      "look": "A circle centred on the subject grows over 0.45 s from the body to the frame's corners, feathered, replacing the room with the new sheet."
+    },
+    {
+      "part": "behind",
+      "move": "strike",
+      "takes": [
+        "footage",
+        "person",
+        "object",
+        "type"
+      ],
+      "job": "the viewer notices the word belongs to the subject because the subject keeps moving across it",
+      "fails": "Reads wrong when the body hides most of the word; set the word alone in a hold, then cut to the subject.",
+      "code": "engine/src/engine/type.ts fitSize | engine/src/engine/media.ts Matte | engine/src/engine/media.ts drawMedia | engine/src/engine/motion.ts EASE",
+      "composes": [
+        "a key word",
+        "a chart",
+        "a map",
+        "a card",
+        "a whole 3D Stage through Inner",
+        "cards orbiting behind and in front"
+      ],
+      "covers": [
+        "clipped media"
+      ],
+      "carry": [
+        "THE SPEAKER set huge behind her",
+        "I AM CDC lands huge behind her head",
+        "THIN set huge behind it",
+        "The speaker",
+        "I am CDC",
+        "Thin",
+        "Anywhere"
+      ],
+      "look": "One or two words in capitals, huge, in the upper third under the subject's head, settling in with a small scale-down; the subject drawn over them."
+    },
+    {
+      "part": "rim",
+      "move": "hold",
+      "takes": [
+        "footage",
+        "person",
+        "object",
+        "photo"
+      ],
+      "job": "the viewer notices the subject as a lifted object because a cut edge and shadow detach it",
+      "fails": "Reads wrong on a serious real moment or a subject placed into a photo, where it turns clip-art; hold the plain cut-out.",
+      "code": "engine/src/engine/graphics/shadow.ts castShadow | engine/src/engine/media.ts offEdge | engine/src/engine/media.ts rgbUnder",
+      "composes": [
+        "a paper or card sheet",
+        "another kit's collage pieces",
+        "a cut-out photo",
+        "the cut clip"
+      ],
+      "covers": [
+        "paper collage"
+      ],
+      "carry": [
+        "a die-cut white rim round her like a sticker",
+        "a sticker rim",
+        "a white sticker rim",
+        "no white rim of its studio"
+      ],
+      "look": "A wide white stroke of the outline under the subject with a soft offset shadow, left open where the frame's edge cuts the body."
+    },
+    {
+      "part": "ring",
+      "move": "carry",
+      "takes": [
+        "footage",
+        "person",
+        "object",
+        "drawn"
+      ],
+      "job": "the viewer notices who matters because a hand-drawn line redraws itself round the body as it moves",
+      "fails": "Reads wrong round several subjects or a busy picture, where it is noise; a plain hold on the subject does better.",
+      "code": "engine/src/engine/graphics/ink.ts inkPoly | engine/src/engine/graphics/ink.ts drawInk | engine/src/engine/graphics/ink.ts smoothPts | engine/src/scenes/example-matte.ts offset | engine/src/engine/media.ts offEdge",
+      "composes": [
+        "the cut clip's outline",
+        "a rim",
+        "a path for pointAtLength sending a kit round the body",
+        "a label at the cut's box"
+      ],
+      "covers": [
+        "ink"
+      ],
+      "carry": [
+        "a hand-drawn ring in the accent boiling round her outline as it moves",
+        "a boiling ring round its outline"
+      ],
+      "look": "A marker stroke offset outside the rim, drawn on over 0.7 s after the word, then redrawn on twos with three seeds; open where the frame cuts the body."
+    },
+    {
+      "part": "stand",
+      "move": "transform",
+      "takes": [
+        "footage",
+        "object",
+        "person",
+        "photo"
+      ],
+      "job": "the viewer notices the subject really there because its shadow, light and grain belong to the place",
+      "fails": "Reads wrong when the photo's perspective or light disagrees with the clip's; a hard cut between the two pictures does better.",
+      "code": "engine/src/engine/media.ts loadGround | engine/src/engine/media.ts drawMedia | engine/src/engine/media.ts Plate | engine/src/scenes/example-matte.ts standView",
+      "composes": [
+        "a real photo of a place",
+        "another clip as the place",
+        "a product turning",
+        "the lens part"
+      ],
+      "covers": [
+        "moving cut-out",
+        "clipped media"
+      ],
+      "carry": [
+        "The laptop lifted out of its white studio and standing on the Bernina pass by the fence, turning",
+        "the valley's light wrapped into its edges",
+        "media/bernina-pass.jpg",
+        "[800,1650,340]",
+        "ANYWHERE behind it"
+      ],
+      "look": "The subject small, foot placed on the photo's walkable surface low in frame, its shadow cast away from the light, no rim and no ring."
+    },
+    {
+      "part": "lens",
+      "move": "hold",
+      "takes": [
+        "photo",
+        "object",
+        "person"
+      ],
+      "job": "the viewer notices where to look because the place softens with distance while the subject stays sharp",
+      "fails": "Reads wrong without a real depth map or on a flat picture; a plain hold with the whole picture sharp does better.",
+      "code": "engine/src/engine/media.ts depthAt | engine/src/engine/media.ts loadImage | engine/src/engine/media.ts drawMedia",
+      "composes": [
+        "a photo with its depth map",
+        "a subject standing in it",
+        "a word or label kept sharp"
+      ],
+      "covers": [
+        "moving cut-out"
+      ],
+      "carry": [
+        "the fence beside it sharp, the train, the valley and the peak going soft with distance, the near verge soft",
+        "\"lens\":{\"size\":30}",
+        "the lens held on it"
+      ],
+      "look": "Focus held at the depth of the subject's foot; far and near both blurred by their depth, the subject matched to the sharpness where it stands."
+    }
+  ],
+  "not_parts": []
+}

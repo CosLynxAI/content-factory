@@ -1,0 +1,16 @@
+# light-warp
+light kit | scene src/scenes/example-light.ts | plate plates/light-warp.jpg | motion strip plates/strips/light-warp.jpg (frames at 0.00, 0.50, 1.00, 1.60, 2.20, 2.80 s, left to right)
+MARK (the owner's selection): upgrade, into the kit light
+DOES: [takes albedo, normal] LIGHT AS THE PICTURE (graphics/light.ts, the light kit; graphics/grounds.ts's mesh, horizon and texture grounds; graphics/lightField.ts; the glow pass). (its id sets ground horizon)
+PLATE (a demo on made-up material: a beat draws its own subject): The horizon ground: a glow floor and its lit perspective grid running at the horizon; a starfield cruising toward it jumps to light speed on its word, the stars stretched into streaks with white cores, a lens flare flashing at the vanishing point, the glow pass's anamorphic streak through every light.
+CALLS: (the scene's own)
+PARAMS: { ground: 'horizon' | 'mesh' | 'lit' | 'texture' (required: none is drawn by default), title?: string, line?: string, word?: string (the jump, the sweep or the neon coming on; default 1.6 s in), role?: palette role or CSS (the light's hue, default 'signal'), albedo?: 'media/<file>', normal?: 'media/<file>' (the texture ground's set) }
+DIALS (each choice its code takes, its range and default; opts.<call>.<option> is set as params.opts.<call>.<option>, an option its calls share told on the first, set on each): ground: horizon|mesh|lit|texture; opts.stars.n (default 900); opts.stars.seed (default 7); opts.stars.speed: 0..1 (default 0.12); opts.stars.warp: 0..1 (default 0); opts.stars.tint (default bone); opts.stars.size (default 3)
+RECIPE (the plate's own setting: node run.js kits recipe light-warp [--max]): {"kit":"light-warp","params":{"ground":"horizon","title":"Jump","word":"jump"}}
+OPTIONS (every choice a call takes): stars {n (900), seed, at (the vanishing point), speed, warp 0..1, tint, size (a near star's px)}; Flare {at, t, tint, amt, rays, seed, emit}; GodRays {at, tint, amt, density, floor, emit}; Orb {at, radius, t, tint, rings, tilt, spin, amt, emit}; Sweep {t, t0, dur, rect, mask, angle, width, tint, amt, emit}.
+WITH (a menu, never a mandate; each is a few lines of glue): a flare on a real light in footage, riding it: `flare.render(r, out, {at: toScreen(clip.at(ct), view, followAt(tag, ct)), t})`; a shine across the brand's logo or any drawing: `new Sweep().render(r, out, {t, t0, mask: layer.texture})`; rays through a logo, a window or a footage frame: `GodRays.render(r, src, out, {at})`; anything glowing: `emitInto(r, (g) => ...)` or a `Layer2D` made with `{emission: k}` (a screen, a neon word); an orb on a cel stage or a map place (`Orb.render(r, out, {at, radius, t})`); the warp as the cut: `burn` (seams.ts) flies the `stars` through the swap; tints any palette role (the channel's accent).
+COST: about 42 ms a frame (a 4 s beat about 5 s)
+FAILS / KEEP OFF:
+- Light is the picture only when the subject is light (a lamp, a signal, a laser, stars, a screen); an orb, rays or a sweep behind a word that emits nothing is the tell.
+- Unrelated hues; a mesh as the whole idea; fast drift under words.
+- Synthwave pastiche with no reason; purple-pink neon by default; the grid shimmering (keep step large).

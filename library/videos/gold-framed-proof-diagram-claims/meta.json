@@ -1,0 +1,25 @@
+{
+  "title": "An actor who writes Python (framed proof, a diagram per claim)",
+  "source": "instagram",
+  "url": "https://www.instagram.com/p/DePZYzRzsoh/",
+  "author": "Varun Mayya (@thevarunmayya)",
+  "model": "unknown",
+  "engine": "after-effects",
+  "formats": [
+    "reel"
+  ],
+  "tags": [
+    "diagram",
+    "frame-component",
+    "proof",
+    "music-states"
+  ],
+  "score": 5,
+  "role": "bar",
+  "why": "A famous name plus an unexpected claim, proved within 10 s by the subject's own interview inside a thin frame component; then one black canvas with no cuts adds a diagram element every 0.7-1.5 s, older ones dimmed to 30%, and the music changes state on the turn.",
+  "video": "video.mp4",
+  "study": {
+    "by": "old",
+    "heard": true
+  }
+}

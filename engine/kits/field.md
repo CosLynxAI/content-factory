@@ -1,0 +1,12 @@
+# field
+field kit | scene src/scenes/example-field.ts | plate plates/field.jpg
+MARK (the owner's selection): upgrade, into the kit field
+DOES: [takes no media] ANY QUANTITY OVER A REAL LAYOUT (HEAT, LOAD, SIGNAL) AS A CONTOURED FIELD.
+PLATE (a demo on made-up material: a beat draws its own subject): A chip's floorplan under isotherms every 2 degrees, heat spreading out of the busy core into the accent band; then the probe reading the hottest core with the camera pushed in.
+CALLS: field
+PARAMS: { title?: string (at most 6 words) + titleWord?: string, emphasis?: string[] (title words in the accent), loadWord?: string (the load starts on it), probeWord?: string (the probe lands and the camera pushes in), labelsWord?: string (the isotherms take their values), hotCore?: number (0-3, the busiest performance core; default 2), probeLabel?: string (what the probe names before its reading: 'core 3'), polarity?: 'bone' (default: the paper page) | 'ink' (a black sheet) } The die is the hero: it fills the room under the key down to SAFE.bottom (the safe area's foot, under the captions) (the factory captions the narration in y 1366..1496); only the paper runs on under the band, and every word stays above it. A cut out of it into another medium reads its shapes on screen at the cut through this camera: the hot core `field.anchor(cut, cam)` or the probe's point `field.anchor(cut, cam, { at })` (`at` and `ring` for an iris or a match, `box` for a carry's `from` or a push's window).
+DIALS (each choice its code takes, its range and default; opts.<call>.<option> is set as params.opts.<call>.<option>, an option its calls share told on the first, set on each): hotCore (default 2); polarity: bone|ink
+RECIPE (the plate's own setting: node run.js kits recipe field [--max]): {"kit":"field","params":{"title":"Heat follows the work","emphasis":["Heat"]}}
+ALSO IN THIS MODULE (no plate draws these; each is one call): `densityGrid(points, rect, {cell, bandwidth, per})` (points binned onto a grid over a rect and spread by a gaussian: a density per square, ready as a ContourField's 'grid'); field.isolines(t) (each contour as paths: a word set along one with textAlong, a hot pen run down it with circuitSignal); draw(c, t, {bands: false}) (the lines alone, over a photo or a map)
+COST: about 968 ms a frame (a 4 s beat about 116 s)
+CLIP (node run.js kit field): --alpha draws it on a transparent ground, to lay over other pictures

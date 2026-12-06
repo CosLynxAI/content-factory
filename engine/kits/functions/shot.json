@@ -1,0 +1,147 @@
+{
+  "kit": "shot",
+  "cards": [
+    "shot-grade",
+    "shot-key",
+    "shot"
+  ],
+  "hash": "uxhc8g",
+  "parts": [
+    {
+      "part": "depth",
+      "move": "push",
+      "takes": [
+        "photo"
+      ],
+      "job": "the viewer notices a still photo has depth because near planes travel farther than far ones",
+      "fails": "when the photo has no clear near and far, planes tear at their edges; a slow plain push on the flat photo does better.",
+      "code": "engine/src/engine/graphics/parallax.ts parallaxLayers | engine/src/engine/graphics/parallax.ts parallaxKeys | engine/src/engine/graphics/parallax.ts ParallaxShot | engine/src/engine/graphics/cam2d.ts Cam2D | HF.depth",
+      "composes": [
+        "any photo with its lift gate depth and cut files",
+        "a cut-out subject breathing in its own plane",
+        "type set on one band between the planes",
+        "another kit's element as a flat layer at its depth"
+      ],
+      "covers": [
+        "depth parallax"
+      ],
+      "carry": [
+        "one photo's depth planes stretched apart",
+        "the near ground sliding far faster than the train and the mountains"
+      ],
+      "look": "One landscape photo split into ground, train and mountain bands; the camera drifts so the foreground snow slides past while the peak barely moves."
+    },
+    {
+      "part": "lens",
+      "move": "push",
+      "takes": [
+        "photo"
+      ],
+      "job": "the viewer notices the camera is close and wide because distances stretch and the edges bend",
+      "fails": "on a face or a product whose shape must read true, the bent edges distort it; a normal-lens hold does better.",
+      "code": "engine/src/engine/shot.ts LENS | engine/src/engine/shot.ts lensLayers | kit shot --alpha",
+      "composes": [
+        "any depth-banded photo",
+        "a grade laid over the lensed bands",
+        "a shot size named in a line's SHOT"
+      ],
+      "covers": [
+        "shot"
+      ],
+      "carry": [
+        "The shot on a wide lens",
+        "the camera trucks in close and pushes",
+        "most of it sharp",
+        "the frame's edges bent by the barrel",
+        "a sticker names the lens"
+      ],
+      "look": "Full-bleed vertical landscape, snow foreground filling the lower half, train across the middle, peak above, slight barrel bend at the corners, small label top left."
+    },
+    {
+      "part": "key",
+      "move": "hold",
+      "takes": [
+        "photo",
+        "object"
+      ],
+      "job": "the viewer notices the light's source because one side catches it hard and the far side falls away",
+      "fails": "on a screen or a page whose words must read, the shadow side hides them; an evenly lit hold does better.",
+      "code": "engine/src/engine/shot.ts keyLight | engine/src/engine/media.ts drawMedia | engine/src/engine/media.ts loadImage",
+      "composes": [
+        "any 2D picture of a real thing",
+        "a lit 3D Stage through aimLight",
+        "a cut-out object resting on its set",
+        "another kit's frame as the lit picture"
+      ],
+      "covers": [
+        "shot"
+      ],
+      "carry": [
+        "a hard warm window light from the upper left",
+        "an old computer",
+        "eight to one to a cool fill",
+        "a warm rim on the edges that face the window",
+        "the light drifting as a cloud passes",
+        "a sticker names the light"
+      ],
+      "look": "An object cropped close and filling the frame at an angle, bright on the upper left, falling to shadow toward the lower right, small label top left."
+    },
+    {
+      "part": "grade",
+      "move": "transform",
+      "takes": [
+        "photo",
+        "footage",
+        "screen",
+        "drawn"
+      ],
+      "job": "the viewer notices the story turn because the picture's mood shifts on the spoken word, then returns changed",
+      "fails": "with no turn in the words, the shift reads as a flicker or a fault; one steady grade held through the beat does better.",
+      "code": "engine/src/engine/shot.ts gradeAt | engine/src/engine/shot.ts Act | HF.at",
+      "composes": [
+        "any kit's beat as the graded picture",
+        "real footage under the grade",
+        "a turn word from the narration",
+        "several beats sharing one script"
+      ],
+      "covers": [
+        "shot"
+      ],
+      "carry": [
+        "A colour script across three acts",
+        "cold graphite blue with a blue-cyan split",
+        "sodium amber flooding in on the word that turns it",
+        "then blue again with the amber's warmth kept in the highlights",
+        "each turn eased over half a second",
+        "a sticker names the script",
+        "turns"
+      ],
+      "look": "The same landscape frame held whole; three timed acts change its whole cast while the framing stays put, small label top left."
+    },
+    {
+      "part": "tag",
+      "move": "strike",
+      "takes": [
+        "type"
+      ],
+      "job": "the viewer notices the name of what they see because a small label lands as it is said",
+      "fails": "when the picture already names itself or the caption says it, the label doubles the word; the plain shot without it does better.",
+      "code": "engine/src/engine/graphics/statement.ts typeTag | engine/src/engine/gl.ts Layer2D",
+      "composes": [
+        "any shot or kit frame under it",
+        "a spoken word to land on",
+        "a part or term named once in the beat"
+      ],
+      "covers": [
+        "type tag"
+      ],
+      "carry": [
+        "a sticker names the script",
+        "a sticker names the light",
+        "a sticker names the lens"
+      ],
+      "look": "A small rounded pill sticker in monospace type, upper left inside the safe area, above the picture, landing half a second in."
+    }
+  ],
+  "not_parts": []
+}

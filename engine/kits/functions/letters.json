@@ -1,0 +1,124 @@
+{
+  "kit": "letters",
+  "cards": [
+    "letters-flight",
+    "letters"
+  ],
+  "hash": "180v02f",
+  "parts": [
+    {
+      "part": "letter-flight",
+      "move": "transform",
+      "takes": [
+        "type",
+        "footage",
+        "photo"
+      ],
+      "job": "the viewer notices which characters changed because kept letters stay put while the changed ones fly and land",
+      "fails": "Reads as a gimmick when the words share no letters or mark no real change; a plain cut to the new word does better.",
+      "code": "engine/src/engine/graphics/statement.ts glyphFlight | engine/src/engine/graphics/statement.ts fitStatement | engine/src/scenes/example-letters.ts flight | engine/src/engine/graphics/cam2d.ts Cam2D | HF.handoff",
+      "composes": [
+        "a reading, price or value changing mid-action",
+        "an acronym unpacked or a typo corrected",
+        "a chain of flights, one per spoken cue word",
+        "a clip or photo of the subject kept faint behind it"
+      ],
+      "covers": [
+        "letter flight"
+      ],
+      "carry": [
+        "1080p",
+        "720p|480p",
+        "drops,",
+        "again.",
+        "media/word-phone2.jpg",
+        "Remocn's phrase timeline",
+        "the phone's dim print",
+        "a handheld drift"
+      ],
+      "look": "One big numeral word centred low-middle, changed digits flying in blurred and landing tinted, kept letters fixed; a second flight on the next cue."
+    },
+    {
+      "part": "was-word",
+      "move": "compare",
+      "takes": [
+        "type"
+      ],
+      "job": "the viewer notices how far the value moved because the old one lingers small while its replacement lands",
+      "fails": "Clutters a two-line word or a change the voice already names twice; hold the new word alone instead.",
+      "code": "engine/src/scenes/example-letters.ts map | engine/src/engine/legible.ts markCanvas",
+      "composes": [
+        "any word-to-word flight",
+        "a struck-through word's replacement",
+        "a counted figure after it settles"
+      ],
+      "covers": [
+        "letter flight"
+      ],
+      "carry": [
+        "over the landed word the one it was, small",
+        "1080p",
+        "720p"
+      ],
+      "look": "Small spaced-out previous word with a thin rule beneath, fading up above the big landed word once each flight begins."
+    },
+    {
+      "part": "word-window",
+      "move": "reveal",
+      "takes": [
+        "type",
+        "footage",
+        "photo",
+        "screen"
+      ],
+      "job": "the viewer notices the word is made of its subject because the picture plays only inside its letters",
+      "fails": "Reads as a stencil when the picture's telling part misses the letters or the word runs long; hold the picture full frame instead.",
+      "code": "HF.window | engine/src/scenes/example-letters.ts letters | engine/src/engine/media.ts drawMedia | engine/src/engine/media.ts lumaMap",
+      "composes": [
+        "a clip or photo of the subject, aimed at its telling part",
+        "one or two key words the voice says",
+        "a slow drift across the picture inside",
+        "a dive through the letters"
+      ],
+      "covers": [
+        "clipped media"
+      ],
+      "carry": [
+        "Steel",
+        "media/tower-lattice.jpg",
+        "the tower's red lattice",
+        "\"focus\":[540,520]",
+        "weight 900"
+      ],
+      "look": "One tall condensed word edge to edge across the middle, the photo graded inside the letters, the same photo blurred and drained around them."
+    },
+    {
+      "part": "window-dive",
+      "move": "push",
+      "takes": [
+        "footage",
+        "photo",
+        "screen",
+        "type"
+      ],
+      "job": "the viewer notices the word open onto its subject because the camera flies through a letter",
+      "fails": "Lands on mush when the source is low-resolution or the stroke dived into is thin; a plain cut to the full picture does better.",
+      "code": "HF.window | engine/src/scenes/example-letters.ts dive | engine/src/engine/media.ts drawMedia",
+      "composes": [
+        "the window's word",
+        "a portrait or 4K clip it opens into",
+        "a next shot that starts on that picture"
+      ],
+      "covers": [
+        "clipped media"
+      ],
+      "carry": [
+        "\"dive\":\"inside\"",
+        "then the camera diving through the letters",
+        "media/tower-lattice.jpg"
+      ],
+      "look": "The landed word scales up accelerating about the first letter's stem until the picture inside fills the frame."
+    }
+  ],
+  "not_parts": []
+}

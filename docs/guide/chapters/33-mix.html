@@ -1,0 +1,128 @@
+<section class="unit chapter" id="mix" data-num="13" data-part="C" data-title="Captions, safe zones, the mix" data-sub="Where words may sit, captions from word timings, and levels that hold on a phone">
+<header class="ch-head">
+  <span class="num">Chapter 13</span>
+  <h1>Captions, safe zones, the mix</h1>
+  <p class="lede">The platform lays its own interface over your reel, and a phone speaker plays it back. Both punish a careless finish. This chapter shows you how to keep the words readable and the voice clear.</p>
+</header>
+
+<h2>The safe zones</h2>
+<div class="fig-side">
+<figure class="fig" style="margin:0">
+<svg viewBox="0 0 270 480" role="img" aria-label="A 9 by 16 frame showing the zones the platform covers, the safe area and the profile grid crop">
+  <rect x="0" y="0" width="270" height="480" rx="6" fill="#1C1C1C"/>
+  <rect x="0" y="0" width="270" height="67" rx="6" fill="#3F3F46" opacity="0.85"/>
+  <rect x="0" y="312" width="270" height="168" rx="6" fill="#3F3F46" opacity="0.85"/>
+  <rect x="232" y="230" width="38" height="200" fill="#52525B" opacity="0.9"/>
+  <rect x="16" y="67" width="238" height="245" fill="none" stroke="#A855F7" stroke-width="2" stroke-dasharray="6 4"/>
+  <rect x="0" y="60" width="270" height="360" fill="none" stroke="#C4B5FD" stroke-width="1" stroke-dasharray="2 4"/>
+  <rect x="30" y="270" width="200" height="34" rx="5" fill="#0A0A0A" opacity="0.75"/>
+  <g font-family="Mono" font-size="8.5" fill="#FAFAFA">
+    <text x="10" y="38">TOP 14%: PROFILE, AUDIO</text>
+    <text x="10" y="350">BOTTOM 35%: CAPTION, BUTTONS</text>
+    <text x="236" y="250" font-size="7">BTNS</text>
+    <text x="24" y="86" fill="#C4B5FD">SAFE: KEY WORDS HERE</text>
+    <text x="40" y="291" fill="#E5E5E5">captions sit here</text>
+    <text x="150" y="414" fill="#C4B5FD" font-size="7">3:4 GRID CROP</text>
+  </g>
+</svg>
+</figure>
+<div>
+  <p>A reel is 1080 by 1920 at 30 frames a second. Meta's published guidance for 9:16 placements says to keep text and key content out of the <b>top 14%</b> (about 270 px), the <b>bottom 35%</b> (about 670 px) and <b>6% of each side</b> (about 65 px). TikTok and YouTube Shorts put their buttons in much the same places, with a column of buttons down the right edge.</p>
+  <ul>
+    <li><b>Key words</b> go inside x 65 to 1015, y 270 to 1250. Lower down, keep them clear of the right-hand button column.</li>
+    <li><b>Captions</b> go at the bottom of that area, just above the platform's own caption.</li>
+    <li><b>The picture</b> still fills the whole frame, edge to edge. Only the words and the thing that must be seen stay in the safe area.</li>
+    <li><b>The cover</b> is shown on your profile as a 3:4 crop of the middle (1080 by 1440). Keep the claim inside it.</li>
+  </ul>
+  <p class="small">Make a transparent PNG of these zones and lay it over every preview. Then check one real upload on a phone before you trust it.</p>
+</div>
+</div>
+
+<h2>Captions</h2>
+<p>Most viewers watch muted, so a narrated reel always carries its narration as captions. Show a clause at a time and break lines the way a subtitler does. Use a plain face on a soft translucent box low in the frame.</p>
+<ul>
+  <li><b>Put one clause in each cue,</b> two lines at most, about 32 to 40 characters a line. Break at punctuation or between phrases, never between an article and its noun.</li>
+  <li><b>Skip word-by-word karaoke.</b> Words lighting up one at a time fight the key words for the eye, and the viewer reads neither.</li>
+  <li><b>Keep captions and key words apart.</b> The key words are the picture's type. The captions carry the voice.</li>
+</ul>
+<p>Make them from the word timings (chapter 11):</p>
+<pre><span class="c">// make-srt.mjs  ·  node make-srt.mjs words.json &gt; captions.srt</span>
+import { readFileSync } from "node:fs";
+const words = JSON.parse(readFileSync(process.argv[2], "utf8"));
+const cues = [];
+let cue = [];
+for (const w of words) {
+  if (cue.length &amp;&amp; [...cue, w].map((x) =&gt; x.word).join(" ").length &gt; 38) { cues.push(cue); cue = []; }
+  cue.push(w);
+  if (/[.,;:?!]$/.test(w.word)) { cues.push(cue); cue = []; }   <span class="c">// a clause ends</span>
+}
+if (cue.length) cues.push(cue);
+const ts = (s) =&gt; new Date(s * 1000).toISOString().slice(11, 23).replace(".", ",");
+console.log(cues.map((c, i) =&gt;
+  `${i + 1}\n${ts(c[0].start)} --&gt; ${ts(c.at(-1).end)}\n${c.map((x) =&gt; x.word).join(" ")}\n`).join("\n"));</pre>
+<p>Then read the file once against the script. A correct take can still give a wrong caption when the transcription misspells a name or a number.</p>
+
+<h2>The mix</h2>
+<figure class="fig">
+<svg viewBox="0 0 600 170" role="img" aria-label="Voice and music levels across a reel: the music ducks under the voice and drops out just before the payoff">
+  <g stroke="#262626" stroke-width="1"><line x1="40" y1="20" x2="580" y2="20"/><line x1="40" y1="60" x2="580" y2="60"/><line x1="40" y1="100" x2="580" y2="100"/><line x1="40" y1="140" x2="580" y2="140"/></g>
+  <path d="M40 50 L70 50 L80 92 L240 92 L250 64 L268 64 L278 92 L430 92 L440 136 L452 136 L456 36 L478 92 L545 92 L560 60 L580 60" fill="none" stroke="#A855F7" stroke-width="3" stroke-linejoin="round"/>
+  <g fill="#C4B5FD"><rect x="80" y="54" width="160" height="10" rx="3"/><rect x="278" y="54" width="152" height="10" rx="3"/><rect x="484" y="54" width="56" height="10" rx="3"/></g>
+  <g font-family="Mono" font-size="8.5" fill="#A3A3A3">
+    <text x="0" y="24">0 dB</text><text x="0" y="104">-12</text>
+    <text x="82" y="48" fill="#C4B5FD">VOICE</text>
+    <text x="96" y="86" fill="#A855F7">MUSIC DUCKED</text>
+    <text x="244" y="58">GAP: UP</text>
+    <text x="398" y="158">DROP OUT, THEN THE PAYOFF HITS</text>
+  </g>
+</svg>
+</figure>
+<table>
+  <tr><th style="width:44mm">Part</th><th>Target</th></tr>
+  <tr><td>The voice</td><td>Always the clearest thing, at least 6 dB above the music wherever it speaks. Use a rumble cut, a de-esser and gentle compression (chapter 11).</td></tr>
+  <tr><td>Music under the voice</td><td>Duck it about 7 to 12 dB while the voice speaks (more for a track with any vocals). Let it rise again in pauses longer than about half a second. A small EQ dip around 2 to 4 kHz in the music gives speech room.</td></tr>
+  <tr><td>The low end</td><td>Put a high-pass on music and effects around 35 Hz. A phone cannot play anything lower, and it only eats the limiter's headroom.</td></tr>
+  <tr><td>Before the payoff</td><td>Pull the music right down for a fraction of a second just before the payoff's hit, so the payoff lands after a breath and is the loudest moment of the reel.</td></tr>
+  <tr><td>Loudness</td><td>About -14 LUFS integrated, with the true peak no higher than -1 dBTP. Platforms turn louder files down, and a quieter one sounds weak beside its neighbours.</td></tr>
+  <tr><td>The end</td><td>Cut about a second and a half after the last word, so the loop comes round cleanly.</td></tr>
+</table>
+
+<h3>The mix in ffmpeg</h3>
+<div class="avoid">
+<p>Duck the music under the voice and mix the two. Treat it as a starting point and tune by ear. It is written for a POSIX shell (on Windows, Git Bash):</p>
+<pre>ffmpeg -i voice.wav -i music.wav -filter_complex "[1:a]highpass=f=35[m];
+  [0:a]asplit=2[v][key];
+  [m][key]sidechaincompress=threshold=0.03:ratio=6:attack=20:release=350[duck];
+  [v][duck]amix=inputs=2:duration=first:normalize=0[out]" -map "[out]" -ar 48000 mix.wav</pre>
+</div>
+<div class="avoid">
+<p>Then master to -14 LUFS in two passes. The first measures. The second applies what it measured:</p>
+<pre>ffmpeg -i mix.wav -af loudnorm=I=-14:TP=-1.5:LRA=11:print_format=json -f null -
+<span class="c"># copy input_i, input_tp, input_lra and input_thresh from its output into M:</span>
+M="measured_I=-19.6:measured_TP=-3.1:measured_LRA=6.2:measured_thresh=-30.1"
+ffmpeg -i mix.wav -af "loudnorm=I=-14:TP=-1.5:LRA=11:$M:linear=true" -ar 48000 master.wav</pre>
+</div>
+<p>Check the result. <code>ffmpeg -i master.wav -af ebur128=peak=true -f null -</code> prints the integrated loudness and the true peak at the end.</p>
+
+<h3>Measure what you hear</h3>
+<ul>
+  <li><b>Does the voice clear the music?</b> Export the voice and the ducked music separately and compare their loudness over each spoken stretch (ffmpeg's <code>ebur128</code> on each, or ask Claude to write a short script with <code>astats</code>). Wherever they are under 6 dB apart, duck harder there.</li>
+  <li><b>Does the payoff land?</b> The loudest moment of the reel should be the payoff, and the moment just before it should be clearly quieter.</li>
+  <li><b>Listen on a phone speaker</b> and on cheap earbuds as well as on headphones. Most of your audience hears it on those.</li>
+</ul>
+
+<div class="ending">
+<div class="limits">
+  <span class="label">Where it breaks by hand</span>
+  <ul>
+    <li><b>Sound levels go wrong without you noticing.</b> A mix that sounds fine on your headphones can bury the voice on a phone speaker. You rarely check both every time.</li>
+    <li><b>Every script change re-times everything.</b> That means the captions, the ducking, the drop and the payoff's hit.</li>
+    <li><b>Captions collide with the interface</b> in ways you only see after uploading.</li>
+  </ul>
+</div>
+<div class="cf">
+  <span class="label">How Content Factory handles this</span>
+  <p>It mixes every reel to about -14 LUFS. The music is ducked under the voice, the lows are cut and the music is pulled down just before the payoff. Then it measures the mix. It checks that the voice clears the music everywhere and that the loudest moment lands on the payoff. Captions are built from the word timings and placed clear of the platform's interface. If a mix loses the captions or the narration, the reel is held and does not post.</p>
+</div>
+</div>
+</section>

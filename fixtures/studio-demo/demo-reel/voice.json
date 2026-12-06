@@ -1,0 +1,7 @@
+{
+  "provider": "openrouter",
+  "model": "elevenlabs/eleven-v4",
+  "voice": "chris",
+  "seconds": 38.1,
+  "script": "Who tells your phone the clocks changed? UK clocks go back an hour at 2am on Sunday 25 October. Your phone reads a shared list of the world's time zone rules, and a new edition goes out to your phone whenever those rules change. [deadpan] Your oven has no list like that, so it just waits for you. Sunday morning: trust your phone, fix the oven."
+}

@@ -1,0 +1,248 @@
+{
+  "kit": "cutaway",
+  "cards": [
+    "cutaway-model-engine",
+    "cutaway-model-gearbox",
+    "cutaway-model-heart",
+    "cutaway"
+  ],
+  "hash": "50n7dc",
+  "parts": [
+    {
+      "part": "section",
+      "move": "reveal",
+      "takes": [
+        "object"
+      ],
+      "job": "the viewer notices what sits inside the thing because one cut bares each held part in place",
+      "fails": "A thing whose inside carries no part the line names reads as a sliced slab; hold the whole model turning instead.",
+      "code": "engine/src/engine/model.ts CutModel | engine/src/engine/realModel.ts loadModel",
+      "composes": [
+        "a real .glb of the beat's own subject",
+        "built parts inside an outside-only shell",
+        "a travelling or notched cut (keys)"
+      ],
+      "covers": [
+        "real 3D model"
+      ],
+      "carry": [
+        "cut through its middle",
+        "each cut face capped solid in its part's colour",
+        "the section baring the drum and the wound cable"
+      ],
+      "look": "Section plane leaning back toward the camera through the model's middle; front half gone, capped bands facing the viewer, held parts whole in their bores."
+    },
+    {
+      "part": "glass-shell",
+      "move": "reveal",
+      "takes": [
+        "object"
+      ],
+      "job": "the viewer notices the working parts through their housing because the shell turns clear while they stay solid",
+      "fails": "An opaque real casing ghosted reads as an x-ray toy; cut it on the section, or hold the closed object.",
+      "code": "engine/src/engine/model.ts CutModel | engine/src/engine/realModel.ts loadModel",
+      "composes": [
+        "any real model's shell (rest: 'glass')",
+        "a part ghosted on its spoken word",
+        "the section through what is left"
+      ],
+      "covers": [
+        "real 3D model"
+      ],
+      "carry": [
+        "its cylinders clear glass",
+        "its frame clear glass",
+        "its drum under a clear guard",
+        "the rest of the winch turns to clear glass round it"
+      ],
+      "look": "Housing drawn as a clear shell with hairline edges round solid inner works; in the close-up the assembly round the focus part turns clear."
+    },
+    {
+      "part": "exploded",
+      "move": "transform",
+      "takes": [
+        "object"
+      ],
+      "job": "the viewer notices how the thing is assembled because its parts slide apart along one axis in groups",
+      "fails": "A thing of one part or fused mesh drifts apart into rubble; cut to the section, or hold it assembled and named.",
+      "code": "engine/src/engine/model.ts CutModel | engine/src/engine/realModel.ts loadModel",
+      "composes": [
+        "a real model's own node groups (its assembly)",
+        "only the named parts (apart.parts)",
+        "tags riding each part as it slides"
+      ],
+      "covers": [
+        "real 3D model"
+      ],
+      "carry": [
+        "the assembly sliding apart along its length in its maker's groups",
+        "the gear stages sliding apart up the shafts",
+        "the ratchet, pawl and crank sliding apart along the shaft"
+      ],
+      "look": "Groups spaced along the model's long axis, laid diagonal across the frame, gaps opening on one word and then holding."
+    },
+    {
+      "part": "part-tags",
+      "move": "hold",
+      "takes": [
+        "object"
+      ],
+      "job": "the viewer notices what each working part is called because its name sits on a leader onto it",
+      "fails": "More than four names, or names for parts the voice never says, read as a parts diagram; hold the untagged render instead.",
+      "code": "engine/src/engine/model.ts CutModel | engine/src/engine/realModel.ts loadModel",
+      "composes": [
+        "a real model's own node names",
+        "parts sliding apart",
+        "the focus part's tag first"
+      ],
+      "covers": [
+        "real 3D model"
+      ],
+      "carry": [
+        "the parts named on black tags",
+        "the muscle and the great vessels named on their own surfaces"
+      ],
+      "look": "At most four tags off their parts, each a pointer ending in a dot on its part; the focus tag accented, the rest plain."
+    },
+    {
+      "part": "force-arrow",
+      "move": "push",
+      "takes": [
+        "object"
+      ],
+      "job": "the viewer notices which part acts and which way because an arrow drives into it as it moves",
+      "fails": "With no single force or flow in the line, the arrow points at nothing; hold the named part still instead.",
+      "code": "engine/src/engine/model.ts CutModel",
+      "composes": [
+        "a part's move or spin on its word",
+        "a turn arrow round a spinning part",
+        "faint copies at the part's earlier poses"
+      ],
+      "covers": [
+        "3D stage"
+      ],
+      "carry": [
+        "a broad red arrow from the grip to the drum",
+        "the pawl dropping into the ratchet as the hook lifts",
+        "the piston pushing the rod",
+        "the pinion driving the output gear"
+      ],
+      "look": "Thick arrow from the driving part running or curving into the driven one in the wide view, parts apart; the driven part caught mid-move with ghost copies behind."
+    },
+    {
+      "part": "measured-close",
+      "move": "push",
+      "takes": [
+        "object"
+      ],
+      "job": "the viewer notices one part's true size because the camera closes on it while a dimension spans it",
+      "fails": "A plain slab, or a size only in model units, gives a hollow close; cut to a still wide view with the part named.",
+      "code": "engine/src/engine/model.ts CutModel",
+      "composes": [
+        "a spinning or moving focus part",
+        "a small turn arrow in the close",
+        "the clear shell round the focus"
+      ],
+      "covers": [
+        "3D stage"
+      ],
+      "carry": [
+        "then in on the piston, measured",
+        "then in on the output gear, measured",
+        "then the camera closes on the wall",
+        "then the camera in on the ratchet, measured",
+        "the heart measured beside it"
+      ],
+      "look": "Camera dives from the wide assembly to the focus part at about 60% of frame width; a dimension line beside it, its size in a block clear of the tag."
+    },
+    {
+      "part": "stack-brace",
+      "move": "compare",
+      "takes": [
+        "object"
+      ],
+      "job": "the viewer notices how many layers there are because a brace counts them in order beside the stack",
+      "fails": "When the line is not about layers, a brace over loose parts counts nothing; measure one part instead.",
+      "code": "engine/src/engine/model.ts CutModel",
+      "composes": [
+        "stages slid apart up a shaft",
+        "repeated copies (cells, plates, windings)",
+        "a count as its label"
+      ],
+      "covers": [
+        "3D stage"
+      ],
+      "carry": [
+        "a brace naming the stages"
+      ],
+      "look": "A brace standing beside the stacked parts in the wide view, each layer named on its tick, or its label alone at its point."
+    },
+    {
+      "part": "studio-render",
+      "move": "hold",
+      "takes": [
+        "object"
+      ],
+      "job": "the viewer notices the thing as a real object because it stands lit with its own soft shadow",
+      "fails": "A thing the viewer already knows by sight gains nothing from a render; cut to its photo or footage instead.",
+      "code": "engine/src/engine/stage.ts Stage | engine/src/engine/model.ts CutModel | engine/src/engine/realModel.ts loadModel",
+      "composes": [
+        "a real .glb loaded whole",
+        "a slow camera push",
+        "a small title card over the render"
+      ],
+      "covers": [
+        "3D stage",
+        "real 3D model"
+      ],
+      "carry": [
+        "in a pale studio cove",
+        "smooth metal and satin parts under a soft key",
+        "in the studio cove"
+      ],
+      "look": "Object diagonal in a seamless cove, key from one upper side, soft cast shadow falling behind; a small title card above it."
+    },
+    {
+      "part": "over-picture",
+      "move": "carry",
+      "takes": [
+        "object",
+        "drawn"
+      ],
+      "job": "the viewer notices what the thing acts on because it stands opened over that picture",
+      "fails": "A busy picture under it fights the tags and section; hold the object alone, then cut to the picture.",
+      "code": "engine/src/engine/inner.ts Inner | engine/src/engine/model.ts CutModel",
+      "composes": [
+        "another kit's own picture (under: 'example-<name>')",
+        "a field it heats or its own drawing",
+        "the object's shadows, tags and arrow over it"
+      ],
+      "covers": [
+        "3D stage"
+      ],
+      "carry": [],
+      "look": "Another kit's frame fills the back; the opened object, its shadows, glass, tags and arrow drawn over it with no cove."
+    },
+    {
+      "part": "alpha-element",
+      "move": "carry",
+      "takes": [
+        "object"
+      ],
+      "job": "the viewer notices the opened thing among the beat's own material because it rides there as one picture",
+      "fails": "Dropped onto material with its own light and angle, it floats as a sticker; cut to the cove render alone instead.",
+      "code": "kit cutaway --alpha | engine/src/engine/stage.ts Stage",
+      "composes": [
+        "footage or a photo behind it",
+        "a seam or a media plane",
+        "type from any kit beside it"
+      ],
+      "covers": [
+        "3D stage"
+      ],
+      "carry": [],
+      "look": "The cutaway render as one transparent element placed into a host frame, the host's own content round and behind it."
+    }
+  ],
+  "not_parts": []
+}

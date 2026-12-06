@@ -1,0 +1,18 @@
+{
+  "title": "Tessel launch film (Leonxlnx/claude-launchvideo)",
+  "formats": [
+    "reel"
+  ],
+  "tags": [
+    "launch",
+    "product",
+    "ui",
+    "brand"
+  ],
+  "score": 5,
+  "why": "One relay object (a red 'now' dot) is handed from shot to shot and never leaves the screen; every act is cut on a bar at 120 bpm. Its score and effects are synthesized in code (FM bells on every toast): take its relay object and its cuts, never its sound.",
+  "repo": "https://github.com/Leonxlnx/claude-launchvideo",
+  "source": "github",
+  "model": "claude",
+  "engine": "remotion"
+}

@@ -1,0 +1,15 @@
+# Text files keep LF in the repository.
+* text=auto eol=lf
+
+# Binary assets stored as they are.
+*.jpg binary
+*.jpeg binary
+*.png binary
+*.ttf binary
+*.otf binary
+*.woff binary
+*.onnx binary
+*.mp4 binary
+*.woff2 binary
+*.hdr binary
+*.exr binary

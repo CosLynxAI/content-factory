@@ -1,0 +1,119 @@
+{
+  "title": "How does your phone know the clocks changed?",
+  "slug": "bank-b001-r1",
+  "origin": "bank:b001",
+  "url": "https://news.example.org/2026/10/13/clocks-go-back-25-october",
+  "links": [],
+  "post": null,
+  "media": [],
+  "tags": [
+    "bank",
+    "under-the-hood"
+  ],
+  "text": "Clocks go back an hour on Sunday 25 October as British Summer Time ends\n\nClocks in the UK go back one hour at 2am on Sunday 25 October, when British Summer Time ends and the country returns to Greenwich Mean Time. The change gives most people an extra hour in bed, and darker evenings from Monday. Smartphones, laptops and smart speakers update by themselves overnight, so most people will wake up to the right time on their phone. Many oven, microwave and car clocks do not, and will need to be changed by hand. In the United States, clocks go back a week later, on Sunday 1 November. In 2019 the European Parliament voted to end the twice-yearly change, but the plan has stalled, and the clocks keep changing.",
+  "baseText": "Clocks go back an hour on Sunday 25 October as British Summer Time ends\n\nClocks in the UK go back one hour at 2am on Sunday 25 October, when British Summer Time ends and the country returns to Greenwich Mean Time. The change gives most people an extra hour in bed, and darker evenings from Monday. Smartphones, laptops and smart speakers update by themselves overnight, so most people will wake up to the right time on their phone. Many oven, microwave and car clocks do not, and will need to be changed by hand. In the United States, clocks go back a week later, on Sunday 1 November. In 2019 the European Parliament voted to end the twice-yearly change, but the plan has stalled, and the clocks keep changing.",
+  "research": [],
+  "hint": "",
+  "lane": "bank",
+  "question": "How does your phone know the clocks changed?",
+  "angle": "How does your phone know the clocks changed?",
+  "firstFrame": "a phone's lock screen flipping 1:59 to 1:00 at night while an oven clock beside it stays wrong",
+  "sendLine": "to dad: this is why your oven clock is wrong and your phone isn't",
+  "libraryShape": "what's inside X",
+  "class": "under-the-hood",
+  "knownConcepts": [
+    "Tz database"
+  ],
+  "peg": {
+    "title": "Clocks go back an hour on Sunday 25 October as British Summer Time ends",
+    "url": "https://news.example.org/2026/10/13/clocks-go-back-25-october",
+    "lane": "trends",
+    "date": "2026-10-13"
+  },
+  "bankId": "b001",
+  "panel": {
+    "score": 83,
+    "scores": {
+      "send": 8,
+      "you": 9,
+      "see": 8,
+      "gap": 8,
+      "use": 8,
+      "breadth": 9,
+      "edge": 8,
+      "peg": 8
+    },
+    "dms": [
+      "A (Priya): to her group chat, 'wait, so who tells my phone the clocks changed??'",
+      "B (Mark): to his dad, 'this is why your oven clock is wrong and your phone isn't'",
+      "C (Sophie): to her flatmates, 'the phone does itself on Sunday, the oven is on us'"
+    ]
+  },
+  "pairwise": {
+    "wins": 3,
+    "of": 4
+  },
+  "reference": [
+    {
+      "concept": "Tz database",
+      "title": "Tz database",
+      "url": "https://en.wikipedia.org/wiki/Tz_database",
+      "text": "The tz database is a collaborative compilation of information about the world's time zones and rules for observing daylight saving time, primarily intended for use with computer programs and operating systems. Paul Eggert has been its editor and maintainer since 2005, with the organizational backing of ICANN. The tz database is also known as tzdata, the zoneinfo database or the IANA time zone database (after the Internet Assigned Numbers Authority), and occasionally as the Olson database, referring to the founding contributor, Arthur David Olson.\n\nIts uniform naming convention for entries in the database, such as America/New_York and Europe/Paris, was designed by Paul Eggert. The database attempts to record historical time zones and all civil changes since 1970, the Unix time epoch. It also records leap seconds.\n\nThe database, as well as some reference source code, is in the public domain. New editions of the database and code are published as changes warrant, usually several times per year.\n\nWithin the tz database, a timezone is any national region where local clocks have all agreed since 1970. This definition concerns itself first with geographic areas which have had consistent local clocks. A timezone is different from a region with a particular standard time offset from UTC, which is often referred to as a \"time zone\". Therefore, each of the timezones defined by the tz database may use multiple offsets from UTC, such as offsets for standard time and daylight saving time."
+    }
+  ],
+  "brief": {
+    "verdict": "make",
+    "why": "an everyday puzzle with a real mechanism behind it, pegged to this month's clock change",
+    "question": "How does your phone know the clocks changed?",
+    "whyNow": "The clocks in the UK go back one hour at 2am on Sunday 25 October.",
+    "mechanism": "Your phone applies the rules of the tz database, a shared compilation of the world's time zones and daylight saving rules, so it knows the hour the clocks change. New editions are published as the rules change, usually several times a year.",
+    "tensions": [
+      "your phone changes the clocks by itself / your oven, microwave and car clocks wait for you"
+    ],
+    "truths": [
+      "the clocks in the UK go back one hour at 2am on Sunday 25 October"
+    ],
+    "stakes": [
+      "Waking up on time on Sunday: the phone changes by itself, but the oven, microwave and car clocks you set by hand stay an hour out."
+    ],
+    "candidates": [
+      "a shared database of the world's time zones and daylight saving rules tells every phone"
+    ],
+    "anchor": "none",
+    "viewer": "On Sunday morning, trust your phone, and set the oven, microwave and car clocks back an hour by hand.",
+    "evidence": [
+      "In the UK the clocks go back one hour at 2am on Sunday 25 October.",
+      "Phones and laptops change by themselves overnight, but many oven, microwave and car clocks must be changed by hand.",
+      "The world's time zones and daylight saving rules are kept in one shared database, made for computer programs and operating systems.",
+      "New editions of that database come out whenever the rules change, usually several times a year."
+    ],
+    "facts": [
+      {
+        "say": "In the UK the clocks go back one hour at 2am on Sunday 25 October.",
+        "tier": "story",
+        "source": "Clocks in the UK go back one hour at 2am on Sunday 25 October",
+        "ref": ""
+      },
+      {
+        "say": "Phones and laptops change by themselves overnight, but many oven, microwave and car clocks must be changed by hand.",
+        "tier": "story",
+        "source": "Smartphones, laptops and smart speakers update by themselves overnight, so most people will wake up to the right time on their phone. Many oven, microwave and car clocks do not, and will need to be changed by hand",
+        "ref": ""
+      },
+      {
+        "say": "The world's time zones and daylight saving rules are kept in one shared database, made for computer programs and operating systems.",
+        "tier": "known",
+        "source": "a collaborative compilation of information about the world's time zones and rules for observing daylight saving time, primarily intended for use with computer programs and operating systems",
+        "ref": "Tz database"
+      },
+      {
+        "say": "New editions of that database come out whenever the rules change, usually several times a year.",
+        "tier": "known",
+        "source": "New editions of the database and code are published as changes warrant, usually several times per year",
+        "ref": "Tz database"
+      }
+    ]
+  },
+  "callMark": 0,
+  "assets": []
+}

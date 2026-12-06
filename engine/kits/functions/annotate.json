@@ -1,0 +1,154 @@
+{
+  "kit": "annotate",
+  "cards": [
+    "annotate"
+  ],
+  "hash": "15gsejv",
+  "parts": [
+    {
+      "part": "source-marks",
+      "move": "reveal",
+      "takes": [
+        "page",
+        "screen",
+        "photo",
+        "post",
+        "drawn"
+      ],
+      "job": "the viewer notices the named feature because a ring or callout lands on its pixels as said",
+      "fails": "marks off the feature, on a paragraph, or on an unreadable crop; a plain hold of the readable source with the caption does better",
+      "code": "engine/src/engine/graphics/source.ts circle | engine/src/engine/graphics/source.ts callout | engine/src/engine/graphics/source.ts highlight | engine/src/engine/graphics/source.ts markerBlend | engine/src/engine/media.ts toScreen | engine/src/engine/util.ts cadence | HF.callout | kit annotate --alpha",
+      "composes": [
+        "rides a real capture, page or photo",
+        "rides the dive's camera",
+        "carries a short label naming the source"
+      ],
+      "covers": [
+        "annotated source"
+      ],
+      "carry": [
+        "media/tokyo-1945.jpg",
+        "Tokyo, 1945",
+        "Tokyo",
+        "city",
+        "the Arakawa",
+        "river",
+        "built-up city",
+        "built",
+        "a 1945 army map of north Tokyo"
+      ],
+      "look": "Label top-left above a portrait crop centred under it; two callout leaders with mono word chips to the right; a ring over the lower region, landing in spoken order."
+    },
+    {
+      "part": "dive",
+      "move": "push",
+      "takes": [
+        "page",
+        "screen",
+        "photo",
+        "post"
+      ],
+      "job": "the viewer notices which region matters because the camera dives into it half a second after its word",
+      "fails": "a short beat with no room to hold after the dive, or a source already enlarged; a plain slow push or hold does better",
+      "code": "engine/src/scenes/example-annotate.ts view | engine/src/engine/util.ts prog | engine/src/engine/motion.ts EASE | engine/src/engine/motion.ts DUR | HF.push",
+      "composes": [
+        "carries the marks, pinned to source pixels",
+        "rides inside any card or crop"
+      ],
+      "covers": [
+        "annotated source"
+      ],
+      "carry": [],
+      "look": "Slow creep on the whole crop, then one eased dive to the focus region, kept inside the crop, held to the cut."
+    },
+    {
+      "part": "loupe",
+      "move": "compare",
+      "takes": [
+        "page",
+        "screen",
+        "photo",
+        "post"
+      ],
+      "job": "the viewer notices a small detail closer because the lens magnifies it while its spot stays in view",
+      "fails": "over a drawing, as decoration, or on a detail already legible; a plain cut to a closer crop does better",
+      "code": "engine/src/engine/media.ts inset | engine/src/engine/media.ts insetGeom | engine/src/engine/graphics/source.ts insetMarks",
+      "composes": [
+        "rides a real capture or page",
+        "keeps its light under a drain",
+        "pairs with a callout on the same spot"
+      ],
+      "covers": [
+        "loupe"
+      ],
+      "carry": [],
+      "look": "A round lens clear of its spot toward the frame's middle, two leaders tying it back to the spot, above the caption band."
+    },
+    {
+      "part": "drain",
+      "move": "hold",
+      "takes": [
+        "page",
+        "screen",
+        "photo",
+        "post"
+      ],
+      "job": "the viewer notices the hero region because everything round it recedes on its word, a bracket landing after",
+      "fails": "a hero region too small to read or the whole page relevant; a plain cut to a crop of that region does better",
+      "code": "engine/src/engine/graphics/source.ts scrim",
+      "composes": [
+        "rides a real capture or page",
+        "keeps marks, label, highlighted line and lens lit"
+      ],
+      "covers": [
+        "drain"
+      ],
+      "carry": [],
+      "look": "Page outside the hero box dims round it, a bracket closing on the box after; marks drawn after it stay at full light."
+    },
+    {
+      "part": "lit-list",
+      "move": "carry",
+      "takes": [
+        "page",
+        "screen",
+        "post"
+      ],
+      "job": "the viewer notices each line in turn because a selection travels down the page onto each as named",
+      "fails": "lines not spoken in page order or whole paragraphs selected; a plain hold with a single marked line does better",
+      "code": "engine/src/engine/graphics/source.ts travel | HF.highlight | HF.mark",
+      "composes": [
+        "rides a page or list capture",
+        "rides the dive's camera"
+      ],
+      "covers": [
+        "lit list"
+      ],
+      "carry": [],
+      "look": "One selection box moving row by row down the page's own lines, each landing on its spoken word."
+    },
+    {
+      "part": "redaction",
+      "move": "strike",
+      "takes": [
+        "page",
+        "screen",
+        "post",
+        "photo"
+      ],
+      "job": "the viewer notices what was withheld because bars cover each field as the voice names it",
+      "fails": "fields the viewer never needed to read, or bars before their word; a plain hold on the already-redacted source does better",
+      "code": "engine/src/engine/graphics/source.ts redact | HF.strike",
+      "composes": [
+        "rides a real form, record or page",
+        "carries a short tag under the last bar"
+      ],
+      "covers": [
+        "redaction"
+      ],
+      "carry": [],
+      "look": "Bars wiping over fields one by one on their words, riding the page with no lag, a mono tag under the last."
+    }
+  ],
+  "not_parts": []
+}

@@ -1,0 +1,131 @@
+{
+  "kit": "field",
+  "cards": [
+    "field"
+  ],
+  "hash": "2lsswv",
+  "parts": [
+    {
+      "part": "contour-field",
+      "move": "transform",
+      "takes": [
+        "drawn",
+        "photo",
+        "screen",
+        "object"
+      ],
+      "job": "the viewer notices where a quantity piles up and spreads because closed lines crowd round its source",
+      "fails": "when the quantity is one number or has no place it varies over: hold the figure counted, or cut to the thing itself",
+      "code": "engine/src/engine/graphics/fields.ts ContourField | engine/src/engine/graphics/fields.ts spreadFrom | kit field --alpha",
+      "composes": [
+        "a real floorplan, map or photo under the lines alone",
+        "a screen capture of the system measured",
+        "a drawn object's parts as sources",
+        "another kit's diagram as the layout"
+      ],
+      "covers": [
+        "field"
+      ],
+      "carry": [
+        "A chip's floorplan under isotherms every 2 degrees",
+        "heat spreading out of the busy core into the accent band",
+        "Heat follows the work"
+      ],
+      "look": "A scale key across the top under a title; the drawn layout filling the room below; level lines tighten round one block as the field grows."
+    },
+    {
+      "part": "field-probe",
+      "move": "strike",
+      "takes": [
+        "drawn",
+        "photo",
+        "screen"
+      ],
+      "job": "the viewer notices the exact value at the peak because a pointer lands there and reads it live",
+      "fails": "when the peak's number is not the point: a plain hold on the field, or a counted figure alone",
+      "code": "engine/src/engine/graphics/fields.ts fieldProbe | engine/src/engine/graphics/fields.ts ContourField",
+      "composes": [
+        "any contoured field's peak or a chosen point",
+        "a map or photo with a measured spot",
+        "a label naming the place before its reading"
+      ],
+      "covers": [
+        "field"
+      ],
+      "carry": [
+        "the probe reading the hottest core"
+      ],
+      "look": "Crosshair ring on the peak with a short leader up-left to a name and its reading in degrees."
+    },
+    {
+      "part": "push-to-peak",
+      "move": "push",
+      "takes": [
+        "drawn",
+        "photo",
+        "screen"
+      ],
+      "job": "the viewer notices one region matters most because the whole closes in on it after showing everything",
+      "fails": "when the region is already large or every part matters equally: hold the whole, or hard cut to a detail shot of it",
+      "code": "engine/src/engine/graphics/cam2d.ts Cam2D | engine/src/engine/graphics/fields.ts ContourField",
+      "composes": [
+        "any field's peak or anchor point",
+        "a cut into another medium matched at the anchor (iris, carry's from, push window)",
+        "a real layout or map"
+      ],
+      "covers": [
+        "field"
+      ],
+      "carry": [
+        "with the camera pushed in"
+      ],
+      "look": "Whole layout held at rest, then a slow push centred on the hottest block, its reading kept above the captions."
+    },
+    {
+      "part": "density-terrain",
+      "move": "reveal",
+      "takes": [
+        "drawn",
+        "photo",
+        "screen",
+        "post"
+      ],
+      "job": "the viewer notices where scattered events cluster because their count rises into closed contour rings",
+      "fails": "with few points or no spatial meaning: show the points themselves, or a bar of counts per place",
+      "code": "engine/src/engine/graphics/fields.ts ContourField | engine/src/engine/graphics/fields.ts spreadFrom",
+      "composes": [
+        "points from the beat's own data (sightings, clicks, posts by place)",
+        "a real map or photo under the lines alone",
+        "a dots or swarm part's points"
+      ],
+      "covers": [
+        "densityGrid"
+      ],
+      "carry": [],
+      "look": "Points binned onto a grid over a rect, smoothed, contoured as rings over the place they fell."
+    },
+    {
+      "part": "isoline-carry",
+      "move": "carry",
+      "takes": [
+        "drawn",
+        "type",
+        "photo"
+      ],
+      "job": "the viewer notices a level runs through the whole because a word or pen travels along it",
+      "fails": "when the line is too short or wiggly to read along: set the word level beside the line, or hold the field",
+      "code": "engine/src/engine/graphics/fields.ts ContourField",
+      "composes": [
+        "a word set along one contour",
+        "a pen or signal run down a contour (circuits)",
+        "contours over a photo or map"
+      ],
+      "covers": [
+        "field"
+      ],
+      "carry": [],
+      "look": "One contour as a path; text riding it or a bright pen running its length; the other lines quiet."
+    }
+  ],
+  "not_parts": []
+}

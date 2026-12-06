@@ -1,0 +1,10 @@
+# hyperframes-scrub
+any (the second engine: HTML, CSS, SVG and GSAP) kit | scene src/scenes/example-hyperframes.ts | plate plates/hyperframes-scrub.jpg | motion strip plates/strips/hyperframes-scrub.jpg (frames at 0.00, 1.00, 2.00, 3.00, 4.00, 5.00 s, left to right)
+MARK (the owner's selection): merge, with its group, into the kit ui-acts
+DOES: [takes beat, footage] ANY HTML, CSS, SVG AND GSAP PAGE, A HYPERFRAMES BEAT, PLAYED IN THE FILM (ENGINE.md, section 13). Its plate: Panel edit, live sync.
+PLATE (a demo on made-up material: a beat draws its own subject): Panel edit, live sync: a pointer drags a number field in an inspector while the element it is bound to answers in the same frame: the Rotate value counts down and back as the button tilts, then the Radius value counts up as its corners round, selection handles riding the button. One gesture, two surfaces, one beat, both in frame throughout. Built from HF.scrub and HF.pointer (HyperFrames' panel-edit-live-sync).
+CALLS: (the scene's own)
+PARAMS: every param its scene takes is on kits/hyperframes.md
+DIALS: on kits/hyperframes.md
+RECIPE (the plate's own setting: node run.js kits recipe hyperframes-scrub [--max]): {"kit":"hyperframes-scrub","params":{}} (left out, the plate's own drawing: html); its page calls HF.scrub('#rot', [{ at: 1.9, dur: 1.0, to: -9 }, { at: 3.2, dur: 0.9, to: 5 }], { unit: '°', drive: (v) => { bw.style.transform = `rotate(${v}deg)`; } }); HF.scrub('#rad', [{ at: 4.7, dur: 1.0, to: 44 }], { unit: ' px', drive: (v) => { $('#btn').style.borderRadius = v + 'px'; $('#sel').style.borderRadius = Math.max(0, v - 4) + 'px'; } }); HF.pointer([ { at: 0.7, to: [pn[0] + pn[2] * 0.5, pn[1] - 40] }, { at: 0.9, to: f1, dur: 0.9 }, { at: 1.9, to: [f1[0] - 90, f1[1]], dur: 1.0, drag: true }, { at: 3.2, to: [f1[0] + 55, f1[1]], dur: 0.9, drag: true }, { at: 4.1, to: f2, dur: 0.55 }, { at: 4.7, to: [f2[0] + 120, f2[1]], dur: 1.0, drag: true }, ])
+COST: its page renders about 64 s a beat second, then plays at 90 ms a frame (a 4 s beat about 4 min)

@@ -1,0 +1,44 @@
+/* The caption kit's styles (lib/captions.js stages them into the captions' HyperFrames page; captionKit.js sets the vars). */
+.cap-page { position: absolute; color: var(--ink); }
+.cap-line { display: block; white-space: nowrap; }
+.cap-w { display: inline-block; position: relative; white-space: pre; }
+.cap-in { display: inline-block; position: relative; z-index: 1; }
+.cap-w.mask { overflow: hidden; vertical-align: top; padding: 0 .04em .12em; margin: 0 -.04em -.12em; }
+.cap-w.caret::after { content: ""; position: absolute; right: -.07em; top: .14em; bottom: .1em; width: max(2px, .05em); background: currentColor; z-index: 1; }
+/* legibility */
+.leg-shadow .cap-in { text-shadow: 0 0 .05em rgba(var(--halo), .3), 0 .04em .4em rgba(var(--halo), .55); }
+.leg-stroke .cap-in { -webkit-text-stroke: .075em rgba(var(--halo), .92); paint-order: stroke fill; text-shadow: 0 .03em .35em rgba(var(--halo), .45); }
+/* a scrim or a dim is laid on the words' own ink (--il/--it/--iw/--ih, measured by the kit), at full strength under
+   every word and soft past them (a dim is a black plate: the picture under it is the mix's, not the page's) */
+.leg-scrim::before, .leg-dim::before { content: ""; position: absolute; z-index: 0;
+  left: calc(var(--il, 0px) - 1em); top: calc(var(--it, 0px) - .8em); width: calc(var(--iw, 100%) + 2em); height: calc(var(--ih, 100%) + 1.6em); }
+.leg-scrim::before { background: rgba(var(--halo), var(--scrim)); border-radius: 1.1em; filter: blur(.6em); opacity: var(--lg, 1); }
+.leg-dim::before { background: #000; opacity: calc((1 - var(--dim)) * var(--lg, 1));
+  -webkit-mask-image: linear-gradient(to right, transparent, #000 1em, #000 calc(100% - 1em), transparent), linear-gradient(transparent, #000 .8em, #000 calc(100% - .8em), transparent);
+  -webkit-mask-composite: source-in; mask-image: linear-gradient(to right, transparent, #000 1em, #000 calc(100% - 1em), transparent), linear-gradient(transparent, #000 .8em, #000 calc(100% - .8em), transparent); mask-composite: intersect; }
+/* a box runs on word by word as they arrive, never ahead of them */
+.leg-box .cap-w { background: var(--boxc); padding: .05em 0 .12em; }
+.leg-box .cap-w:first-child { padding-left: .28em; border-radius: .08em 0 0 .08em; }
+.leg-box .cap-w:last-child { padding-right: .28em; border-radius: 0 .08em .08em 0; }
+.cap-page.back::before { display: none; }
+/* marks */
+.cap-bar { position: absolute; left: -.07em; right: -.09em; top: 50%; height: 44%; z-index: 0; background: var(--accent); opacity: .9;
+  box-shadow: 0 0 .22em var(--accent), 0 0 .7em var(--accent); transform-origin: left center; transform: scaleX(0); }
+.cap-strike { position: absolute; left: -.05em; right: -.05em; top: 52%; height: max(3px, .09em); background: var(--accent); transform-origin: left center; transform: scaleX(0); z-index: 2; }
+.cap-ul { position: absolute; left: 0; right: 0; bottom: -.03em; height: max(2px, .055em); background: var(--accent); transform-origin: left center; transform: scaleX(0); z-index: 1; }
+.cap-plate { position: absolute; left: -.08em; right: -.08em; top: .1em; bottom: -.02em; background: var(--accent); transform: scaleX(0); transform-origin: left center; z-index: 2; }
+/* the layers of a render (lib/captions.js burn): each shows only its own, the rest drawn clear so the layout holds */
+.layer-front #under, .layer-blend #under, .layer-under #caps { opacity: 0 !important; }
+.layer-front #caps .leg-blend, .layer-blend #caps .cap-page:not(.leg-blend) { opacity: 0 !important; }
+/* what the glyphs are made of (captionKit.js dress, glyphs): the page's fill and contour, a changing word's own over them */
+.fill-gradient .cap-in, .cap-page .cap-w[data-fill="gradient"] .cap-in { background-image: linear-gradient(100deg in oklab, var(--ink) 22%, color-mix(in oklab, var(--accent) 85%, var(--ink)) 50%, var(--ink) 78%); background-size: 300% 100%; -webkit-background-clip: text; background-clip: text; color: transparent; text-shadow: none; }
+.fill-texture .cap-in, .cap-page .cap-w[data-fill="texture"] .cap-in { filter: url(#cap-grain); }
+.fill-none .cap-in, .cap-page .cap-w[data-fill="none"] .cap-in { color: transparent; background: none; text-shadow: none; }
+.line-solid .cap-in, .cap-page .cap-w[data-line="solid"] .cap-in { -webkit-text-stroke: max(1.5px, .03em) var(--stroke); paint-order: stroke fill; }
+.cap-page .cap-w[data-fill="flat"] .cap-in { color: inherit; background: none; filter: none; }
+.cap-page .cap-w[data-line="none"] .cap-in { -webkit-text-stroke: 0; }
+/* (a glyph with no ink of its own, or a clipped light, takes its halo as a shadow of the whole word) */
+.leg-shadow:is(.fill-gradient, .fill-none, .line-solid, .line-dash) .cap-w { filter: drop-shadow(0 .04em .3em rgba(var(--halo), .55)); }
+.cap-dash { position: absolute; overflow: visible; pointer-events: none; z-index: 2; }
+.cap-dash text { fill: none; stroke: var(--stroke); stroke-linecap: butt; }
+.cap-layer { position: absolute; z-index: 0; white-space: pre; pointer-events: none; }

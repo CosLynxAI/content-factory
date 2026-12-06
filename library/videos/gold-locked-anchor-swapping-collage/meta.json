@@ -1,0 +1,26 @@
+{
+  "title": "One-prompt edit proof (locked anchor, swapping collage, persistent bars)",
+  "source": "instagram",
+  "url": "https://www.instagram.com/p/DeDmBybCIqb/",
+  "author": "Johannes Forseth (@forseth.ai)",
+  "model": "unknown (claims one prompt)",
+  "engine": "unknown",
+  "formats": [
+    "reel"
+  ],
+  "tags": [
+    "talking-head",
+    "collage",
+    "proof-demo",
+    "persistent-bars",
+    "countdown-ending"
+  ],
+  "score": 5,
+  "role": "bar",
+  "why": "A talking-head band in a letterboxed frame gives every line its own swapped plate, card or wash, cutting away from the presenter about a third of the time, while two fixed text blocks in the letterbox fields hold the promise and the call to action around word-by-word captions, glowing emphasis hits and counting proof numbers, with a loud voice-led mix placing a thump and whoosh on nearly every landing for 92 seconds.",
+  "video": "video.mp4",
+  "study": {
+    "by": "old",
+    "heard": true
+  }
+}

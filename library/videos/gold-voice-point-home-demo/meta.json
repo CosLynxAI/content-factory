@@ -1,0 +1,26 @@
+{
+  "title": "Home robot launch with live voice demos (listening bubbles, floor grids, interruption gag)",
+  "source": "x",
+  "url": "https://x.com/maticrobots/status/2087962897267990915",
+  "author": "Matic Robots (@maticrobots)",
+  "model": "unknown",
+  "engine": "unknown",
+  "formats": [
+    "reel"
+  ],
+  "tags": [
+    "launch",
+    "live-demo",
+    "voice-ui",
+    "family-home",
+    "proof-stack"
+  ],
+  "score": 5,
+  "role": "bar",
+  "why": "Presenter in a studio and a family home shows a white floor robot answering voice and pointing, with listening bubbles, floor grids and lens callouts marking each ability. Funding count, year-tagged prototypes, language demos, privacy split-screen, press capture and city offer stack toward a typed-comment call to action over music that ducks under speech.",
+  "video": "video.mp4",
+  "study": {
+    "by": "old",
+    "heard": true
+  }
+}

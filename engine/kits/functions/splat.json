@@ -1,0 +1,82 @@
+{
+  "kit": "splat",
+  "cards": [
+    "capability-splat"
+  ],
+  "hash": "a3ac3",
+  "parts": [
+    {
+      "part": "capture-orbit",
+      "move": "reveal",
+      "takes": [
+        "object"
+      ],
+      "job": "the viewer notices the real thing has sides and depth because the camera moves round it as captured",
+      "fails": "A scan with holes or floaters shows them when turned far; a still of the real thing or its own footage reads truer.",
+      "code": "engine/src/engine/splat.ts Splat | engine/src/engine/stage.ts Stage | engine/src/engine/motion.ts EASE | kit capability-splat --alpha",
+      "composes": [
+        "a product scanned on a phone (.spz, .ply, .splat)",
+        "a room or store scanned on a phone",
+        "ExtrudedType depth-tested in its set",
+        "a MediaPlane carrying a screen beside it",
+        "drawn into a target: a picture for a seam or look"
+      ],
+      "covers": [
+        "3D stage"
+      ],
+      "carry": [
+        "a phone capture's parallax"
+      ],
+      "look": "The capture fitted to the set's middle, its largest side about the frame's width; the camera arcs a few degrees round it over the whole entry, easing in and out."
+    },
+    {
+      "part": "photo-depth",
+      "move": "hold",
+      "takes": [
+        "photo"
+      ],
+      "job": "the viewer notices the subject stands apart from its place because near slides across far in the arc",
+      "fails": "Without a clean plate and cut the subject doubles or smears at its edge; a slow push on the flat photo does better.",
+      "code": "engine/src/engine/splat.ts Splat | engine/src/engine/stage.ts Stage | engine/src/engine/motion.ts EASE | engine/src/engine/media.ts loadImage | engine/src/engine/media.ts mediaCanvas",
+      "composes": [
+        "any photo with its .depth.png, .plate.png and .cut.png from lift",
+        "a person's photo, the arc round them",
+        "ExtrudedType standing between near and far",
+        "drawn into a target: a picture for a seam or MediaPlane"
+      ],
+      "covers": [
+        "3D stage"
+      ],
+      "carry": [
+        "A real night photo of a tower over its city",
+        "the near tower slides across the far city"
+      ],
+      "look": "One tall subject centred, cropped top and bottom, its place filling both sides; the camera arcs a few degrees across the whole entry, easing in and out, drifting slightly down."
+    },
+    {
+      "part": "splat-set",
+      "move": "carry",
+      "takes": [
+        "object",
+        "photo",
+        "type",
+        "screen"
+      ],
+      "job": "the viewer notices words and pictures stand inside the real place because the capture's nearer parts cover them",
+      "fails": "Type that must be read stays half hidden or wobbles with the arc; set the words flat over a hold instead.",
+      "code": "engine/src/engine/splat.ts Splat | engine/src/engine/stage.ts Stage",
+      "composes": [
+        "ExtrudedType depth-tested among the splats",
+        "MediaPlanes of any kit's layer in the same set",
+        "Shots and hits() over the capture",
+        "a scanned product or a photo stood up in depth"
+      ],
+      "covers": [
+        "3D stage"
+      ],
+      "carry": [],
+      "look": "Drawn after the Stage with its camera, sharing its depth: other kits' planes and type placed in the capture's set, the same arc moving them all."
+    }
+  ],
+  "not_parts": []
+}

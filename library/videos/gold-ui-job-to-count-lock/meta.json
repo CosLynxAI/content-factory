@@ -1,0 +1,28 @@
+{
+  "title": "Turns a lit-stage keynote into dark UI steps (multicam cuts, roto title, serif counter push)",
+  "source": "x",
+  "url": "https://x.com/samdblond/status/2092279738396201023",
+  "author": "Sam Blond (@samdblond)",
+  "model": "unknown",
+  "engine": "unknown",
+  "formats": [
+    "reel"
+  ],
+  "tags": [
+    "launch-film",
+    "dark-product-ui",
+    "studio-presenter",
+    "multicam-cuts",
+    "revenue-counter",
+    "serif-titles"
+  ],
+  "score": 5,
+  "role": "bar",
+  "why": "A presenter on a bare cyclorama is lit out of darkness and cut between profile and front angles. Each spoken product step then plays as its own dark UI scene with its own entry, and the film ends on a serif revenue counter pushed until its digits fill the frame. A low synth pulse and sub booms carry the cuts, while quiet clicks, blips and chimes mark each UI change.",
+  "video": "video.mp4",
+  "sha256": "3ae718ebe57237543520caea83ef6ae0c6247ff3abac2060feb078d4267e0ef2",
+  "study": {
+    "by": "cli",
+    "heard": true
+  }
+}

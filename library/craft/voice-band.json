@@ -1,0 +1,46 @@
+{
+  "n": 25,
+  "measured": "2026-10-29",
+  "pitchRange": {
+    "p25": 7.4,
+    "p50": 10,
+    "p75": 13.1
+  },
+  "rateSpread": {
+    "p25": 0.66,
+    "p50": 0.82,
+    "p75": 1.14
+  },
+  "longestGap": {
+    "p25": 0.62,
+    "p50": 1,
+    "p75": 2.08
+  },
+  "reels": [
+    "gold-advice-pileup-into-calm-scan",
+    "gold-archival-noun-cover",
+    "gold-backstory-becomes-agent-context",
+    "gold-before-after-editorial-panels",
+    "gold-blur-masked-prop-cards",
+    "gold-boiled-lettering-on-footage",
+    "gold-boxed-type-world-flips",
+    "gold-camera-never-stops",
+    "gold-center-coin-orbits",
+    "gold-chore-panes-then-calm-cards",
+    "gold-collage-per-word-ideas",
+    "gold-edit-ab-handheld-drift",
+    "gold-error-named-live-coach",
+    "gold-every-word-new-type-treatment",
+    "gold-framed-proof-diagram-claims",
+    "gold-game-twist-then-career-proof",
+    "gold-giant-type-over-face",
+    "gold-gift-box-pipeline-tease",
+    "gold-glass-ui-word-states",
+    "gold-glow-bar-type-stat-breakouts",
+    "gold-hold-name-demo-offer",
+    "gold-hosts-inside-synthetic-worlds",
+    "gold-inserts-act-out-words",
+    "gold-live-sketch-jargon-payoff",
+    "gold-locked-face-morphing-worlds"
+  ]
+}

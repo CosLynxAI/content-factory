@@ -1,0 +1,210 @@
+{
+  "kit": "particles",
+  "cards": [
+    "capability-particles-blocks",
+    "capability-particles-burst",
+    "capability-particles-sphere",
+    "capability-particles"
+  ],
+  "hash": "10tjb2t",
+  "parts": [
+    {
+      "part": "block-word",
+      "move": "reveal",
+      "takes": [
+        "type"
+      ],
+      "job": "the viewer notices a word built from scattered blocks because each block lands in its own glyph's slot",
+      "fails": "Reads as a loading effect on a long or small word, or a line read at once; set the type plainly and cut.",
+      "code": "engine/src/engine/particles.ts blockText | engine/src/engine/particles.ts Particles | engine/src/engine/motion.ts stagger | engine/src/engine/type.ts layout",
+      "composes": [
+        "any word or figure of the beat",
+        "footage under it in 2D",
+        "a Stage's 3D set",
+        "a burst's dots flying home"
+      ],
+      "covers": [
+        "block glyphs",
+        "particles"
+      ],
+      "carry": [
+        "The word ATTENTION assembles out of white and blue pixel blocks flying in from the dark",
+        "Attention"
+      ],
+      "look": "The word centred low over the caption band; blocks fly in from both sides, a few in the accent, then crisp type stands in their place."
+    },
+    {
+      "part": "picture-dots",
+      "move": "transform",
+      "takes": [
+        "photo",
+        "footage",
+        "screen",
+        "person",
+        "object"
+      ],
+      "job": "the viewer notices a real picture rebuilt in points because each dot's size is that pixel's light",
+      "fails": "Detail that must be read, a screen's text or a known person's likeness, dissolves into dots; show the capture or photo itself held.",
+      "code": "engine/src/engine/particles.ts dotScreen | engine/src/engine/particles.ts Particles | engine/src/engine/media.ts loadImage",
+      "composes": [
+        "a clip's frame",
+        "another kit's layer.texture",
+        "a Stage's render",
+        "a cut-out with its depth map",
+        "a capture of the subject's screen"
+      ],
+      "covers": [
+        "dot screen"
+      ],
+      "carry": [
+        "a real photo of two cupped hands drawn as a dot screen of blue light",
+        "each dot its photo's own light, dimmer where the hands fall away",
+        "media/hands.cut.png",
+        "media/hands.depth.png"
+      ],
+      "look": "The picture fills the frame's upper two thirds, dots on a 45 degree grid glowing additively, breathing on the curl flow above the standing word."
+    },
+    {
+      "part": "form-to-form",
+      "move": "carry",
+      "takes": [
+        "type",
+        "photo",
+        "drawn",
+        "object"
+      ],
+      "job": "the viewer notices one thing becoming the next because the same pieces leave the first and build it",
+      "fails": "When the two things share no idea the flight looks decorative; a straight cut between them says it faster.",
+      "code": "engine/src/engine/particles.ts Particles | engine/src/engine/particles.ts dotScreen | engine/src/engine/particles.ts blockText | engine/src/engine/motion.ts stagger",
+      "composes": [
+        "blockText slots of any word",
+        "pixelSlots from any canvas or SVG",
+        "surfaceSamples on a mesh",
+        "a dot screen's assemble from another form",
+        "swarmAt or swarmBars counted forms"
+      ],
+      "covers": [
+        "particles",
+        "block glyphs"
+      ],
+      "carry": [
+        "its type stands as the blocks lift off and fly up into a real photo",
+        "then the dots fly back and land as the word's blocks"
+      ],
+      "look": "Blocks lift from the word's centre outward and stream up into the picture above, fading as its dots arrive; crisp type stays where they left."
+    },
+    {
+      "part": "dust-out",
+      "move": "transform",
+      "takes": [
+        "photo",
+        "person",
+        "object",
+        "type",
+        "drawn"
+      ],
+      "job": "the viewer notices something ending because its points peel off in order and drift away on wind",
+      "fails": "On a thing the story keeps, or as a routine exit every beat, it reads as loss; cut or fade instead.",
+      "code": "engine/src/engine/particles.ts dotScreen | engine/src/engine/particles.ts Particles",
+      "composes": [
+        "any dot screen",
+        "a word's blocks",
+        "another kit's rendered layer as dots"
+      ],
+      "covers": [
+        "particles",
+        "dot screen"
+      ],
+      "carry": [
+        "then blow away up and to the right as dust",
+        "the hands breathe on the flow"
+      ],
+      "look": "Dots peel from one edge first, wind carrying them up and right through the curl flow, the type below fading after."
+    },
+    {
+      "part": "burst",
+      "move": "strike",
+      "takes": [
+        "type",
+        "drawn",
+        "object",
+        "screen"
+      ],
+      "job": "the viewer notices an impact at one point because everything flies out from it, slowed and falling",
+      "fails": "Without a cause at its point, a hit, a click, a landing, it is fireworks; a hard cut on the sound strikes harder.",
+      "code": "engine/src/engine/particles.ts emit | engine/src/engine/particles.ts Particles",
+      "composes": [
+        "a tracked point (followAt)",
+        "a press or click on a screen",
+        "footage in 2D",
+        "a landing in another kit",
+        "dots flying back as blockText"
+      ],
+      "covers": [
+        "particles"
+      ],
+      "carry": [
+        "A word's dots burst from one point with a spray of triangles cooling to blue and fading over their life",
+        "Pulse",
+        "slowed by drag and curled by the flow"
+      ],
+      "look": "Burst at frame centre, dots and triangles spraying out and falling for a second, then flying back to a wide word across the middle."
+    },
+    {
+      "part": "many-into-one",
+      "move": "reveal",
+      "takes": [
+        "photo",
+        "person",
+        "screen",
+        "post",
+        "object"
+      ],
+      "job": "the viewer notices many pictures forming one whole because each streams in and takes its place",
+      "fails": "Each picture is too small to read; when one picture matters, hold it full frame, or a grid if they must be compared.",
+      "code": "engine/src/engine/stage.ts Stage | engine/src/engine/particles.ts Particles | engine/src/engine/media.ts mediaCanvas | engine/src/engine/motion.ts stagger",
+      "composes": [
+        "the beat's own photos or posts as the atlas",
+        "captured screens as thumbnails",
+        "surfaceSamples on any mesh as the slots",
+        "the Stage's render handed to a dot screen"
+      ],
+      "covers": [
+        "3D stage",
+        "particles"
+      ],
+      "carry": [
+        "One hundred and eighty real pictures stream in as thumbnails from all round the camera",
+        "land as a sphere of faces from its top down",
+        "the camera orbiting"
+      ],
+      "look": "Thumbnails trail in from the far side and land top down as a round ball at centre, the camera orbiting slowly while easing in."
+    },
+    {
+      "part": "drift-field",
+      "move": "hold",
+      "takes": [
+        "drawn",
+        "object"
+      ],
+      "job": "the viewer notices a pull toward one centre because loose points keep drifting in on a slow flow",
+      "fails": "Behind a thing that needs no pull it is screen-saver noise; a still hold on the subject reads cleaner.",
+      "code": "engine/src/engine/particles.ts emit | engine/src/engine/particles.ts Particles | engine/src/engine/stage.ts Stage",
+      "composes": [
+        "a Stage's 3D subject",
+        "a .glb object in a lit world",
+        "footage in 2D as fine dust",
+        "any kit's hero as the attractor"
+      ],
+      "covers": [
+        "particles",
+        "3D stage"
+      ],
+      "carry": [
+        "a halo of light dots drawn in to it on the flow"
+      ],
+      "look": "Hundreds of fine points spread through the set's depth, drawn inward round the centre, fading with distance as the camera turns."
+    }
+  ],
+  "not_parts": []
+}

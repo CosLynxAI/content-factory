@@ -1,0 +1,27 @@
+{
+  "title": "UI lifts out of the app and docks back as results (glass window, chapter rail, card swarms, typed prompts)",
+  "source": "x",
+  "url": "https://x.com/bohdanmotion/status/2113801762687549743",
+  "author": "Bohdan Motion (@bohdanmotion)",
+  "model": "hand-made",
+  "engine": "unknown",
+  "formats": [
+    "reel"
+  ],
+  "tags": [
+    "agent-demo",
+    "glass-ui",
+    "chapter-rail",
+    "card-swarm",
+    "leaf-shadow-light"
+  ],
+  "score": 5,
+  "role": "look",
+  "why": "Inside one glowing glass window above a five-chapter playhead rail, each demo starts with a prompt typed into the app. Its posts or profiles then lift out into soft, leaf-lit space, multiply, get picked by cursors and dock back as result cards. Quiet clicks, pings and sub thumps land on each pick and send, over a soft synth bed that drops out for an instant before the bigger moves.",
+  "video": "video.mp4",
+  "sha256": "f6c8dd7fff319e648609c36a837281e54110f7bad596bce9ed53cad744532d5f",
+  "study": {
+    "by": "cli",
+    "heard": true
+  }
+}

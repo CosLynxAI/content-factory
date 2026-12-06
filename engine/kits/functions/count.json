@@ -1,0 +1,183 @@
+{
+  "kit": "count",
+  "cards": [
+    "count"
+  ],
+  "hash": "18hrieb",
+  "parts": [
+    {
+      "part": "heap",
+      "move": "reveal",
+      "takes": [
+        "object",
+        "photo"
+      ],
+      "job": "the viewer notices how big the sum is because every count lands as copies while the view widens",
+      "fails": "Copies off the count, or a thing nobody can picture or heft: hold the figure beside one real copy instead.",
+      "code": "engine/src/engine/graphics/count.ts multiply | engine/src/engine/graphics/statement.ts rollValue | engine/src/engine/graphics/cam2d.ts Cam2D | kit count --alpha",
+      "composes": [
+        "a cut-out of the beat's own object",
+        "a scanned floor set under one light",
+        "the rolling figure over it",
+        "--alpha laid over footage or a photo"
+      ],
+      "covers": [
+        "count objects"
+      ],
+      "carry": [
+        "media/count-bundle.png",
+        "A real stack of $100 bills",
+        "lit plaster floor",
+        "media/plaster-albedo.jpg",
+        "media/plaster-normal.jpg",
+        "$640,000",
+        "sixty-four"
+      ],
+      "look": "Figure across the frame's head, one line under it; copies heaped below in receding rows, the camera pulling back through four counts, loose copies in front, a final jolt."
+    },
+    {
+      "part": "rolling-figure",
+      "move": "strike",
+      "takes": [
+        "type"
+      ],
+      "job": "the viewer notices the number arrive because it rolls with what lands and jolts on its last digit",
+      "fails": "Rolled alone as a bare figure with nothing counted, or rolling past 1.5 s: hold the landed figure, cut on its word.",
+      "code": "engine/src/engine/graphics/statement.ts rollValue | engine/src/engine/graphics/statement.ts drawFigure | engine/src/engine/graphics/shadow.ts shadowStyle | HF.count | HF.counter | HF.cue",
+      "composes": [
+        "any kit's count of real things",
+        "footage or a cut-out under it",
+        "an impact cue on the landing",
+        "one line of what it counts"
+      ],
+      "covers": [
+        "rolling figure"
+      ],
+      "carry": [
+        "$640,000",
+        "in hundred-dollar bills",
+        "in heavy caps across the frame rolling with them"
+      ],
+      "look": "Heavy figure at the frame's head casting a soft shadow, one smaller line under it, digits blurring as they roll, the picture jolting once as the last digit lands."
+    },
+    {
+      "part": "crowd-share",
+      "move": "compare",
+      "takes": [
+        "object",
+        "photo",
+        "person"
+      ],
+      "job": "the viewer notices how few the share is because only those copies stay alive as the rest drain",
+      "fails": "A share that is no whole number of copies, or above about half: cut to the figure over one copy instead.",
+      "code": "engine/src/engine/graphics/count.ts crowd | engine/src/engine/graphics/statement.ts rollValue | kit count --alpha",
+      "composes": [
+        "a cut-out of the beat's own creature, person or object",
+        "the rolling figure as a share",
+        "--alpha over a photo's floor"
+      ],
+      "covers": [
+        "count objects"
+      ],
+      "carry": [
+        "lit plaster floor"
+      ],
+      "look": "Copies standing in receding rows under the figure; on its word all but the share drain to silhouettes while the share's percentage rolls up."
+    },
+    {
+      "part": "fill-share",
+      "move": "transform",
+      "takes": [
+        "object",
+        "photo"
+      ],
+      "job": "the viewer notices the share because the thing itself fills to that part of its own area",
+      "fails": "A thing with no inside, or a share its shape cannot hold: hold the figure beside the thing whole instead.",
+      "code": "engine/src/engine/graphics/count.ts fillLevel | engine/src/engine/graphics/statement.ts rollValue | kit count --alpha",
+      "composes": [
+        "a cut-out of the beat's own object",
+        "the rolling figure as a percentage",
+        "--alpha over footage of the thing"
+      ],
+      "covers": [
+        "count objects"
+      ],
+      "carry": [
+        "lit plaster floor"
+      ],
+      "look": "One object standing large under the figure, drained, then filling from its foot to the share with a rocking lit surface as the percentage rolls."
+    },
+    {
+      "part": "unit-stacks",
+      "move": "compare",
+      "takes": [
+        "object",
+        "photo",
+        "drawn"
+      ],
+      "job": "the viewer notices the gap because the big stack keeps rising on the small one's scale",
+      "fails": "Values close together, or no named unit: two figures cut one after the other read faster than two stacks barely differing.",
+      "code": "engine/src/engine/graphics/count.ts barOut | engine/src/engine/graphics/statement.ts drawFigure | engine/src/engine/graphics/statement.ts rollValue | kit count --alpha",
+      "composes": [
+        "a cut-out stacked as its own unit",
+        "plain slabs when no picture exists",
+        "the rolling figure still counting",
+        "a named unit line"
+      ],
+      "covers": [
+        "count objects"
+      ],
+      "carry": [
+        "lit plaster floor"
+      ],
+      "look": "Two stacks standing at the right on one floor: the short one named on its crown, the tall one rising out of the frame's top, its figure large at left."
+    },
+    {
+      "part": "count-swarm",
+      "move": "carry",
+      "takes": [
+        "drawn"
+      ],
+      "job": "the viewer notices two pictures are one count because the same dots fly from one into the other",
+      "fails": "Thousands of dots, or two pictures of different counts: a hard cut from the grid to the bars reads cleaner.",
+      "code": "engine/src/engine/graphics/count.ts Swarm | engine/src/engine/graphics/count.ts unitSlots | engine/src/engine/graphics/count.ts swarmBars | HF.dots | HF.stipple",
+      "composes": [
+        "a unit grid of the count",
+        "bars of the same count",
+        "a chart's points or a map's places",
+        "a figure the dots assemble into"
+      ],
+      "covers": [
+        "Swarm",
+        "unitSlots",
+        "swarmBars"
+      ],
+      "carry": [],
+      "look": "Dots resting as a filled grid, then each flying on a bowed path into rows of bars, the lit share landing first, a faint trail at speed."
+    },
+    {
+      "part": "place-clusters",
+      "move": "compare",
+      "takes": [
+        "drawn",
+        "photo",
+        "screen"
+      ],
+      "job": "the viewer notices where the count gathers because each place's cluster grows to an area true to it",
+      "fails": "Places so close their clusters merge, or counts too large to dot: hold the places with a figure on each instead.",
+      "code": "engine/src/engine/graphics/count.ts swarmAt | engine/src/engine/graphics/count.ts Swarm",
+      "composes": [
+        "a map's cities",
+        "a chart's points",
+        "a photo's own spots",
+        "dots flown in from a grid"
+      ],
+      "covers": [
+        "swarmAt"
+      ],
+      "carry": [],
+      "look": "Dots packed as sunflower clusters round each place, each cluster's spread set by its count."
+    }
+  ],
+  "not_parts": []
+}

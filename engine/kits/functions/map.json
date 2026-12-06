@@ -1,0 +1,152 @@
+{
+  "kit": "map",
+  "cards": [
+    "map-dive",
+    "map"
+  ],
+  "hash": "1cv3oed",
+  "parts": [
+    {
+      "part": "route",
+      "move": "carry",
+      "takes": [
+        "drawn",
+        "object"
+      ],
+      "job": "the viewer notices how far it travels because a pen draws the true great circle between places",
+      "fails": "When the two places are near or distance isn't the point; a held map with one pin says where faster.",
+      "code": "engine/src/engine/graphics/map.ts GeoMap | engine/src/engine/graphics/map.ts greatCircle | engine/src/engine/graphics/map.ts loadGeo | engine/src/engine/graphics/map.ts MapCam | kit map --alpha",
+      "composes": [
+        "a plane, parcel or sticker riding its head (objects.ts)",
+        "a sea cable (dash) or a flight (lift)",
+        "its name along it (textAlong)",
+        "the beat's own logo at either end (cam.anchor)"
+      ],
+      "covers": [
+        "map"
+      ],
+      "carry": [
+        "Mumbai",
+        "Ashburn",
+        "Where one tap goes"
+      ],
+      "look": "Title and figure stacked top-left; engraved globe filling the room below, the arc bowed across its upper half, both ends labelled."
+    },
+    {
+      "part": "land",
+      "move": "strike",
+      "takes": [
+        "drawn"
+      ],
+      "job": "the viewer notices where it arrives because the territory floods outward from the point the packet lands",
+      "fails": "When the territory is tiny or its border means nothing to the story; a pin pulsing on the spot, held, does better.",
+      "code": "engine/src/engine/graphics/map.ts GeoMap | engine/src/engine/graphics/map.ts loadGeo",
+      "composes": [
+        "the end of any route or packet",
+        "several hero places lit (map.lit)",
+        "a count or bar of what each place holds"
+      ],
+      "covers": [
+        "map"
+      ],
+      "carry": [
+        "Virginia"
+      ],
+      "look": "One state filled and hatched under the route's end, its edge outlined, the place's dot and name at its corner."
+    },
+    {
+      "part": "dive",
+      "move": "push",
+      "takes": [
+        "drawn"
+      ],
+      "job": "the viewer notices the exact spot because one unbroken zoom carries them from whole earth to coast",
+      "fails": "When the spot is already known or the beat is under 3 s; cut straight to the close map instead.",
+      "code": "engine/src/engine/graphics/map.ts MapCam | engine/src/engine/graphics/map.ts GeoMap | engine/src/engine/graphics/map.ts Geo",
+      "composes": [
+        "the next beat opening on cam.disc(t) or a key's centre",
+        "a logo or photo pinned at the place (cam.anchor)",
+        "a scale bar and a sea's name",
+        "the globe as a cover or into({shape}) mask"
+      ],
+      "covers": [
+        "map"
+      ],
+      "carry": [
+        "US east coast"
+      ],
+      "look": "Globe framing eases into a close coast map: state lines, the lit state mid-frame, sea to the right, scale bar low-left."
+    },
+    {
+      "part": "pin",
+      "move": "reveal",
+      "takes": [
+        "drawn",
+        "photo",
+        "object",
+        "type"
+      ],
+      "job": "the viewer notices which places matter because each is pinned and named on the real land",
+      "fails": "When many pins crowd one region; a short list, or one pin with its name held, reads cleaner.",
+      "code": "engine/src/engine/graphics/map.ts GeoMap | engine/src/engine/graphics/map.ts MapCam | engine/src/engine/graphics/map.ts loadGeo",
+      "composes": [
+        "the brand's logo or a photo at a place (cam.anchor)",
+        "small blocks popping up at places",
+        "a flat map on a tracked wall or screen (GeoFlat, planeLayer, drawOnPlane)",
+        "a scale bar"
+      ],
+      "covers": [
+        "map"
+      ],
+      "carry": [
+        "Ashburn",
+        "Mumbai"
+      ],
+      "look": "A dot with a boxed mono label beside it; on the close map the label sits on the land, west of the marker."
+    },
+    {
+      "part": "rolling-figure",
+      "move": "reveal",
+      "takes": [
+        "type"
+      ],
+      "job": "the viewer notices the true size because the figure rolls to its value as what it measures finishes",
+      "fails": "When the number is small or round; a plain figure cut in on its word reads faster than a roll.",
+      "code": "engine/src/engine/graphics/statement.ts drawFigure | engine/src/engine/graphics/statement.ts rollValue | engine/src/engine/graphics/map.ts geoKm",
+      "composes": [
+        "any kit's measured end: a route, a bar, a count",
+        "the beat's own unit, km or mi converted",
+        "a title built as it is said (keyWordsSaid)"
+      ],
+      "covers": [
+        "rolling figure"
+      ],
+      "carry": [
+        "Where one tap goes"
+      ],
+      "look": "A large figure with a small unit under the two-line title, left-aligned, held while the picture moves below."
+    },
+    {
+      "part": "along",
+      "move": "carry",
+      "takes": [
+        "type",
+        "drawn"
+      ],
+      "job": "the viewer notices what a line is because its name rides along it, bending with the path",
+      "fails": "When the path bends sharply or the name is long; a straight label beside the line, held, reads better.",
+      "code": "engine/src/engine/graphics/along.ts textAlong | engine/src/engine/graphics/along.ts arcPoints",
+      "composes": [
+        "a route or coast from any map",
+        "a circular arc round a dial, ring or object (arcPoints)",
+        "a mark running along a path"
+      ],
+      "covers": [
+        "arcPoints"
+      ],
+      "carry": [],
+      "look": "A bold word set along the arc's crest once the pen passes its middle; a tracked sea name along the coast."
+    }
+  ],
+  "not_parts": []
+}

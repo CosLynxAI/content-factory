@@ -1,0 +1,256 @@
+{
+  "kit": "typecraft",
+  "cards": [
+    "typecraft"
+  ],
+  "hash": "1x8tcaq",
+  "parts": [
+    {
+      "part": "masked-rise",
+      "move": "reveal",
+      "takes": [
+        "type",
+        "photo",
+        "footage",
+        "screen",
+        "page",
+        "post"
+      ],
+      "job": "the viewer notices each word arrive because its glyphs rise out of their own line, streaked by speed",
+      "fails": "on words the voice already said, or thin letters over a busy picture; a plain cut-on of the word reads sooner.",
+      "code": "HF.reveal | engine/src/engine/graphics/typecraft.ts maskReveal",
+      "composes": [
+        "the beat's own photo or footage frame",
+        "a tracked wall or screen",
+        "a followed point",
+        "a Cam2D push",
+        "a sheen once settled"
+      ],
+      "covers": [
+        "masked reveal"
+      ],
+      "carry": [
+        "STILL|STANDING",
+        "Sixty-five years on, it's",
+        "and still lit.",
+        "STILL STANDING",
+        "condensed face"
+      ],
+      "look": "a small line, then a two-line hero rising glyph by glyph high in the frame, a smaller italic line under it, settling past its mark and back."
+    },
+    {
+      "part": "type-behind",
+      "move": "reveal",
+      "takes": [
+        "photo",
+        "footage",
+        "person",
+        "object",
+        "type"
+      ],
+      "job": "the viewer notices the words stand inside the place because its subject passes in front of them",
+      "fails": "when the subject erases letters or has no clean cut-out; set the words plainly over the picture, or hold the subject without type.",
+      "code": "HF.reveal | HF.cutout | engine/src/engine/graphics/typecraft.ts maskReveal",
+      "composes": [
+        "the subject's lifted cut-out",
+        "a person of footage",
+        "a slow push on the picture"
+      ],
+      "covers": [
+        "masked reveal"
+      ],
+      "carry": [
+        "media/tower-night.jpg",
+        "[760,675]",
+        "A night photo of Tokyo Tower",
+        "standing behind the lit tower",
+        "STILL STANDING"
+      ],
+      "look": "hero across the top third, the subject's narrow top crossing its letters, the picture creeping in over the entry."
+    },
+    {
+      "part": "axis-act",
+      "move": "transform",
+      "takes": [
+        "type",
+        "photo",
+        "footage"
+      ],
+      "job": "the viewer notices what the word means because its letters squeeze or thin as it is read",
+      "fails": "when the axis is not the word's meaning it reads as a font glitch; set the word still in one weight.",
+      "code": "HF.axis | engine/src/engine/graphics/typecraft.ts axisText",
+      "composes": [
+        "the picture's calmest band",
+        "a soft dark shade behind it",
+        "a word of the voice's line"
+      ],
+      "covers": [
+        "axis type"
+      ],
+      "carry": [],
+      "look": "two words stacked, the first squeezing, the second thinning a beat later."
+    },
+    {
+      "part": "type-window",
+      "move": "reveal",
+      "takes": [
+        "photo",
+        "footage",
+        "type"
+      ],
+      "job": "the viewer notices the place inside one word because the picture shows only through its letters",
+      "fails": "over a flat sky or a picture without lit detail; a plain hold on the picture, the word beside it, reads better.",
+      "code": "HF.window | engine/src/engine/graphics/typecraft.ts typeWindow",
+      "composes": [
+        "the beat's own photo or footage",
+        "a small line over it",
+        "a feeling word under it",
+        "the camera diving through a letter"
+      ],
+      "covers": [
+        "type window"
+      ],
+      "carry": [],
+      "look": "one huge word across the frame's width, the picture only inside it, the camera flying into a letter."
+    },
+    {
+      "part": "word-door",
+      "move": "carry",
+      "takes": [
+        "type",
+        "photo",
+        "footage",
+        "screen"
+      ],
+      "job": "the viewer notices the next shot open from the word because it widens out of its letters",
+      "fails": "when the word is not the bridge between the two shots, it reads as a wipe for show; a plain cut does better.",
+      "code": "HF.window | kit typecraft --alpha",
+      "composes": [
+        "any next beat's picture",
+        "a word just said",
+        "an impact cue on the opening"
+      ],
+      "covers": [
+        "wordOpening"
+      ],
+      "carry": [],
+      "look": "a word held, then the next shot growing from its deepest glyph point to the full frame."
+    },
+    {
+      "part": "number-steps",
+      "move": "strike",
+      "takes": [
+        "type",
+        "photo",
+        "footage",
+        "screen"
+      ],
+      "job": "the viewer notices the figure's weight because it steps on twos, nearly misses, then lands",
+      "fails": "on a figure the viewer needs at once or a small one; a plain cut to the figure with its label holds better.",
+      "code": "HF.counter | engine/src/engine/graphics/typecraft.ts numberReveal",
+      "composes": [
+        "a small line naming what it counts",
+        "a plate covering its slot",
+        "a tick cue on each step",
+        "an impact on the landing"
+      ],
+      "covers": [
+        "number reveal"
+      ],
+      "carry": [],
+      "look": "a small line, the figure large under it, its slot covered by a plate."
+    },
+    {
+      "part": "step-clock",
+      "move": "strike",
+      "takes": [
+        "type",
+        "drawn",
+        "footage"
+      ],
+      "job": "the viewer notices each step of a count because a sound or mark lands on it",
+      "fails": "when nothing lands on the steps, it is dead timing; let the figure land alone on one impact.",
+      "code": "HF.counter",
+      "composes": [
+        "tick cues",
+        "another kit's marks or pops",
+        "a cut on the landing"
+      ],
+      "covers": [
+        "numberSteps",
+        "stepTimes"
+      ],
+      "carry": [],
+      "look": "no picture: a schedule of steps and their times."
+    },
+    {
+      "part": "glow-lockup",
+      "move": "strike",
+      "takes": [
+        "type",
+        "photo",
+        "footage"
+      ],
+      "job": "the viewer notices one key word because it lands lit under a small line that sets it up",
+      "fails": "when two words carry the stress or the picture behind is busy; a plain hold on the key word alone reads better.",
+      "code": "HF.lockup | engine/src/engine/graphics/typecraft.ts glowLockup",
+      "composes": [
+        "the picture's calmest band",
+        "a feeling word under it",
+        "an impact cue on the landing"
+      ],
+      "covers": [
+        "glow lockup"
+      ],
+      "carry": [],
+      "look": "a small line over one very large key word, an italic line under it."
+    },
+    {
+      "part": "lit-fill",
+      "move": "hold",
+      "takes": [
+        "type",
+        "photo",
+        "footage"
+      ],
+      "job": "the viewer notices words belong to the shot because they are lit by the picture's own light",
+      "fails": "on a flat graphic shot with no light of its own, the bloom reads as cheap glow; flat type does better.",
+      "code": "HF.lit | engine/src/engine/graphics/typecraft.ts litOf | engine/src/engine/graphics/typecraft.ts situationColour",
+      "composes": [
+        "any kit's words",
+        "a tone read off the picture",
+        "a dark drop over footage"
+      ],
+      "covers": [
+        "litOf",
+        "typeRamp"
+      ],
+      "carry": [
+        "the tower's own amber"
+      ],
+      "look": "a fill lighter high in the letters, a soft halo, a soft drop."
+    },
+    {
+      "part": "true-decode",
+      "move": "transform",
+      "takes": [
+        "type",
+        "screen"
+      ],
+      "job": "the viewer notices a word is really being decoded because its glyphs scramble, then settle left to right",
+      "fails": "on any word not truly decoded it reads as a hacker cliché; a plain cut-on or masked rise does better.",
+      "code": "HF.decode",
+      "composes": [
+        "a password field",
+        "a model's output",
+        "a screen capture"
+      ],
+      "covers": [
+        "decodeText"
+      ],
+      "carry": [],
+      "look": "one line scrambling, its glyphs settling one by one, the next to settle lit."
+    }
+  ],
+  "not_parts": []
+}

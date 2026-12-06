@@ -1,0 +1,26 @@
+{
+  "title": "The godfather of AI cold open (in-world type)",
+  "source": "instagram",
+  "url": "https://www.instagram.com/p/DeSdtcKjR9I/",
+  "author": "Edmund Tian (@edmund.tian)",
+  "model": "unknown (claims Claude and Remotion)",
+  "engine": "remotion",
+  "formats": [
+    "reel"
+  ],
+  "tags": [
+    "documentary",
+    "kinetic-type",
+    "2.5d",
+    "photo",
+    "evidence"
+  ],
+  "score": 5,
+  "role": "bar",
+  "why": "The hook's words are set in perspective onto real surfaces inside one archival photo (its whiteboard, then its CRT screen) during one continuous push with rack focus; the evidence is a real document with a red highlighter landing on the clause as it is read.",
+  "video": "video.mp4",
+  "study": {
+    "by": "old",
+    "heard": true
+  }
+}

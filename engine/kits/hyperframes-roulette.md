@@ -1,0 +1,14 @@
+# hyperframes-roulette
+any (the second engine: HTML, CSS, SVG and GSAP) kit | scene src/scenes/example-hyperframes.ts | plate plates/hyperframes-roulette.jpg
+MARK (the owner's selection): merge, with its group, into the kit type-moves
+DOES: [takes beat, footage] A word wearing many looks before it settles (the gold's face roulette, and its restyle strobe): `looks` are the beat's own classes ('.serif', '.marker') or style objects ({ fontFamily, fontWeight, fontStyle, color, background, ...
+PLATE (a demo on made-up material: a beat draws its own subject): HF.roulette: 'a human' at 13% of the short side on pale grey under a small grey running line, wearing a new face every 2 frames for 0.8 s (a brush marker in Caveat, a typed Special Elite, a heavy condensed caps Anton, a light Bodoni italic, a light tracked grotesk) in a seeded order, then settling in Anton caps: the line that says many people wears many hands.
+CALLS: (the scene's own)
+PARAMS: every param its scene takes is on kits/hyperframes.md
+DIALS: on kits/hyperframes.md
+RECIPE (the plate's own setting: node run.js kits recipe hyperframes-roulette [--max]): {"kit":"hyperframes-roulette","params":{}} (left out, the plate's own drawing: html); its page calls HF.ghost('#lead', { at: 0.1, each: 0.06 }); HF.roulette('#w', { at: 0.3, dur: 0.8, looks: ['.r-hand', '.r-type', '.r-didone', '.r-thin', { textTransform: 'uppercase' }] })
+MOVE (HF.roulette, lib/util/hf-kit/hfkit.js: every option, with what it suits): A word wearing many looks before it settles (the gold's face roulette, and its restyle strobe): `looks` are the beat's own classes ('.serif', '.marker') or style objects ({ fontFamily, fontWeight, fontStyle, color, background, letterSpacing, textTransform }), worn one after another o.every frames each (2 at 30 fps: about 12 swaps in 0.8 s reads as many hands behind one line; 1 a frame as a glitch, 4 as a slideshow) in a seeded order that never wears one twice running, then the word as it is set: the look it settles on is the verdict. Hidden before o.at (it is the word's entrance) unless o.enter is false (a word restyling mid-hold: the chaos it names). Faces from the film's cast only, at least two families apart (a serif, a mono, a script, a heavy condensed): one family at four weights reads as a flicker, not a roulette. Set the word on a line of its own, anchored where it stays: each look re-measures it. o: { at (0.3), dur (0.8), every (2), fps (30), seed (5), looks, enter (true) } Returns the time it settles.
+COST: its page renders about 64 s a beat second, then plays at 67 ms a frame (a 4 s beat about 4 min)
+FAILS / KEEP OFF:
+- one family at several weights reads as a flicker, never a roulette: the looks must be two families apart or more
+- a look held 4 frames or more reads as a slideshow; 1 frame each as a glitch

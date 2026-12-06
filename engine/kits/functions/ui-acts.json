@@ -1,0 +1,150 @@
+{
+  "kit": "ui-acts",
+  "cards": [
+    "hyperframes-prompt",
+    "hyperframes-scrub"
+  ],
+  "hash": "vpvys7",
+  "parts": [
+    {
+      "part": "press",
+      "move": "strike",
+      "takes": [
+        "screen",
+        "drawn",
+        "object"
+      ],
+      "job": "the viewer notices the action commit because the control dips and springs back the moment it fires",
+      "fails": "When no one sees the control reached, or nothing visibly follows the press; then cut straight to the result.",
+      "code": "HF.press",
+      "composes": [
+        "a pointer's click",
+        "a typed field's submit",
+        "a real capture's own control",
+        "a key on a drawn device"
+      ],
+      "covers": [
+        "HF.press"
+      ],
+      "carry": [
+        "the send control dips",
+        "HF.press('#send', { at: send })"
+      ],
+      "look": "One dip on the input's round send arrow right after the ask finishes typing; the page's old content vanishes straight after it."
+    },
+    {
+      "part": "theater",
+      "move": "hold",
+      "takes": [
+        "screen",
+        "type"
+      ],
+      "job": "the viewer notices work in progress because status phrases replace each other in one spot, swept by light",
+      "fails": "When the wait is not the point, or each phrase gets too little time to read; then cut straight to the answer.",
+      "code": "HF.theater",
+      "composes": [
+        "a capture's own status line",
+        "a device's readout",
+        "a terminal line",
+        "the subject's own step names"
+      ],
+      "covers": [
+        "HF.theater"
+      ],
+      "carry": [
+        "a status phrase cross-dissolving under a light sweep",
+        "Reading the reference",
+        "Counting the beat",
+        "Cutting",
+        "HF.theater('#stat', ['Reading the reference', 'Counting the beat', 'Cutting'], { at: send + 0.25, each: 0.6 })"
+      ],
+      "look": "A small line high above the input, three phrases 0.6 s each, between the press and the first result row."
+    },
+    {
+      "part": "stream",
+      "move": "reveal",
+      "takes": [
+        "screen",
+        "post",
+        "page",
+        "type"
+      ],
+      "job": "the viewer notices the answer building because each new block arrives and pushes earlier ones down",
+      "fails": "When blocks are too long to read at their pace, or the answer matters only whole; then hold the finished result.",
+      "code": "HF.stream",
+      "composes": [
+        "a capture's real result rows",
+        "a feed's posts",
+        "log or terminal lines",
+        "a page's list items"
+      ],
+      "covers": [
+        "HF.stream"
+      ],
+      "carry": [
+        "result rows arriving one by one with a spring",
+        "HF.stream('#log', { at: send + 1.2, each: 0.55 })"
+      ],
+      "look": "Three rows with a round mark and a right-hand count stacking under the status line above the input, 0.55 s apart."
+    },
+    {
+      "part": "scrub",
+      "move": "transform",
+      "takes": [
+        "screen",
+        "drawn",
+        "object"
+      ],
+      "job": "the viewer notices the setting's effect because a figure changes while its bound element answers at once",
+      "fails": "When the field and its driven element are not both in view, or the change is tiny; then cut before to after.",
+      "code": "HF.scrub",
+      "composes": [
+        "a real capture's own field",
+        "a drawn object's angle, size or fill",
+        "a chart's value",
+        "a pointer dragging it"
+      ],
+      "covers": [
+        "HF.scrub"
+      ],
+      "carry": [
+        "Panel edit, live sync",
+        "the Rotate value counts down and back as the button tilts",
+        "the Radius value counts up as its corners round",
+        "selection handles riding the button",
+        "One gesture, two surfaces, one beat, both in frame throughout",
+        "HF.scrub('#rot', [{ at: 1.9, dur: 1.0, to: -9 }, { at: 3.2, dur: 0.9, to: 5 }]",
+        "HF.scrub('#rad', [{ at: 4.7, dur: 1.0, to: 44 }]"
+      ],
+      "look": "The element above on a dotted sheet, a property panel below, both in view; one field scrubbed down then back, then a second up."
+    },
+    {
+      "part": "pointer",
+      "move": "carry",
+      "takes": [
+        "screen",
+        "page",
+        "post",
+        "drawn"
+      ],
+      "job": "the viewer notices where to look next because a pointer arcs there and presses with a ripple",
+      "fails": "When it wanders between far targets or nothing happens on arrival; then cut to the target, or mark it on the capture.",
+      "code": "HF.pointer",
+      "composes": [
+        "a real capture's controls",
+        "a scrubbed field",
+        "a control's press",
+        "a post's or page's link"
+      ],
+      "covers": [
+        "HF.pointer"
+      ],
+      "carry": [
+        "a pointer drags a number field in an inspector",
+        "HF.pointer([ { at: 0.7, to: [pn[0] + pn[2] * 0.5, pn[1] - 40] }"
+      ],
+      "look": "Enters above the panel, settles on the first field, drags left then right, glides to the second field and drags right."
+    }
+  ],
+  "not_parts": []
+}

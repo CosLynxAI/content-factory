@@ -1,0 +1,1134 @@
+{
+ "about": "Our own films the owner rated, as text anchors: the film judge ships these (lib/filmJudge.js), never their frames (each film holds third-party material). Each: id, form, the owner score and words, job (the state/jobs folder it was made in, whose rating it stands in for), also (other forms it sets the level for), and judged: what the calibrated judge saw in it (the 2026-11-03 pilot, prompt v4; the showreel: the film gate that held it): its per-axis scores and notes with timestamps and its root causes. A judge reads the notes, never the scores (they would calibrate it against itself); an entry with no judged is the owner's score and words alone. A copy that holds the film frame pack (owner/media/judge, state/judge) uses that instead.",
+ "anchors": [
+  {
+   "id": "pilot-p2-r4",
+   "form": "explainer",
+   "role": "anchor",
+   "score": 6,
+   "words": "bad font choice, too many AI-slop Claude-generated vibes (the best of its three cuts)",
+   "judged": {
+    "overall": 5,
+    "axes": {
+     "hook": {
+      "score": 6,
+      "note": "0.0-2.9: a big number rolling to 3 billion over a moving field of labels, with the voice landing the claim in the first second. Something happens, but it opens on a number over decoration rather than the label on a real post. It is the sam…"
+     },
+     "story": {
+      "score": 6.5,
+      "note": "It is one causal chain with a real turn at 20.4 ('Screenshot it though, and the receipt is gone', 21.6-22.3 the receipt drops off, 'No C2PA manifest'). It pays off with a reframe at 33.3-37.8. Much of it is shown with real verify output (1…"
+     },
+     "motion": {
+      "score": 6,
+      "note": "Most movement carries meaning. Tags snap onto metadata on the words (13.5 APP, 14.5 SIGNED BY, 15.3 ISSUED), the receipt slides into the phone (16.1-17.3), the receipt falls away on 'gone' (21.6-22.0), and the slider drags (30.6-32.0). But…"
+     },
+     "brand-world": {
+      "score": 6,
+      "note": "It holds one grade and one terrarium file from 6.6 to the end. That beats pack-24, which cuts to an unrelated AI tree at 23-29. Still, it stitches real Content Credentials screenshots (11-16) to a drawn TikTok phone (3.8-6.3, 16.3-19.6), a…"
+     },
+     "craft": {
+      "score": 6,
+      "note": "Scenes are layered: verify screens with tags, the receipt into the phone, the hex dump under the image, credit stamps. But the layers are mostly devices (receipts, magnifiers, glass panels) on a purple void rather than the real product han…"
+     },
+     "type": {
+      "score": 3.5,
+      "note": "This is the pairing the owner rejected in pack-24 and pack-21: an Instrument-style display serif for headlines ('A video / before anyone watches.' 5.8), tiny mono chapter kickers ('01 · THE LABEL', '02 · THE RECEIPT'), mono receipt type an…"
+     },
+     "sound": {
+      "score": 5,
+      "note": "The narrator is the same even, synthetic-sounding read as pack-24, over a steady bed with whooshes on transitions. There are real drops before the turn (20.2, -29 LUFS) and the payoff (33.0, -32 LUFS), and bright columns at 11.3, 22.5 and …"
+     },
+     "legibility": {
+      "score": 5.5,
+      "note": "Headlines are readable. The hex byte dumps (7.3-10.8) and credit stamps ('TIKTOK NEWSROOM DIAGRAM · 9 MAY 2024') are too small to read, and the Content Credentials screens scroll cropped and crowded at 12.6-15.0. The Manage topics panel (3…"
+     },
+     "authenticity": {
+      "score": 5.5,
+      "note": "The verify screens (11-16) look like real captures. The AI terrarium is the subject's own test file, so it fits. But the TikTok phone is a drawn diagram (3.8-6.3, 16-19.6), the slider panel is rebuilt (30-32), and the 'AI / HIDDEN MARK' pi…"
+     },
+     "ai_look": {
+      "score": 4,
+      "note": "It is the AI look throughout: - Serif headline with mono chapter kickers, 0-39.6. - Scrambled or decoded kickers at 8.6, 19.8, 23.0-23.1 and 29.3. - Invented premium devices: the magnifier (3.8-6.3, 23.5-29.2), paper receipts (8-10, 16-22,…"
+     }
+    },
+    "root_causes": [
+     {
+      "at": "0-39.6",
+      "cause": "This is the 'bad font choice' the owner named in pack-24 and pack-21: a display serif with mono chapter kickers, plus scrambled kicker glitches at 8.6, 19.8, 23.0 and 29.3. It brands the film as Clau…"
+     },
+     {
+      "at": "0-39.6",
+      "cause": "The purple studio grade, vignette, depth-of-field blur and light sweeps, plus recurring props (receipts, magnifiers, glass panels), stand in for the real material."
+     },
+     {
+      "at": "3.8-6.3, 16.1-19.6, 30.0-32.1",
+      "cause": "The drawn TikTok phone with an AI hamster post, and the rebuilt Manage topics slider, are fake UI that a TikTok user will spot."
+     },
+     {
+      "at": "23.3-29.2",
+      "cause": "About 6 s of a magnifier drifting over the terrarium to find an invented 'AI / HIDDEN MARK' pixel icon. The second mark is described rather than shown, and the stretch is lifeless."
+     },
+     {
+      "at": "0-37.8",
+      "cause": "The synthetic-sounding even read over a flat bed. The only arc is two dips (20.2, 33.0)."
+     }
+    ]
+   }
+  },
+  {
+   "id": "pilot-p2-r3",
+   "form": "explainer",
+   "role": "anchor",
+   "score": 5,
+   "words": "bad font choice, too many AI-slop Claude-generated vibes",
+   "judged": {
+    "overall": 5,
+    "axes": {
+     "hook": {
+      "score": 6,
+      "note": "0.0-2.9: the number climbs to 3,000,000,000 as the chip field builds, and at 2.9 one 'AI-generated' chip lifts out. Something happens and a reveal begins, as in pack-25's identical opening. It doesn't have the stakes of pack-09's two-busin…"
+     },
+     "story": {
+      "score": 7,
+      "note": "There is one clear causal chain with a turn. The label (0-3) comes from a receipt in the file (6.6-16), which TikTok reads (16-19.6). A screenshot kills it (19.8-22.8), so TikTok adds a hidden mark (23-29), and the payoff is 'what your too…"
+     },
+     "motion": {
+      "score": 6,
+      "note": "Most movement has a purpose: the magnifier push at 4.0-5.8, the byte strings lighting at 7.6-8.3, the punch-ins on App, Signed by and Issued timed to the words at 13.3-15.6, the receipt dropping at 21.5-22.0, and the receipt printing at 36…"
+     },
+     "brand-world": {
+      "score": 6,
+      "note": "Most of the film follows one object, the Firefly terrarium file, through its receipt, Verify, the screenshot and the end. At 23.0-29.2 it cuts to an unrelated AI fantasy tree (pack-21's choice; pack-25 kept the terrarium). The drawn phone,…"
+     },
+     "craft": {
+      "score": 6,
+      "note": "The scenes are layered: the 3D chip field (0-3), the byte-dump receipt over the image (7-10), real Verify panels with tag callouts (13-16), and the receipt over the TikTok feed (16-19). The 33.3-36.0 plate is a soft, low-detail blur with o…"
+     },
+     "type": {
+      "score": 4,
+      "note": "It uses the default AI pairing the owner called 'bad font choice' in pack-25 and pack-21: a high-contrast display serif built word by word in the top-left corner, tiny mono chapter kickers ('01 · THE LABEL', '04 · THE SECOND MARK'), mono s…"
+     },
+     "sound": {
+      "score": 5,
+      "note": "The narrator has an even, possibly synthetic read over one bed. Some design: a near-silence at 20.3 before 'Screenshot', bright transient columns at about 11.3, 21.5, 25.7, 32.5 and 34 that line up with transitions, and low-end swells at 2…"
+     },
+     "legibility": {
+      "score": 6,
+      "note": "The headline words and the zoomed Verify fields (13.5-15.6) read well. The magnifier at 4.8-5.8 is larger and clearer than in pack-25. The mono kickers and source tags ('TIKTOK NEWSROOM DIAGRAM · 9 MAY 2024') are too small to read at phone…"
+     },
+     "authenticity": {
+      "score": 5,
+      "note": "The real Content Credentials Verify UI (11-16) and the real Firefly badge (10.1-10.6) are true material. The TikTok upload screen (3.8-6.5), the feed with its label (16.5-19.6) and the 'Manage topics' slider (30.1-32.0) are reconstructions…"
+     },
+     "ai_look": {
+      "score": 4,
+      "note": "Tells, with times: 1) a display serif plus mono kicker plus grotesk chip pairing throughout (0-39.6); 2) scrambled or decoding kickers at 8.6 ('02 · THE POJOVY4'), 19.8 ('03 · TBM YTB-AAX'), 23.0 and 29.3; 3) light sweeps over cards at 11.…"
+     }
+    },
+    "root_causes": [
+     {
+      "at": "0-39.6",
+      "cause": "The template type and look: a display serif with mono chapter kickers, decoding or scrambled labels (8.6, 19.8, 23.0, 29.3), light sweeps and one purple-dark grade. This is exactly the 'bad font choi…"
+     },
+     {
+      "at": "23.0-29.2",
+      "cause": "The second mark is shown on a new, generic AI fantasy tree with a magnifier revealing a glowing 'AI'. It is an AI-image tell, it breaks the one-file thread, and it then drifts under a quote until 29.…"
+     },
+     {
+      "at": "33.3-36.0",
+      "cause": "The setup for the payoff is a blurry, washed-out terrarium with a frozen 'AI-generated' chip sitting for about 2.5 s while only the words build. It is lifeless and muddy just before the closing line."
+     },
+     {
+      "at": "3.8-6.5, 16.3-19.6, 29.6-32.0",
+      "cause": "The upload screen, the labelled feed and the 'Manage topics' slider are drawn reconstructions, not captures, and a viewer of a film about authenticity notices the fake UI."
+     },
+     {
+      "at": "0-39.6",
+      "cause": "The sound is one bed under an even narrator read. Hits land on only a few transitions, and the music has no build or release beyond the drop at 20.3."
+     }
+    ]
+   }
+  },
+  {
+   "id": "pilot-p2",
+   "form": "explainer",
+   "role": "anchor",
+   "score": 4,
+   "words": "bad font choice, too many AI-slop Claude-generated vibes",
+   "judged": {
+    "overall": 5,
+    "axes": {
+     "hook": {
+      "score": 5,
+      "note": "hook 0.0-2.9: a serif counter ticks up to 3,000,000,000 above a static drawn phone mockup with a cartoon hamster, and the 'AI-generated' pill only lands at 2.9. Something moves, but it is a number and a mockup, not the subject. pack-25 ope…"
+     },
+     "story": {
+      "score": 6,
+      "note": "Same strong script as pack-25: claim (0-3), mechanism (8.8-19.5), turn at 20.4 ('Screenshot it, though... the receipt is gone', with a verify fail typed at 21.8), the second mark (22.7-28.5), and a payoff line at 32-36. Parts are shown (th…"
+     },
+     "motion": {
+      "score": 4,
+      "note": "Most movement is serif words appearing one at a time and outline boxes highlighting UI lines. strip-04, 9.0-10.8: the Content Credentials card sits while only the caption changes. strip-08, 22.5-24.0: the tree sits while a magnifier drifts…"
+     },
+     "brand-world": {
+      "score": 6,
+      "note": "It holds to one dark grey world with one serif, mono labels and purple accents, and it stays on topic. But it stitches drawn phone mockups (0-6, 16-19), Firefly test images (terrarium, hamster, tree), cropped real web UI (11-16, 26.6-31.5)…"
+     },
+     "craft": {
+      "score": 4,
+      "note": "Nearly every scene is one small card in the upper half of the frame, with the lower ~45% left empty dark grey: sheet 9-16, 22-31 and 35-37. It drops pack-25's depth, tilt and light, and nothing replaces them, so scenes read as a box on a g…"
+     },
+     "type": {
+      "score": 4,
+      "note": "This is the owner's 'bad font choice' again. A high-contrast display serif is parked as small headlines in the top-left corner of every scene, with tiny mono eyebrow labels in the top corners ('01 · THE LABEL', '02 · THE RECEIPT', 'C2PA · …"
+     },
+     "sound": {
+      "score": 4,
+      "note": "sound.jpg shows one constant bed under a smooth, evenly paced narrator (the same voice as pack-24/25). Loudness range is 1.4 LU, with no silences and no build or drop. Thin tick effects run across the whole film on word reveals rather than…"
+     },
+     "legibility": {
+      "score": 5,
+      "note": "The voice carries the meaning, and the headline captions are readable. But the material that proves the claims is too small to read in the time given: the Content Credentials rows at 12-16, the C2PA receipt chip at 11.6-16 (a few pixels hi…"
+     },
+     "authenticity": {
+      "score": 5,
+      "note": "The real current interfaces help: contentcredentials.org verify (12-16), TikTok's Manage topics slider (29-31) and the TikTok newsroom text (26.6-28.5). Against that, the phones are drawn mockups (0-6, 16-19), the upload flow is a reconstr…"
+     },
+     "ai_look": {
+      "score": 4,
+      "note": "Tells: (1) a display serif plus mono eyebrows and kickers, used throughout from 0 to 37.8, with small serif headlines parked top left; (2) mono chapter kickers ('01 · THE LABEL' ... '04 · THE SECOND MARK'); (3) an invented receipt device (…"
+     }
+    },
+    "root_causes": [
+     {
+      "at": "0-37.8",
+      "cause": "This is the AI template the owner already rejected in pack-24/25: corner-parked serif headlines, mono chapter kickers, a receipt prop, a cartoon magnifier, drawn phone mockups and purple keyword acce…"
+     },
+     {
+      "at": "9-16, 22-31, 35-37.8",
+      "cause": "Every scene is a small card in the top half, with ~45% of the frame left empty, so the proof (credential fields, the C2PA receipt, the newsroom quote) is too small to read and the frames look unbuilt."
+     },
+     {
+      "at": "0-3",
+      "cause": "The hook is a counter over a drawn mockup of a cartoon hamster, and the label only appears at 2.9."
+     },
+     {
+      "at": "9.0-10.8, 22.5-24.0, 27.0-28.5, 29.0-31.5, 36.0-37.8",
+      "cause": "Held cards where only a caption or a highlight box changes, plus a frozen end card. Most motion is word-by-word reveals rather than things that build or transform."
+     },
+     {
+      "at": "0-37.8",
+      "cause": "A flat bed and a synthetic-sounding narrator (1.4 LU range, no silence), with ticks on the text rather than on the picture's actions."
+     }
+    ]
+   }
+  },
+  {
+   "id": "agentic",
+   "form": "explainer",
+   "role": "anchor",
+   "score": 5.5,
+   "words": "barely passes: the voice and the video feel AI-generated, bad hook",
+   "judged": {
+    "overall": 6,
+    "axes": {
+     "hook": {
+      "score": 6.5,
+      "note": "0.0-2.8: the email itself is the hook. Its headline 'This email can make your AI leak files' is read at 0.1 and a pencil marks the hidden line, so a threat lands in the first second. That beats pack-13's swiping-cards question, which the o…"
+     },
+     "story": {
+      "score": 7,
+      "note": "One clear chain with a turn and a fix: the hidden line (0-3), one stream (3-10), three ingredients and the leak (10-19.8), the expert's 'zero' (20-25.6), then the turn 'split the job' with the saw (26-28), a review stamp (30.8), and a loop…"
+     },
+     "motion": {
+      "score": 6,
+      "note": "Some movement means something: the two sheets merge under the roller (3.5-6.0), the scan bar finds the line (7-10), the drawer opens and a file goes down the chute (17-19.6), the strip becomes the zero ring (20.8-21.5), the saw splits the …"
+     },
+     "brand-world": {
+      "score": 7,
+      "note": "One paper-and-typewriter world in one warm grade, used from 0 to 19.8 and again from 25.8 to 35. The Schneier beat (20-25.6) switches to a dark brown ground and a bold grotesk header, a visible change of look, but it is held together by th…"
+     },
+     "craft": {
+      "score": 6.5,
+      "note": "The isometric machine (3-19.6) is built with layers: roller, drawer, folders with red tabs, chute, envelope, drop shadows. The closing diagram (25.8-33) is plain by comparison, flat panels and wireframe lines. The Schneier scene is one rin…"
+     },
+     "type": {
+      "score": 5,
+      "note": "A typewriter slab does all the display work (0-10, 34), which suits a letter but reads as the mono-typewriter default. Around it are an italic script note ('find your line' 7.5), a heavy grotesk ('BRUCE SCHNEIER' 21.3), sans label tags ('Y…"
+     },
+     "sound": {
+      "score": 4.5,
+      "note": "The spectrogram shows a single voice with typewriter-click transients all the way through, and no music bed with an arc. The only designed moment is the silence at 19.8-20.2 before the Schneier beat. The saw cut (27), 'zero' (25.5) and the…"
+     },
+     "legibility": {
+      "score": 5,
+      "note": "The caption pills are tiny on a phone: 'It reads your request and this email' (3.5-5.5) and 'every step lacks at least one of the three' (28-30). Inside the ring, 'agentic AI systems secure against this' (23.6-25.6) is small and turning. T…"
+     },
+     "authenticity": {
+      "score": 6.5,
+      "note": "This is a drawn world on purpose and nothing in it is warped or melted, unlike pack-20's and pack-25's AI imagery. But the subject, an AI assistant reading a real inbox, never appears as a real interface. The 'Inbox / Files / Way out' pane…"
+     },
+     "ai_look": {
+      "score": 5.5,
+      "note": "Tells counted: a typewriter-mono display face for everything (0-10, 34); the paper-on-desk 'premium' styling with vignette and depth-of-field falloff on the stream (6.6-10); a drawn machine standing in for the real product (3-19.6); a mock…"
+     }
+    },
+    "root_causes": [
+     {
+      "at": "3-19.6, 25.8-33",
+      "cause": "The film is about AI assistants, yet no real assistant or inbox ever appears. A drawn machine and a mock Inbox/Files/Way-out panel stand in, and with the typewriter paper and stamp it reads as the sa…"
+     },
+     {
+      "at": "20.0-25.7",
+      "cause": "The Schneier beat is about 4 s of a ring turning on a brown gradient. It breaks the look, shows no source, and its key words sit small inside the ring."
+     },
+     {
+      "at": "0-35",
+      "cause": "The sound is one voice over typewriter clicks with no score and no arc. The saw (27), 'zero' (25.5) and the stamp (30.8) land silently."
+     },
+     {
+      "at": "3.5-33",
+      "cause": "The caption pills and diagram labels are too small to read at phone size ('every step lacks at least one of the three', 'small enough to review')."
+     },
+     {
+      "at": "11.0-15.0, 30.8-33",
+      "cause": "Held stretches where only a label pops in, and a stamp device instead of a real review step."
+     }
+    ]
+   }
+  },
+  {
+   "id": "iphone",
+   "form": "explainer",
+   "role": "anchor",
+   "score": 5.5,
+   "words": "good idea, but a bad hook and app screens that look like the 1990s",
+   "judged": {
+    "overall": 5.5,
+    "axes": {
+     "hook": {
+      "score": 6.5,
+      "note": "0.0-2.2: something happens from frame one. The finger swipes Maps, then Photos, then Mail away, and the headline asks the viewer's own question ('swiping' in red). It is the right audience and an action, not a logo. But it is a drawn phone…"
+     },
+     "story": {
+      "score": 6.5,
+      "note": "One clear line with a turn: leaving an app freezes it (2.5-8.5), swiping closes it (10.0 shatter), and reopening rebuilds it from scratch with a power spike (11.5-15.8). So swiping costs more (19.0); the real drain is background apps (23.0…"
+     },
+     "motion": {
+      "score": 5.5,
+      "note": "Some movement means something: the shatter on 'swipe it away' (10.0-11.3), the crane hoisting blocks while the red wire draws (12.0-15.8), and the breadcrumb wires drawing Settings > Battery > usage (26.0-29.8). The rest is drift and fade-…"
+     },
+     "brand-world": {
+      "score": 4.5,
+      "note": "The battery icon with its red wire, top right throughout, is a real through-line. But the film changes worlds about six times: beige drawn phone (0-2), teal glass stack with depth of field (2.5-8.5), black void with shards (8.6-11.3), beig…"
+     },
+     "craft": {
+      "score": 5.5,
+      "note": "The isometric scaffold at 11.5-20 is built: layered panels, crane, wire, floor grid, assembled pieces. The shatter (10.0-11.3) is designed. Most other scenes are one element on a ground. A single Messages card in a glass stack (3-8), a sin…"
+     },
+     "type": {
+      "score": 4.5,
+      "note": "Headlines are a heavy grotesk in black plus red, set per scene ('swiping' 0.0, 'brief spike in power' 15.1, 'often uses more battery' 19.0, 'Background App Refresh' 32.5). They land on the words but only transcribe them, parked top-left ov…"
+     },
+     "sound": {
+      "score": 4.5,
+      "note": "One narrator over a low continuous bed, loudness range only 1.8 LU and no silences. The spectrogram shows no arc, no build, no drop. Bright accents appear only at the whips (about 2.2, 20.4). There is no clear hit on the shatter at 10.0, t…"
+     },
+     "legibility": {
+      "score": 5,
+      "note": "Headlines read fine and are held long enough (e.g. 'Only if it's unresponsive', 36.5-39.6). The subtitle boxes are tiny relative to the 1080x1920 frame and sit mid-picture over busy drawings: 3.1-8.5 over the message card, 16.3-19.8 over t…"
+     },
+     "authenticity": {
+      "score": 4,
+      "note": "This is an iPhone settings tip, yet every screen is invented. Drawn Messages, Maps, Photos and Mail cards (0-2, 3-8). A made-up Spotify 'Now playing' card with a generic orange disc (21-25). A Battery usage list that is just icon rows with…"
+     },
+     "ai_look": {
+      "score": 5,
+      "note": "Tells, with times: (1) Reconstructed app screens and a drawn phone in place of real recordings, throughout (0-2, 3-8, 21-25, 25-33, 34-39). (2) A mono chapter kicker 'APPLE'S ADVICE' at 34.6, plus 'FROM_SCRATCH' and 'SUSPENDED' tag labels …"
+     }
+    },
+    "root_causes": [
+     {
+      "at": "25.0-33.6",
+      "cause": "The film's practical payoff (where to look, what to switch off) is shown on reconstructed Settings, Battery and toggle lists that don't look like real iOS. Fake UI at the exact moment the viewer is m…"
+     },
+     {
+      "at": "0.0-39.6",
+      "cause": "About six different worlds: beige phone, teal glass stack, black shard void, isometric line drawing, brown room, grey list. Each was picked to illustrate one sentence, so the film feels stitched rath…"
+     },
+     {
+      "at": "0.1-38.0",
+      "cause": "Sound is one even, synthetic-feeling read over a flat bed (1.8 LU range, no silences). There are no hits on the shatter (10.0), the crane drops (12-15), the wire draws (26-30) or the toggle tap (32.6…"
+     },
+     {
+      "at": "3.0-6.0, 16.5-20.0, 21.0-25.0, 36.5-39.6",
+      "cause": "Fade-in-and-sit stretches: a near-still card with only a tag sliding in, held isometric panels, a Spotify card where only an equaliser wiggles, and a static end card. Close to 12 s of the film where …"
+     },
+     {
+      "at": "3.1-33.6, 34.6",
+      "cause": "Tiny grey subtitle boxes float mid-frame over the drawings. A mono 'APPLE'S ADVICE' kicker and tag labels add template tells. Headline colour jumps between teal, white and red with no system."
+     }
+    ]
+   }
+  },
+  {
+   "id": "ftc",
+   "form": "explainer",
+   "role": "anchor",
+   "score": 5,
+   "words": "bad hook, basic animations, AI-image errors, bad typography, too much AI slop",
+   "judged": {
+    "overall": 4.5,
+    "axes": {
+     "hook": {
+      "score": 6,
+      "note": "From 0.0 something happens: a cursor types 'My Bank' letter by letter (0.3-1.5) into a HELLO tag on an incoming-call screen while the caption builds 'Scammers type your bank's name', and the tag peels off at 2.1-2.7. The tension is clear i…"
+     },
+     "story": {
+      "score": 6,
+      "note": "There is one through-line: the name tag is the caller ID. It shows how spoofing works (6-17), that the phone passes it on unchecked (17-21), that contacts make it look trusted (21-25), the fake alert and the money move (25-36), then a turn…"
+     },
+     "motion": {
+      "score": 6,
+      "note": "Much of the motion has intent: typing into the tag (6.6-8.8), the red string tracing laptop→provider→phone (14.3-16.8), the Contacts card sliding under the tag (22.3), the blue/red tag flip (36.8), the stamp landing on the cut (37.8-38.0),…"
+     },
+     "brand-world": {
+      "score": 3.5,
+      "note": "It is stitched from at least six looks: the wood-desk drawn phone (0-2.7, 21-25, 36-43), a 3D night city with moon and rain (2.8-6.0), a flat laptop UI (6.1-13.6), a beige node map (13.8-16.8), a neon lightning room (17.1-20.4), a stock ph…"
+     },
+     "craft": {
+      "score": 5.5,
+      "note": "Some scenes are built: the tag on the call screen with a circled number and a Contacts overlay (22.3-23.8), and the red string through the node graph (14.5-16.8). Others are thin: the laptop page is one tag on a beige panel (6.3-13.3), 25.…"
+     },
+     "type": {
+      "score": 5,
+      "note": "The heavy grotesk captions with one red keyword land on the voice ('bank's name' 1.5, 'Moving money to protect' 35.3, 'Call the number on your card' 40.0), and they are a working system. But they compete with a second tiny grey subtitle pi…"
+     },
+     "sound": {
+      "score": 4.5,
+      "note": "One voice runs from 0.2 to 41.2 over a constant bed. The loudness range is only 2.5 LU and there are no silences, so the music has no arc. The only gap is a brief dip near 21 s on the spectrogram. A few bright transient columns sit near th…"
+     },
+     "legibility": {
+      "score": 6,
+      "note": "The big captions are readable and well timed. The bottom subtitle pill is too small to read at phone size throughout (e.g. 3.0-6.0 'Its real number too.', 26-31). The node labels 'laptop'/'provider'/'your phone' (14.3-16.8) are tiny and pa…"
+     },
+     "authenticity": {
+      "score": 4,
+      "note": "Every interface is invented: a 'Caller ID' settings page that is just a name-tag form (6.3-13.3), a drawn 'Move money' banking app (32.3-35.6), and generic drawn call screens. None is a real provider page or a real iOS call or bank screen.…"
+     },
+     "ai_look": {
+      "score": 4,
+      "note": "Tells: scrambled/decoded text at 11.1-11.3; a light-ray burst and lightning as decoration at 17.1-20.3; a glitch/edge-detect frame at 20.5-21.0; a mono 'source: FTC' kicker at 26.1; the rubber-stamp 'SCAMMER' device at 38.0; invented UI (s…"
+     }
+    },
+    "root_causes": [
+     {
+      "at": "2.8-6.0, 13.8-21.0, 25.5-35.6",
+      "cause": "Stitched worlds: a 3D night city, a beige node map, a neon lightning room, a stock desk clip and cartoon hands cut between wood-desk phone scenes. The film never lives in one world."
+     },
+     {
+      "at": "6.1-13.6, 32.1-35.6",
+      "cause": "Invented UI: a made-up Caller ID settings page and a drawn banking app where the viewer expects real screens, which costs the trust a scam-warning film depends on."
+     },
+     {
+      "at": "11.1-11.3, 17.1, 20.5-21.0, 26.1, 38.0",
+      "cause": "AI-template devices: scrambled text, a light burst with lightning, an edge-detect glitch, a mono source kicker, and a rubber stamp."
+     },
+     {
+      "at": "0-43",
+      "cause": "Flat sound: one even, synthetic-sounding read over a constant bed (2.5 LU range, no silence), no hits on the peel, stamp or card swap, and a garbled line at 3.0-5.8."
+     },
+     {
+      "at": "0-43",
+      "cause": "Two caption systems: the tiny grey subtitle pill duplicates the kinetic captions and cannot be read, and the node labels are too small."
+     }
+    ]
+   }
+  },
+  {
+   "id": "cf-final",
+   "form": "launch",
+   "role": "anchor",
+   "score": 7.5,
+   "words": "good enough to upload",
+   "also": [
+    "explainer",
+    "showreel"
+   ],
+   "judged": {
+    "overall": 5.5,
+    "axes": {
+     "hook": {
+      "score": 5.5,
+      "note": "0.0-2.6: empty phone slots fill one by one with stock UGC clips while 'Every brand needs a new' types in. 2.6-3.1: a 'VIDEO' knockout over a soap clip. Something does happen, which beats pack-03/08's blurry lens for 1.3 s, but it is generi…"
+     },
+     "story": {
+      "score": 5,
+      "note": "The voice is the same pipeline list as pack-03/08 (research, pitches, panel, judge, boards, engines, looks, footage, narrators, judge, approval). 21.5-23.6 (pitches scored and struck out) and 41.6-45.3 (score below 8, sent back) are small …"
+     },
+     "motion": {
+      "score": 6,
+      "note": "There is real intent in several stretches: 15.0-19.1, the playhead scrubs and CUT markers and a motion path draw on the words. 21.5-23.8, scores count and cards re-sort and strike through. 36.0-37.6, waveform playheads, then George is pick…"
+     },
+     "brand-world": {
+      "score": 6,
+      "note": "Most scenes use the product's own UI and its own generated reels (cheetah, dominoes, lattice, vault recur from 13 to 45), which is one world. It is broken by stock UGC at 0-4.5 and 6.3-6.6, stock footage at 34.0-35.5 (justified by the word…"
+     },
+     "craft": {
+      "score": 6.5,
+      "note": "The scenes are built: the research collage resolving into the ideas panel (9.5-12.5), the timeline with playhead and waveform (15-19), the score grid (21.5-23.8), the stills judge with PASS/REDO pairs (27.3-29.5), the judge ring beside the…"
+     },
+     "type": {
+      "score": 4.5,
+      "note": "There is no system: a heavy wide grotesk ('Every brand', 'cut. move. sound.', 'real footage'), a display serif ('the studio', 'frame by frame.', 'Writers pitch the stories.', 'Judges the stills', the end card), mono ('built in code', 'cosl…"
+     },
+     "sound": {
+      "score": 5.5,
+      "note": "The same smooth narrator as pack-03/08 rides over one steady bed. Loudness range is 3.4 LU, and the only real drop is the fade at 53-55. There are some hits on cuts: a bright column at 3.0 (VIDEO), loud spikes at 30 (synthwave), 34 (footag…"
+     },
+     "legibility": {
+      "score": 6,
+      "note": "The hero words are big and timed to the voice. But the ideas list (11-12.5), the pitch-card text (20-23), the stills-judge labels (27-29), the final-judge sidebar (41-45) and the Channel UI (51-52.8) are too small to read in the time given…"
+     },
+     "authenticity": {
+      "score": 6,
+      "note": "The real coslynx site (8.3-9.3), the narrator waveforms (36-37.6), Library (38-38.8), the approval screen (45.5-47.3), Channel (51-52.8) and the product's own reels read as real. The identical purple avatar grid as 'viewers' (21.5-23), the…"
+     },
+     "ai_look": {
+      "score": 4.5,
+      "note": "Tells counted: one purple/dark studio grade over everything (0-55). A display serif plus heavy grotesk plus mono-label pairing (5.6, 15.5, 20.1, 27.5, 33.5, 53.8). Glow halos on the app icon (5.3-6.1, 49.1-50.8) and on the frosted ideas pa…"
+     }
+    },
+    "root_causes": [
+     {
+      "at": "0-55",
+      "cause": "The AI studio template is on every scene: purple/dark grade, a serif + heavy grotesk + mono mix, glows, light sweeps (4.8, 51.8, 54.3) and a scramble-decoded end card (53.0-53.5). The owner punishes …"
+     },
+     {
+      "at": "29.6-33.9",
+      "cause": "A synthwave laser grid, particle burst and dot-matrix '200+ LOOKS' stand in for the product's looks: 4 s of template decoration where the subject should be."
+     },
+     {
+      "at": "1.4-50.6",
+      "cause": "The story is the same feature list as pack-03/08 read over pictures. No single reel is followed, and there is no payoff where the finished film is seen."
+     },
+     {
+      "at": "0.0-6.6, 34.0-35.5",
+      "cause": "The hook and the 'real footage' beat are stock UGC and stock clips, so the film opens on generic footage rather than the product."
+     },
+     {
+      "at": "47.6-52.8",
+      "cause": "There is a near-empty lavender frame holding 'Nothing posts without you.' (48 is 40% frozen), then a logo on a glow, then a Channel UI too small to read."
+     }
+    ]
+   }
+  },
+  {
+   "id": "pilot-p1-r3",
+   "form": "launch",
+   "role": "anchor",
+   "score": 6.75,
+   "words": "bad font choice, too many AI-slop Claude-generated vibes",
+   "judged": {
+    "overall": 7.5,
+    "axes": {
+     "hook": {
+      "score": 7,
+      "note": "0.0-1.5: a number counts up on a purple blur, with an eyebrow label too small to read. That is a template opener. 2.1-2.9: the real GitHub Star button gets a red circle drawn round it. 3.5-4.5: a wobbly line is drawn under the voice's 'can…"
+     },
+     "story": {
+      "score": 8,
+      "note": "Setup at 0-5: it can't draw a straight line. Proof at 6-30: open it, draw, collaborate, it's encrypted, embed it. Turn at 30.4: 'And the wobble?', with silence at 31.5-32.3. The setting is clicked at 31.8-32.1 and the line straightens at 3…"
+     },
+     "motion": {
+      "score": 7.5,
+      "note": "Motion with intent: boxes drawn at 12.3-14.8, an arrow that follows a moved box at 15.5-16.6, collaborators' cursors building 'db' at 19.1-20.6, an underline drawn as the voice says it at 22.1-23.6, code typed at 26.5-27.8, and the line st…"
+     },
+     "brand-world": {
+      "score": 7.5,
+      "note": "One world for most of the film: Excalidraw's own canvas, toolbar, dialog, sidebar, hand-drawn font and hatch-fill wipe (40.1). It breaks at 0-2, 24-28 and 41-45, where the film moves onto a purple gradient stage with dark glass panels and …"
+     },
+     "craft": {
+      "score": 7.5,
+      "note": "Built scenes: real UI annotated with drawn red circles and arrows (16.8, 29.0), a layered diagram with live cursors (19-20), and the dialog with a drawn underline (22-23). Weaker: the invented 'server' glass card at 24.0-25.1, the code pan…"
+     },
+     "type": {
+      "score": 7,
+      "note": "Excalidraw's own handwritten face, used inside the picture, acts: 'no account' and 'no install' at 10.0-11.5, and 'what you're saying' with the strike-through at 38.1-39.8. It is mixed with a wide extended display face ('straight' at 4.5 a…"
+     },
+     "sound": {
+      "score": 7.5,
+      "note": "The spectrogram shows an arc: a sparse opening, a full bass drop at 5.3 as the logo lands, near-silence at 31.5-32.3 before the turn, bass back hard at 32.5, and another low hit at 41.0 on the logo. The voice is clear and the level is righ…"
+     },
+     "legibility": {
+      "score": 7,
+      "note": "Well led: the dialog sentence is held 21.3-23.8 and underlined as it is spoken, and '<Excalidraw />' (27.6) and 'MIT license' (28.8) are large. Hard to read: the 'GITHUB STARS' eyebrow at 0-1, the small tilted UI at 9.3-11.8 and 17.5-17.6,…"
+     },
+     "authenticity": {
+      "score": 8,
+      "note": "Real, current Excalidraw: toolbar (3.1), the welcome screen with 'Pick a tool & Start drawing' (8.3), the Share button and Excalidraw+ trial pill (18.1), the real Live collaboration copy (21-23), the real Sloppiness control (31.6), and the…"
+     },
+     "ai_look": {
+      "score": 6.5,
+      "note": "Tells counted: (1) one purple blurred 'studio' gradient at 0-2, 24-28 and 41-45; (2) a leaf/window shadow overlay on almost every scene from 3 to 40, plus light sweeps at 17.1 and 29.1, all decoration; (3) a scrambled-to-decoded text effec…"
+     }
+    },
+    "root_causes": [
+     {
+      "at": "24.0-26.3",
+      "cause": "The encryption beat is shown with an invented dark glass 'server' panel and ciphertext that decodes into an npm command. It is a made-up 'premium' device and a decode-text tell standing in for the re…"
+     },
+     {
+      "at": "0.0-2.0, 24-28, 41.0-44.9",
+      "cause": "A purple blurred gradient 'studio' stage, a leaf/blind shadow overlay across nearly every scene and light sweeps (17.1, 29.1) give a template grade that isn't Excalidraw's."
+     },
+     {
+      "at": "41.0-44.9",
+      "cause": "The end card sits for 4 s (motion median under 1). Its tiny mono URL and star line type on and are unreadable."
+     },
+     {
+      "at": "0.0-1.5",
+      "cause": "The opening is a count-up on a gradient under an unreadable mono eyebrow, a generic stats opener before the real hook arrives at 2.1-4.5."
+     },
+     {
+      "at": "4.5, 34.0, 39.0, 0-1, 43.3",
+      "cause": "Three type systems (wide extended display, mono labels, Excalifont) with no rule between them, which weakens the film's own handwritten voice."
+     }
+    ]
+   }
+  },
+  {
+   "id": "run4",
+   "form": "launch",
+   "role": "anchor",
+   "score": 5,
+   "words": "not a launch film, nothing cinematic, images slapped on the screen, no sound design, far too slow",
+   "judged": {
+    "overall": 5,
+    "axes": {
+     "hook": {
+      "score": 5,
+      "note": "0.1-1.0: 'MADE BY A GENERATOR' types over the padlock and the VO asks the question, so a tension is posed. But the picture is a drawn lock with decorative lightning shimmer, and nothing is revealed until the crack at 2.3. pack-05 opens on …"
+     },
+     "story": {
+      "score": 5,
+      "note": "The premise is good: guess, rewind, see the real source. It pays off once, at 9.8-11.1, when the cutout opens into the full clip and the Mixkit credit card types in. After that it becomes a list: 2 engines, 90+ looks, no generator, step by…"
+     },
+     "motion": {
+      "score": 5,
+      "note": "There is live motion with intent: tiles flip to stamps (3.5-6.6), the clip expands (9.8), the dropdown builds (12.5-13.0), the step list scrolls (21.5-24.1) and the pen draws labels (26.0-26.8). But 14.3-17.6 is the same padlock with text …"
+     },
+     "brand-world": {
+      "score": 4.5,
+      "note": "At least four worlds are stitched together: the dark rain-and-lightning padlock render (0-2.6, 14-17, 34), cream paper collage with flat illustrations (3-10, 18-20, 28-33), dark real UI (11-14, 21-24) and a blue halftone version (15.6-17.6…"
+     },
+     "craft": {
+      "score": 5,
+      "note": "There are built moments: the filmstrip grid with stamps (4.0-6.6), the credit card typing over the clip (10.3-11.1) and the hand-drawn source tags (26.0-27.1). But the one padlock image is reused four times (0, 14.3, 27.3, 34.3). The grey …"
+     },
+     "type": {
+      "score": 4,
+      "note": "Four voices with no system: purple condensed caps, mono typewriter (credit card 10.3, price card 30.1-31.3), hand-lettered red caps (26.1) and small sans captions on a smudged dark backing. A tofu-like box glyph blinks after 'MADE BY A GEN…"
+     },
+     "sound": {
+      "score": 4.5,
+      "note": "One narrator runs wall to wall. Loudness range is 2.5 LU, there is no silence, and the spectrogram shows continuous voice harmonics with little arc. The single dropout at about 24.4, where it cuts back in on the filmstrip wall, is the only…"
+     },
+     "legibility": {
+      "score": 4,
+      "note": "Captions are about 3% of frame height with a blurred backing. The 'No more AI slop' card is on screen about 0.5 s (13.8-14.2) in small type. The credit card text is small mono. At 24.3-27.1 the scrolling grid has tiny tags and a caption bu…"
+     },
+     "authenticity": {
+      "score": 5.5,
+      "note": "The upload form and step list (11.3-14.2, 21.1-24.1) are real, current product UI handled plainly, and the Mixkit clip is honestly credited. Against that: the drawn padlock with lightning reads as a generic render, the flat illustrations a…"
+     },
+     "ai_look": {
+      "score": 4.5,
+      "note": "Tells counted: (1) condensed display plus mono typewriter labels plus neutral sans captions, the default pairing (10.3, 30.1); (2) type-on and decode effects on the credit and price cards (10.3-11.1, 30.1-31.3); (3) a glitch box glyph on t…"
+     }
+    },
+    "root_causes": [
+     {
+      "at": "1.8-27.9",
+      "cause": "The rewind premise is spelled out once, at 9.8-11.1, then dissolves into a list of claims (2 engines, 90+ looks, no generator, step by step) read in a garbled script, so the viewer never gets the 'ah…"
+     },
+     {
+      "at": "0-2.6, 14.3-20.8, 34.0-34.5",
+      "cause": "A drawn padlock with lightning, rain and halftone stands in for the subject and is reused four times. Stats are stacked on it, and a grey blur block (18.1-19.5) reads as a broken frame. This is the A…"
+     },
+     {
+      "at": "0.8-34.5, 10.3-11.1, 26.0, 30.1-31.3",
+      "cause": "The type has no system: condensed caps, mono typewriter decode, hand lettering and tiny smudged sans captions, plus a tofu-like glyph blinking after the tag for the whole film."
+     },
+     {
+      "at": "27.8-33.8",
+      "cause": "The price card holds for about 6 s with only small print typing on and a ring drawn (motion median about 0.5), so the film ends on a dead slide."
+     },
+     {
+      "at": "0-34.5",
+      "cause": "A flat, continuous synthetic-sounding narrator (LRA 2.5 LU, no silences) with almost no hits on the stamp flips, the clip expand or the label strokes."
+     }
+    ]
+   }
+  },
+  {
+   "id": "cf-v2",
+   "form": "launch",
+   "role": "anchor",
+   "score": 4.5,
+   "words": "lifeless, stock footage put together, lifeless captions",
+   "judged": {
+    "overall": 4.5,
+    "axes": {
+     "hook": {
+      "score": 4,
+      "note": "0-1.3: a blurred lens abstraction that says nothing, silent until 1.0; 1.4-3.4: a generic stock ring-light shot under a word-by-word caption. Same as pack-08's hook. pack-06 opens with a grid of brand slots filling in and VIDEO knocked out…"
+     },
+     "story": {
+      "score": 4,
+      "note": "The script names a pipeline (research → pitches → judge → board → engines → footage → narrator → music → final judge → approval), but it is a list of claims read over pictures. The one turn, the score dial failing at 6.4 and passing at 8.6…"
+     },
+     "motion": {
+      "score": 4,
+      "note": "The measurement says busy (112 cuts per minute), but much of it is decoration. 21-23: the pitch cards sit while the voice runs. 23.6-25.0: one card holds alone on blur. 28.3-29.6: the stills grid is frozen. 36-37: the waveform list is near…"
+     },
+     "brand-world": {
+      "score": 3,
+      "note": "Three worlds are stitched together: warm stock footage (1.4-4.6 ring light, flat-lay, espresso; 34-35.5 Shibuya, makeup, two faces), 3D renders under giant caps (16-19), and purple app crops (7-15, 19-29, 36-49). The 'real footage' section…"
+     },
+     "craft": {
+      "score": 4,
+      "note": "Real app screens appear, but tilted, blurred and cropped so they show nothing (6.8-8.3, 25.3-26, 45.5-49). Other scenes are a big word over a clip (3.5-4.6, 16-19.3, 30-34, 39.6-40.5), a list of cards (19.5-25) or a still in a box (40.8-42…"
+     },
+     "type": {
+      "score": 3,
+      "note": "Four styles with no system: a grotesk word-by-word caption (1.4-3.4, 10-12.5, 25.5-29.8, 45.5-49), heavy condensed caps (3.5-4.6, 16-19.3, 30-34, 39.6-40.5), a didone serif (4.8-6.8 'built a studio', the pitch cards, the 51-55 tagline) and…"
+     },
+     "sound": {
+      "score": 4,
+      "note": "One synthetic-sounding read runs wall to wall over one dense bed (loudness range 3.5 LU), with low swells at about 30 s and 50 s and no silence used except dead air at 52.9-55.5 after the tagline. Hits are not clearly tied to the cuts in t…"
+     },
+     "legibility": {
+      "score": 4,
+      "note": "Product screens are unreadable by design: blurred, skewed crops at 6.8-8.3, 25.3-26, 37.8-38.8 and 45.5-49 (text cut off at the left edge). Ten cuts in 1.5 s at 39.1-40.5 cannot be read. Big caption words read fine, as do the dial (42.8-45…"
+     },
+     "authenticity": {
+      "score": 5,
+      "note": "The product UI is real (the coslynx.com site at 8.5-9.5, the ideas card, the approval screen), but it is shown smeared rather than working. The 3D vault, cubes and spectrogram (16-19.3) and the 'water' illustration (40.8-42.7) read as gene…"
+     },
+     "ai_look": {
+      "score": 4,
+      "note": "Tells: (1) the serif + mono kicker + grotesk pairing throughout (4.8 serif, 7.1 mono 'STEP 01', 10 grotesk); (2) mono labels typed on letter by letter (7.3 'RESE▌', 37.8 'PI▌', 40.8 'FINAL J▌'); (3) one purple-on-black 'studio' grade with …"
+     }
+    },
+    "root_causes": [
+     {
+      "at": "1.4-4.6, 34-35.5, 39-40.5",
+      "cause": "Stitched stock footage (ring light, flat-lay, espresso, Shibuya crossing, makeup brushes, stock faces) illustrates the words instead of showing the product, which is exactly what the owner marked pac…"
+     },
+     {
+      "at": "6.8-8.3, 25.3-26, 37.8-38.8, 45.5-49",
+      "cause": "The real app is shown tilted, blurred and cropped behind light sweeps, so the viewer never sees it work."
+     },
+     {
+      "at": "21-25, 28.3-29.6, 40.8-42.7, 49.3-55.5",
+      "cause": "Held slides: the pitch cards sit, one card holds alone on blur, the stills grid freezes, the 'water' card sits, and the logo end card holds about 6 s with 2.6 s of silence."
+     },
+     {
+      "at": "4.8-55.5",
+      "cause": "A template look throughout: serif + typed mono kickers + grotesk captions, one glowing purple grade, frosted glow cards, 3D vault and cube renders (16-19.3)."
+     },
+     {
+      "at": "0-55.5",
+      "cause": "A feature list read by a synthetic-sounding voice over one flat bed; the only shown turn is the score dial at 42.8-45."
+     }
+    ]
+   }
+  },
+  {
+   "id": "cf-v3",
+   "form": "launch",
+   "role": "anchor",
+   "score": 4.5,
+   "words": "lifeless, stock footage put together, lifeless captions",
+   "judged": {
+    "overall": 4.5,
+    "axes": {
+     "hook": {
+      "score": 3,
+      "note": "0-1.3 s is an out-of-focus stock lens blur with nothing to read, then a stock ring-light clip with the caption typing word by word (1.4-3.4). This is identical to pack-03's hook. Pack-06 opens on a grid of brand reels filling in, pack-07 o…"
+     },
+     "story": {
+      "score": 4,
+      "note": "A pipeline list read over pictures: research → writers → judge → board → engines → footage → narrator → music → final judge → approval. The one turn is 42.8-45.2, where the gauge stops at 6.4, 'back to be fixed', and climbs to 8.6. Much of…"
+     },
+     "motion": {
+      "score": 4,
+      "note": "Busy cuts (110 per minute) but many held stretches: the writers' cards sit at 20.6-23.3, the stills grid at 27.5-29.7, '200+ LOOKS' on black at 32.6-33.9, the audition rows at 35.8-37.0, the water card at 40.8-42.7, the end card at 49.5-55…"
+     },
+     "brand-world": {
+      "score": 3,
+      "note": "Stitched. Stock clips (ring light, honey, espresso, Shibuya crossing, makeup brushes, a woman in bed, a bearded man, a clock face, the Eiffel tower, an Alps train) sit beside tilted purple product UI and 3D renders (CUT./MOVE.), each with …"
+     },
+     "craft": {
+      "score": 4,
+      "note": "Most scenes are one big word over a clip ('WEEK.' 3.8, 'EVERY BEAT.' 40-40.5) or a list of white cards on a blurred photo (19.5-25). The UI is shown cropped and tilted rather than handled with care (7-8.3, 38-39, 45.5-49). Built moments: t…"
+     },
+     "type": {
+      "score": 3.5,
+      "note": "Four voices with no system: a condensed heavy display ('WEEK.', 'CUT.', '200+ LOOKS'), a book serif ('built a studio', 'the best one.', 'frame by frame.'), a grotesk for captions, and mono kickers ('THE WRITERS' ROOM', 'STILLS JUDGE · AGAI…"
+     },
+     "sound": {
+      "score": 4,
+      "note": "One narrator over one bed. The loudness range is 2.6 LU and the spectrogram shows a flat wall with no build, drop or held silence until the 52.9 s tail. The bright columns sit near the 8-10 s and 39-40 s cut runs, but no hit marks the gaug…"
+     },
+     "legibility": {
+      "score": 5,
+      "note": "The captions are large and readable. The product UI is tilted and cropped off the left edge, so its text cannot be read in time: 7.0-8.3 (step list), 38-39 (music UI), 45.5-48.8 (approval UI). The small mono kickers and pitch-card labels (…"
+     },
+     "authenticity": {
+      "score": 5,
+      "note": "The product UI looks real but is never shown working clearly, only tilted fragments. The 'real footage' at 34-35.5 is unrelated stock faces, which undercuts the claim it illustrates. The CUT./MOVE. renders (16-18) and the generated-look ou…"
+     },
+     "ai_look": {
+      "score": 3.5,
+      "note": "Tells: the default pairing of serif + mono kickers + grotesk, throughout (5.0, 20, 24.5, 27). Mono labels typed with a block cursor ('STEP 01 · RESE▌' 7.3, 'PI▌' 37.8, 'FINAL J▌' 40.8). A frosted, glowing card at 11.3-12.3. The 'premium' g…"
+     }
+    },
+    "root_causes": [
+     {
+      "at": "1.4-5.0, 29.8-35.5, 39-40.6",
+      "cause": "Stitched stock footage illustrates the words (ring light, honey, espresso, Alps train, Eiffel tower, Shibuya crossing, random faces). This is exactly what the owner marked pack-03 down for, and it is…"
+     },
+     {
+      "at": "19.5-25, 27.5-29.7, 32.6-33.9, 35.8-37, 40.8-42.7, 49.5-55.5",
+      "cause": "Lifeless holds: cards and grids slide in and sit, a word on black, and a 6 s frozen end card."
+     },
+     {
+      "at": "5.0, 7.3, 11-12, 20-29, 37.8, 40.8, 43-45, 49-55",
+      "cause": "An AI template look: serif + mono kicker + grotesk, typed mono labels with a cursor, frosted glow cards, a purple vignette grade, light-sweep stripes."
+     },
+     {
+      "at": "0-1.4",
+      "cause": "A blurred stock lens with no subject or tension opens the film."
+     },
+     {
+      "at": "0-52.9",
+      "cause": "One flat music bed under the voice, with no arc and no hits on the film's turn at 43.6."
+     }
+    ]
+   }
+  },
+  {
+   "id": "run5",
+   "form": "launch",
+   "role": "anchor",
+   "score": 4,
+   "words": "4/10",
+   "judged": {
+    "overall": 5.5,
+    "axes": {
+     "hook": {
+      "score": 4.5,
+      "note": "0-3.0: a dim, dark form fills the frame. The brief types in at about 10 px with a small caption 'give it anything.' above it, and a talking-head thumbnail pops in at 2.3. Nothing a scroller can read or feel. pack-07 opens with big keys bei…"
+     },
+     "story": {
+      "score": 6,
+      "note": "There is a clear line: brief (0-3), agents work (8-16), sourced scripts (16-24), no generators (24-32), sign-off (6.6, 32-38), the finished reel (41-46), 'made by content factory.' over the same brief (46-50). It's a real meta payoff the e…"
+     },
+     "motion": {
+      "score": 4.5,
+      "note": "Real cursor work and camera moves over the UI do show something (tilt at 4.5-5.8, checkbox at 6.6, highlight stepping down at 12-15, ring drawn at 17.0-18.5, push-in at 41.3). Dead stretches: 8-10 (90% of steps frozen), 22-24 the panel sit…"
+     },
+     "craft": {
+      "score": 5,
+      "note": "Most scenes are a desktop UI cropped into portrait with one caption above it (0-23, 38-41, 46-50). The ring and line at 17-23 are a good touch, but 24-31 is postage-stamp thumbnails in empty space, 32-38 is a word on a gradient, and the en…"
+     },
+     "type": {
+      "score": 5,
+      "note": "One neutral grotesk throughout, top-centre, all lowercase, every line typed on with a blinking cursor and wiped off letter by letter (11.5-11.8, 15.5-15.8, 27.8-28.3). It's consistent, but there's no hierarchy or scale change and the type …"
+     },
+     "sound": {
+      "score": 5,
+      "note": "Music only, no voice. It has a shape: a loud open, a drop to -42 LUFS at 33-34 under the question, and a swell from 38 to 50 into the reel reveal. The spectrogram shows tonal blips that roughly follow the typing, but there are no clear hit…"
+     },
+     "legibility": {
+      "score": 4.5,
+      "note": "Captions are readable. The UI that is supposed to prove each claim is not: labels like 'Needs sign-off…' (6-8), the progress list (8-15) and the hook lines (16-23) are about 10 px tall on a phone. The output thumbnails (24-31) are tiny, an…"
+     },
+     "authenticity": {
+      "score": 7.5,
+      "note": "It's a real, current, captured app (localhost form, real progress steps, real board) with a real cursor. No warped faces or melted lettering. The embedded reel's illustrations and padlock are the product's own drawn output. The form looks …"
+     },
+     "ai_look": {
+      "score": 6,
+      "note": "Tells: one dark grade with a purple radial glow under every frame (0-56); typewriter-plus-cursor captions as the single device throughout (0-50); a glowing purple app-icon end card (50-56); a soft glowing cursor halo. There's no serif/mono…"
+     }
+    },
+    "root_causes": [
+     {
+      "at": "32-38, 50-56",
+      "cause": "Dead stretches: 6 s of typed text on an empty gradient, then an end card frozen for 3.5 s with the music cut at 50.8, so the film ends in 5 s of silence over a still."
+     },
+     {
+      "at": "24-31, 41-45",
+      "cause": "The proof (what it actually made) appears as tiny thumbnails idling in a purple void, then as a 5-cuts-per-second flicker nobody can read, so the payoff is told rather than seen."
+     },
+     {
+      "at": "0-23, 38-41, 46-50",
+      "cause": "A desktop UI cropped into portrait, so every label that carries the story is about 10 px and unreadable on a phone."
+     },
+     {
+      "at": "0-3",
+      "cause": "The hook is a dim form being filled at small size. The setup line 'a launch film for Content Factory' can't be read, so the meta payoff has nothing to land on."
+     },
+     {
+      "at": "0-56",
+      "cause": "The same typewriter-cursor caption for every line, under a single purple-glow grade, with no voice. It reads as a template and has no hierarchy."
+     }
+    ]
+   }
+  },
+  {
+   "id": "redacted-credits",
+   "form": "showreel",
+   "role": "anchor",
+   "score": 5,
+   "words": "didn't follow my vision of a show reel: multiple kits; same text everywhere; bad sfx (its first version was about 6.5)",
+   "job": "2026-11-12-reel-a-showreel-about-a-system-kept-vague-it-never-sa-92f24b",
+   "judged": {
+    "overall": 7.5,
+    "axes": {
+     "hook": {
+      "score": 7,
+      "note": "hook.jpg 0.0-1.7: the burin cuts copper lines from frame 1 and carves 'ENGRAVED BY' (1.1-1.5) over a black bar, so a real action and a question (made by whom?) start inside 2 s. But the frame opens dark and low-contrast, with the small ova…"
+     },
+     "story": {
+      "score": 7,
+      "note": "One clear spine. Every scene is a credit for how the same horse was made ('ENGRAVED BY' 1.5, 'LIT BY' 6.1, 'SET BY' 10.5, 'ENCODED BY' 16.3), each name redacted. The credits roll (28.3-33.8) gathers them, and the turn is the bars all readi…"
+     },
+     "motion": {
+      "score": 7.5,
+      "note": "Movement carries the eye from shape to shape, with few hard stops: eye to lens (3.0-5.8), lens to edge-on line to paper (9.3-10.1), paper to flash bar to projected horse to TV (13.8-14.8), static to horse grid (17.1-17.8), wall tiles flipp…"
+     },
+     "craft": {
+      "score": 7.5,
+      "note": "Most scenes are built: line-hatched copper with the burin and carved type (0-3); a lens with ring, glint and inverted image (6.1-9.1); debossed letterpress paper with an inked horse (12.0-13.6); CRT pixelation into static (16.0-17.3); a cr…"
+     },
+     "type": {
+      "score": 7.5,
+      "note": "There is one system: a condensed sans cast into each material, carved by the burin in copper (1.0-1.5), letterpressed in ink (10.1-10.5), grey on the CRT (16.0), and copper with inline engraving for the CTA (36.6-37.3). The words sit in th…"
+     },
+     "sound": {
+      "score": 7,
+      "note": "No voice, by design. sound.jpg: the music changes section at each scene change (2.3, 6.6, 10.6, 14.5, 18.5, 27.0), with bright columns on those cuts, and it builds from about -19 LUFS (4-10 s) to -12 (27-33 s). There is a near-silent drop …"
+     },
+     "legibility": {
+      "score": 7,
+      "note": "The main labels read well: 'ENGRAVED BY' (1.5-3.0), 'LIT BY' on the ring (6.1-9.1), 'SET BY' (10.5-13.6), 'ENCODED BY' (16.3-17.3), and the CTA is big and on screen for 3.4 s (36.6-40). Lost: the payoff text 'ONE SYSTEM' inside every bar i…"
+     },
+     "authenticity": {
+      "score": 7.5,
+      "note": "A drawn and printed world, made on purpose. The horse silhouettes follow the real Muybridge plates (12.0-14.5), and the engraved line work holds together close up (3.3-4.3), with no warped forms or melted lettering. Small breaks in trust: …"
+     },
+     "ai_look": {
+      "score": 7,
+      "note": "Tells counted: (1) a glitch/double-image entrance on the 'ENCODED BY' tag (16.0, 17.5); (2) a spotlight pool and vignette as stage dressing around a looping horse (19.6-24.8); plus a minor one, the bulk rows of plausible '... BY' credits a…"
+     }
+    },
+    "root_causes": [
+     {
+      "at": "19.6-27.8",
+      "cause": "The longest beat is the flattest. The spotlight horse gallops in place for ~5 s with only its line style shifting, with no camera move and no new shape (motion median 5.5-7). It then pulls back into a dark wall of tiny spotlit horses that …"
+     },
+     {
+      "at": "33.8-34.1",
+      "cause": "The payoff, every redaction bar filling with 'ONE SYSTEM', is on screen for about 0.2 s before it collapses. Most viewers only get the plain card that follows, and lose the film's cleverest moment."
+     },
+     {
+      "at": "34.3-36.5",
+      "cause": "The climax card is a big word on blank paper, held near-still for 1.3 s (median ~2.9), with 'ONE' tiny. The exit to the CTA then shows a smeared tool streak and a stair-stepped blocky paper tear (35.6-36.1) that reads as a render glitch."
+     },
+     {
+      "at": "0.0-1.5",
+      "cause": "It opens dark, low-contrast and silent (-70 LUFS at 0 s, first hit at 2.3 s). The horse oval is small in the middle of a tall frame, and the redaction question only appears at 1.5 s."
+     },
+     {
+      "at": "16.0-17.5",
+      "cause": "'ENCODED BY' enters with a glitch/double-image effect, the film's clearest machine-template tell. Earlier, in b2-lens (6.1-9.1), the inverted horse inside the lens reads as a horse tumbling, not as optics."
+     }
+    ]
+   }
+  },
+  {
+   "id": "cp-button",
+   "form": "explainer",
+   "role": "anchor",
+   "score": 3,
+   "words": "no context in the hook, so bad quality, the material stage collected so much but the video was just that one screen overlay",
+   "job": "2026-11-24-reel-no-content-protection-button-heres-why-and-why-t-7c52f8",
+   "judged": {
+    "overall": 5.67,
+    "axes": {
+     "hook": {
+      "score": 5.33,
+      "note": "hook.jpg 0.0-2.8: the line 'No Content Protection button? You didn't miss a setting.' speaks straight to this problem-aware viewer. But the picture is type over a phone blurred past reading (motion median 1.2-1.6). The three italic quotes stack in the top-lef…"
+     },
+     "story": {
+      "score": 6,
+      "note": "There is one cause and effect, with a turn this viewer likely doesn't know: it only runs forward (7.7-11.9). That turn is shown well at 9.0, as a purple 'the day you're in' line laid across Instagram's own list with Protected rows above it and bare rows below…"
+     },
+     "motion": {
+      "score": 4.67,
+      "note": "Whip pans with real blur at 7.0-7.5, 16.0-16.5 and 22.3-23.0 hand each scene on. The camera rides down the list at 7.5-12.3 (median 5-12), and the pen marks draw on at 5.1, 9.0, 15.5, 19.0 and 24.1. The rest is captions over stills. 0-6.9: typing over a slow …"
+     },
+     "craft": {
+      "score": 4.83,
+      "note": "Each scene is one phone on the field with type laid over it. 0-7.0: the phone is blurred past reading under the text, then a white paragraph card with a drop shadow is dropped on top. 7.5-16.0: the phone is cropped at the top, with the lower 45% empty magenta…"
+     },
+     "type": {
+      "score": 5,
+      "note": "Host Grotesk for claims with Newsreader Italic for quotes is a pairing cast for this film. But it is buried under stock word-by-word black caption pills with key words boxed in purple ('largely' 5.1, 'forward' 8.8, 'won't cover' 12.0, 'no credit' 14.3-14.8, '…"
+     },
+     "sound": {
+      "score": 5.33,
+      "note": "A clear narrated voice runs over a flat bed: loudness range 1.7 LU, every second between -11 and -15 LUFS, no silences. There are few designed moments: a low hit at about 8.5 as 'It only runs forward' lands, and a short drop at 20.1 into a strong low swell at…"
+     },
+     "legibility": {
+      "score": 5.17,
+      "note": "The hook lines are big and clear (0-2.8), and the URL is readable (20.5-22.3). The problems: at 2.8-7.0 the card asks for about 50 words of small grey text in 4 s, while the pills run a different, shorter line beneath and the card reads ahead (Tools, apply). …"
+     },
+     "authenticity": {
+      "score": 6.17,
+      "note": "The screens are Instagram's own current launch material. The comment wall and the apply form are recorded as scout fails and shown as type, not rebuilt. But the 2.8-7.0 eligibility quote is a white card standing in for a public page, with no scout fail record…"
+     },
+     "ai_look": {
+      "score": 6,
+      "note": "Using Instagram's own image and palette as the world keeps it clear of the purple studio look of pack-25, pack-24 and pack-21, but the caption layer reads machine-made. Tells counted: (1) stock word-by-word caption pills with key words highlighted, 3.1-27.6. …"
+     }
+    },
+    "root_causes": [
+     {
+      "at": "9.0-16.0",
+      "cause": "The reveal is told over a list that stops acting. After the line lands at 9.0 the camera slows, and from 12.3 to 15.4 the list sits still while only the pills change. The idea's proof, new reels going Protected on their own while old ones stay bare, is never seen. Instead the words 'not covered' an…"
+     },
+     {
+      "at": "9.5-15.9",
+      "cause": "The reveal is labels on a still screen, not something you see happen. The list barely moves from 13.0 to 15.9 (median 2.2 to 1.1) while 'not covered' tags and an 'added by hand' oval pop on. The same pattern repeats at 17.5-21.9 (a 4.5 s hold while 'Apply today' types in) and at 24.0-26.8 (a circle…"
+     },
+     {
+      "at": "8.1-15.4",
+      "cause": "Stock reel caption pills (black boxes, word by word, key words lit purple) run from 3.1 to 27.6 and repeat lines already on screen. 'It only runs forward.' types as a headline while the pill says 'But it only runs forward.' (8.1-9.3). The 'From enrolment...' note reads a different sentence from the…"
+     }
+    ]
+   }
+  },
+  {
+   "id": "twin-t6",
+   "form": "explainer",
+   "role": "anchor",
+   "score": 6.5,
+   "words": "6.5 is fair (the story 6.5 and the picture 6.5)",
+   "job": "2026-11-30-reel-make-one-of-chatgpts-launch-tweet-by-sam-alt-man-c59a76",
+   "judged": {
+    "overall": 5.5,
+    "axes": {
+     "hook": {
+      "score": 6,
+      "note": "0.0-1.6: real footage of Sam Altman with 'ChatGPT', a small @sama header and a date row rolling from 30 back to 15, over the line 'Two weeks before ChatGPT, Meta launched its own AI.' That is context and a tension most viewers don't know, unlike the context-fr"
+     },
+     "story": {
+      "score": 6.5,
+      "note": "One clear story with a turn: Galactica made things up and was pulled in two days (1.6-13.6). ChatGPT made the same errors (13.8-17.4) and the turn 'Same mistake.' is shown with Black's and Ng's real tweets stacked (17.5-18.1). The cause, the launch post's prom"
+     },
+     "motion": {
+      "score": 5,
+      "note": "Median 3.42. Most movement is text swapping or highlighting over a capture under a slow push. Two moves carry meaning: the live typing into Galactica's search box (1.6-4.5) and the date row rolling 30 to 15 and back (0.9-1.6, 36.6-37.3). One hand-off works: th"
+     },
+     "brand-world": {
+      "score": 6,
+      "note": "There is a real thread: the date row from 0.0 to 39.7, the dark X embed card and the brand's black, white and purple. It is one world, the late-2022 internet record, with good hand-offs: Ng's screenshot into his tweet at 16.0, the two tweets stacked at 17.5, t"
+     },
+     "material": {
+      "score": 7.5,
+      "note": "The real thing sits on almost every named claim: the Galactica demo page (1.6-4.5), 'have paused the demo' (4.1), a Galactica paper (4.6-7.4), Black's, LeCun's and Ng's tweets (7.5-17.4), the real abacus answer (13.8), the VentureBeat quote (18.3-22.8), the Pa"
+     },
+     "frame-fill": {
+      "score": 6,
+      "note": "Most beats fill the frame with the capture: the LeCun cut-out on a full purple ground (9.6-13.6), the article (18.3-22.8), the screenshot pile (28.8-31.5). Dead areas: 31.6-33.5 has the bottom 40% black except a small caption and a small 'GPT-5.6 accelerates O"
+     },
+     "craft": {
+      "score": 5.5,
+      "note": "Each scene is one capture plus one text treatment (a pulled line, a highlight, a swap) under a slow push. The layered builds are the LeCun cut-out under his tweet on purple (9.6), Pineau cut out over the article (18.3) and the answer nested in Ng's tweet (16.0"
+     },
+     "type": {
+      "score": 5,
+      "note": "There are three styles with no system: a light grotesque for pulled tweet lines, a small bold sans for word-by-word captions, and a heavy high-contrast display serif with one purple word for the payoff lines ('Same mistake.' 17.5, 'Promise less, and let them p"
+     },
+     "sound": {
+      "score": 5.5,
+      "note": "A clear narrated voice over a flat bed: loudness range 2 LU, no silence of 0.4 s. Two short dips mark turns: just after 'Happy?' (about 13.4-13.7) and before the Pineau beat (about 18.0-18.3). The low end swells from about 29 s through 37 s, then a sustained t"
+     },
+     "legibility": {
+      "score": 5.5,
+      "note": "The pulled lines are big and clear. Problems: the screenshots that carry the payoff are unreadable (28.8-31.5). 'Introducing Gemini 3.7 Fl' is cut at the frame edge (31.6-33.5). Grey 'most intelligent workhorse model yet' sits low-contrast in white chips (34.3"
+     },
+     "authenticity": {
+      "score": 7.5,
+      "note": "Real captured interfaces and footage throughout: X embeds with real headers, the Galactica demo, the real abacus answer, the VentureBeat page, Sam Altman on video, and current Gemini, OpenAI and Anthropic launch pages (31.6-36.0). There are no image-generator "
+     },
+     "ai_look": {
+      "score": 5.5,
+      "note": "The real footage and captures keep it clear of the purple studio look of pack-25, 24 and 21. But the finish reads as the tweet-card explainer template. Tells: (1) the voice set word by word as a small caption while it is said (4.8-7.4, 28.8-33.5), plus a grey-"
+     }
+    },
+    "root_causes": [
+     {
+      "at": "0.0-4.5, 26.5-39.7",
+      "cause": "The ask's core is Sam's ChatGPT tweet, on this day four years ago, and it is not what the film is framed on. The first 23 s are Meta's Galactica. The whole tweet first appears at 26.5. The day is a date row with an unlabeled 30, with no month, no year and no 'today', and 'Four years on' is first hea"
+     },
+     {
+      "at": "28.8-31.5",
+      "cause": "The film's reveal, that to a player a wrong answer is a screenshot, is told over a tossed pile of unreadable screenshots with a word-by-word caption. The proof, people sharing ChatGPT's mistakes as jokes, is never seen."
+     },
+     {
+      "at": "1.6-28.7",
+      "cause": "There is one composition and one kind of material, beat after beat. A tweet header with a line pulled big and the rest blurred carries seven beats (1.6, 7.5, 9.6, 16.0, 23.0, 26.5, 36.1). Motion is mostly text swapping on a held card: LeCun sits 9.6-13.0 and the end holds 37.3-39.7."
+     },
+     {
+      "at": "4.8-36.0",
+      "cause": "A caption and marker layer reads machine-made: the voice typed word by word as small captions (4.8-7.4, 28.8-33.5), the grey-to-white word reveal on every pulled line, a purple highlight on every key phrase (17.0, 24.8-26.3, 34.3-36.0), and a display serif with one purple word for the payoff lines."
+     },
+     {
+      "at": "31.6-39.7",
+      "cause": "The ending loses the film. Three launch pages flash past in 2.4 s with a cropped headline and a black lower third (31.6-33.5). The film then closes on a type card on plain black with no sound landing: a flat 2 LU bed with no pause or hit under 'Promise less, and let them play'."
+     }
+    ]
+   }
+  },
+  {
+   "id": "proof-squoosh",
+   "form": "explainer",
+   "role": "anchor",
+   "score": 1,
+   "words": "Very trashy... the video quality isn't even 1% like orion or any other good ai editor",
+   "job": "2026-11-29-reel-proof-reel-a-test-never-posted-a-doing-it-reel-t-0e7d0a"
+  },
+  {
+   "id": "faces-take-c",
+   "form": "explainer",
+   "role": "anchor",
+   "score": 5,
+   "words": "Take C is... Uh like average I'd say, 5. Like it's clean, but again not something 10",
+   "job": "2026-11-30-reel-why-ai-video-stopped-melting-faces-and-why-it-st-3ed471-t2"
+  },
+  {
+   "id": "chatgpt-t1",
+   "form": "explainer",
+   "role": "anchor",
+   "score": 5,
+   "words": "So no kits used in it ? Way to plain, bland less story telling, bad voicelines and voice over. 5/10",
+   "job": "2026-11-30-reel-make-one-of-chatgpts-launch-tweet-by-sam-alt-man-5ed2f4-t1"
+  }
+ ]
+}

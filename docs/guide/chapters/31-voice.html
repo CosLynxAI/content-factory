@@ -1,0 +1,86 @@
+<section class="unit chapter" id="voice" data-num="11" data-part="C" data-title="The voice" data-sub="Your own, Kokoro on your computer, or ElevenLabs; direction and word timings">
+<header class="ch-head">
+  <span class="num">Chapter 11</span>
+  <h1>The voice</h1>
+  <p class="lede">Most viewers start muted. The ones who turn the sound on are the ones who stay, send and come back. The voice is where they decide whether a person made this.</p>
+</header>
+
+<h2>Three ways to a narration</h2>
+<table>
+  <tr><th style="width:34mm">Voice</th><th style="width:30mm">Licence, cost</th><th>When</th></tr>
+  <tr><td>Your own</td><td>Free</td><td>Always the most trusted. A phone's voice memo in a quiet room, held a hand's width from your mouth, beats a studio microphone in an echoing one.</td></tr>
+  <tr><td>Kokoro-82M</td><td>Apache-2.0, free, runs on a CPU</td><td>An open text-to-speech model with a range of English voices. It is private and free. It sounds plainer than the best paid voices, but it is clean and consistent.</td></tr>
+  <tr><td>ElevenLabs</td><td>Paid plans include commercial use. The free plan does not, and it asks for attribution (check the current terms)</td><td>The most natural synthetic reads, with word timings. Worth it if you post often and do not narrate yourself.</td></tr>
+</table>
+<p>Synthetic narration is AI-generated audio, whichever tool makes it, so turn on the platform's AI label when you post. Never clone a real person's voice without their written consent.</p>
+
+<h2>Recording yourself</h2>
+<ul>
+  <li><b>Record the whole script in one take.</b> The voice runs over the cuts and the read has one shape. Record it three times and keep the best.</li>
+  <li><b>Soft room, close microphone.</b> Anything soft kills the echo that makes home recordings sound cheap, such as curtains, a wardrobe of clothes or a duvet over your head.</li>
+  <li><b>Ten seconds of silence</b> at the start, so a noise reduction filter can learn the room.</li>
+  <li><b>Talk to one person.</b> Picture the panellist from chapter 2 and explain it to them. "Presenting" is the voice people scroll past.</li>
+</ul>
+
+<h2>Kokoro on your computer</h2>
+<pre><span class="c">// npm i kokoro-js   (Node 22 or newer)</span>
+import { KokoroTTS } from "kokoro-js";
+const tts = await KokoroTTS.from_pretrained("onnx-community/Kokoro-82M-v1.0-ONNX",
+  { dtype: "q8", device: "cpu" });
+const audio = await tts.generate(
+  "Your key is just a row of heights. Inside, springs press a stack of pins down into every slot.",
+  { voice: "af_heart" });          <span class="c">// tts.list_voices() lists the rest</span>
+audio.save("voice.wav");</pre>
+<p>Generate the whole script in one call so the read flows, then listen to several voices before you choose. kokoro-js uses a phonemizer that bundles eSpeak NG, which is GPL-3.0. That is fine to run on your own machine, but worth knowing before you ship it inside something you sell.</p>
+
+<h2>ElevenLabs</h2>
+<ul>
+  <li><b>Cast for the story.</b> A scam's mechanics suit a steady, low voice. A kitchen trick suits a curious storyteller, and a make-up shortcut a casual peer. Write one sentence on how it should sound: who it talks to, the energy, and the word the hook leans on.</li>
+  <li><b>Read it plain.</b> Their newest models can read tags in square brackets such as <code>[whispers]</code>, but a tagged read sounds machine-made. Write the feeling into the words and the punctuation, and leave the tags out.</li>
+  <li><b>Ask for timestamps.</b> Their "with timestamps" endpoint returns the timing of every character alongside the audio, which gives you word timings for free.</li>
+</ul>
+
+<h2>Directing any voice</h2>
+<ul>
+  <li><b>Punctuation is direction.</b> A comma is a breath. A full stop is a beat. A dash is a sharper break. Keep all of them out of the hook.</li>
+  <li><b>One short pause right before the payoff</b> lands it. Nowhere else needs one.</li>
+  <li><b>Spell numbers the way they should be said</b> in the text you send ("twenty twenty-six" or "two thousand and twenty-six"), while the screen keeps the digits.</li>
+  <li><b>Audition the hook.</b> Make five or six takes of the first line, across voices if you can. Pick the one that sounds most like a person talking to one viewer. If you ask Claude to rank takes from their transcripts and timings, ask twice with the order reversed and keep only a take that wins both ways.</li>
+</ul>
+
+<h2>Word timings</h2>
+<p>The captions, the key words and many cuts land on the word, so you need to know when each word is said. Transcribe the finished take with word timestamps using faster-whisper (MIT) or whisper.cpp (MIT):</p>
+<pre><span class="c"># pip install faster-whisper</span>
+import json
+from faster_whisper import WhisperModel
+model = WhisperModel("small.en", compute_type="int8")        <span class="c"># CPU is fine</span>
+segments, _ = model.transcribe("voice.wav", word_timestamps=True)
+words = [{"word": w.word.strip(), "start": round(w.start, 2), "end": round(w.end, 2)}
+         for s in segments for w in s.words]
+json.dump(words, open("words.json", "w"), indent=1)</pre>
+
+<h3>Check the take against the script</h3>
+<p>Before you build anything on it, compare the transcript with the script word by word. A synthetic voice that reads "50" as "fifteen" or skips a "not" has changed a fact. Re-generate that take instead of fixing it in the edit. Ask Claude to diff <code>words.json</code> against <code>script.md</code> and list every word that differs, numbers first.</p>
+
+<div class="avoid">
+<h3>Clean it up</h3>
+<pre>ffmpeg -i voice.wav -af "highpass=f=80,afftdn=nf=-25,deesser,
+  acompressor=threshold=-18dB:ratio=3:attack=5:release=80" voice-clean.wav</pre>
+<p class="small">A rumble cut, gentle noise reduction, a de-esser and light compression. Use the noise reduction only on a recording, never on a synthetic voice.</p>
+</div>
+
+<div class="ending">
+<div class="limits">
+  <span class="label">Where it breaks by hand</span>
+  <ul>
+    <li><b>Retakes multiply.</b> A wrong number, an odd stress or a flat hook means the whole take goes again. Then the timings go again, and every move that was timed to them.</li>
+    <li><b>The read sounds synthetic.</b> Free voices read evenly. Paid voices need casting and direction to sound like a person, and you only hear the problem after the film is built.</li>
+    <li><b>Ranking takes by ear</b> is slow, and you favour the first one you heard.</li>
+  </ul>
+</div>
+<div class="cf">
+  <span class="label">How Content Factory handles this</span>
+  <p>It records the whole narration, timed to the word. It uses ElevenLabs if you give it a key (directly or through OpenRouter), and the local Kokoro voice if not. The narrator is cast for each reel. With a key, it records several takes of the hook across the narrators cast, measures each against how the line was meant to sound, and opens on the nearest. The rest of the read is put together a sentence at a time from the best of three takes.</p>
+</div>
+</div>
+</section>

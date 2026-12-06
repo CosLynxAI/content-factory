@@ -1,0 +1,175 @@
+/* The guide's look: the site's (coslynx.com) dark ground, tiles and purple, set in open faces from engine/fonts (all
+   OFL): Anybody for text and heads, Bodoni Moda Italic for the one stressed word, Martian Mono for labels and code.
+   Every figure is inline SVG in its chapter. The running heads of each chapter are written in by scripts/make-guide.js. */
+
+@font-face { font-family: "Text"; src: url(../../engine/fonts/Anybody-w1000-300.ttf); font-weight: 300; }
+@font-face { font-family: "Text"; src: url(../../engine/fonts/Anybody-w1000-500.ttf); font-weight: 500; }
+@font-face { font-family: "Text"; src: url(../../engine/fonts/Anybody-w1000-700.ttf); font-weight: 700; }
+@font-face { font-family: "Text"; font-style: italic; src: url(../../engine/fonts/AnybodyItalic-w1000-400.ttf); }
+@font-face { font-family: "Head"; src: url(../../engine/fonts/Anybody-w875-700.ttf); font-weight: 700; }
+@font-face { font-family: "Head"; src: url(../../engine/fonts/Anybody-w875-900.ttf); font-weight: 900; }
+@font-face { font-family: "Wide"; src: url(../../engine/fonts/Anybody-w1125-900.ttf); font-weight: 900; }
+@font-face { font-family: "Key"; src: url(../../engine/fonts/BodoniModaItalic-500.ttf); font-style: italic; }
+@font-face { font-family: "Mono"; src: url(../../engine/fonts/MartianMono-400.ttf); font-weight: 400; }
+@font-face { font-family: "Mono"; src: url(../../engine/fonts/MartianMono-600.ttf); font-weight: 600; }
+
+:root {
+  --bg: #0A0A0A;
+  --tile: #141414;
+  --tile2: #1C1C1C;
+  --line: #262626;
+  --text: #D4D4D4;
+  --muted: #A3A3A3;
+  --dim: #737373;
+  --white: #FAFAFA;
+  --v300: #C4B5FD;
+  --v400: #A78BFA;
+  --v500: #A855F7;
+  --v600: #7C3AED;
+  --v700: #6D28D9;
+  --v950: #2E1065;
+}
+
+@page {
+  size: A4;
+  margin: 21mm 19mm 19mm 19mm;
+  background: #0A0A0A;
+  @bottom-left { content: "Content Factory \00B7  The guide"; font-family: "Mono"; font-size: 6.5pt; color: #737373; letter-spacing: 0.04em; }
+  @bottom-right { content: counter(page); font-family: "Mono"; font-size: 7pt; color: #A855F7; }
+}
+@page cover { margin: 0; @bottom-left { content: none; } @bottom-right { content: none; } }
+@page opener { margin: 0; @bottom-left { content: none; } @bottom-right { content: none; } }
+
+* { box-sizing: border-box; }
+html { background: var(--bg); }
+body { margin: 0; color: var(--text); font-family: "Text", serif; font-weight: 300; font-size: 9.6pt; line-height: 1.5; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+
+.unit { break-before: page; }
+.unit:first-child { break-before: auto; }
+
+/* ---------- cover ---------- */
+.cover { page: cover; position: relative; width: 210mm; height: 296.8mm; overflow: hidden; color: var(--white); }
+.cover > img.mesh { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+.cover .in { position: absolute; inset: 0; padding: 22mm 20mm; display: flex; flex-direction: column; }
+.cover .brand { font-family: "Head"; font-weight: 700; font-size: 13pt; letter-spacing: -0.02em; }
+.cover h1 { font-family: "Head"; font-weight: 900; font-size: 50pt; line-height: 0.92; letter-spacing: -0.045em; margin: 30mm 0 0; max-width: 150mm; }
+.cover h1 .key { font-family: "Key"; font-style: italic; font-weight: 500; letter-spacing: -0.02em; color: #F5F3FF; }
+.cover .sub { font-size: 13pt; line-height: 1.35; max-width: 128mm; margin-top: 9mm; color: rgba(255,255,255,0.92); font-weight: 300; }
+.cover .parts { margin: auto 0 0; padding: 0; list-style: none; display: grid; grid-template-columns: 1fr 1fr; gap: 2.4mm 10mm; font-size: 12pt; }
+.cover .parts li { display: flex; gap: 4mm; border-top: 0.3mm solid rgba(255,255,255,0.4); padding-top: 2.4mm; margin: 0; }
+.cover .parts li b { font-family: "Mono"; font-weight: 400; font-size: 8pt; padding-top: 1mm; min-width: 6mm; color: #F5F3FF; }
+.cover .foot { margin-top: 10mm; display: flex; justify-content: space-between; font-family: "Mono"; font-size: 7pt; color: rgba(255,255,255,0.8); letter-spacing: 0.04em; }
+
+/* ---------- part openers ---------- */
+.opener { page: opener; position: relative; width: 210mm; height: 296.8mm; overflow: hidden; color: var(--white); }
+.opener > img.mesh { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+.opener .in { position: absolute; inset: 0; padding: 26mm 20mm; display: flex; flex-direction: column; }
+.opener .tag { font-family: "Mono"; font-size: 8pt; letter-spacing: 0.08em; text-transform: uppercase; }
+.opener h1 { font-family: "Head"; font-weight: 900; font-size: 46pt; letter-spacing: -0.045em; line-height: 0.95; margin: 8mm 0 0; }
+.opener .sub { font-size: 12.5pt; max-width: 125mm; margin-top: 8mm; line-height: 1.4; color: rgba(255,255,255,0.92); }
+.opener ol { margin: auto 0 0; padding: 0; list-style: none; display: grid; grid-template-columns: 1fr 1fr; gap: 2.4mm 10mm; font-size: 10.5pt; }
+.opener ol li { display: flex; gap: 4mm; border-top: 0.3mm solid rgba(255,255,255,0.35); padding-top: 2.2mm; }
+.opener ol li b { font-family: "Mono"; font-weight: 400; font-size: 8pt; padding-top: 0.8mm; min-width: 7mm; }
+
+/* ---------- contents ---------- */
+.toc h1 { font-family: "Head"; font-weight: 900; font-size: 30pt; letter-spacing: -0.04em; color: var(--white); margin: 0 0 9mm; }
+.toc .part { font-family: "Mono"; font-size: 7.5pt; letter-spacing: 0.08em; text-transform: uppercase; color: var(--v400); margin: 6mm 0 1.5mm; }
+.toc .row { display: flex; align-items: baseline; gap: 3mm; padding: 1.5mm 0; border-bottom: 0.25mm solid var(--line); }
+.toc .row .n { font-family: "Mono"; font-size: 7.5pt; color: var(--dim); width: 8mm; }
+.toc .row .t { color: var(--white); font-weight: 500; font-size: 10.5pt; }
+.toc .row .s { color: var(--dim); font-size: 8.6pt; flex: 1; padding-left: 2mm; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.toc .row .p { font-family: "Mono"; font-size: 8pt; color: var(--v300); }
+
+/* ---------- chapters ---------- */
+.ch-head { margin: 0 0 7mm; }
+.ch-head .num { font-family: "Mono"; font-size: 8pt; letter-spacing: 0.08em; color: var(--v400); text-transform: uppercase; }
+.ch-head h1 { font-family: "Head"; font-weight: 900; font-size: 30pt; line-height: 0.98; letter-spacing: -0.04em; color: var(--white); margin: 3mm 0 0; }
+.ch-head .lede { font-size: 12pt; line-height: 1.42; color: var(--muted); margin: 5mm 0 0; max-width: 150mm; }
+
+h2 { font-family: "Head"; font-weight: 700; font-size: 15pt; letter-spacing: -0.03em; line-height: 1.12; color: var(--white); margin: 8mm 0 2.5mm; break-after: avoid; }
+h3 { font-family: "Head"; font-weight: 700; font-size: 11pt; letter-spacing: -0.015em; color: var(--white); margin: 5mm 0 1.5mm; break-after: avoid; }
+p { margin: 0 0 2.6mm; orphans: 3; widows: 3; }
+strong, b { font-weight: 500; color: var(--white); }
+em { font-style: italic; }
+.key { font-family: "Key"; font-style: italic; color: var(--v300); font-size: 1.12em; letter-spacing: -0.01em; }
+a { color: var(--v300); text-decoration: none; }
+ul, ol { margin: 0 0 3mm; padding-left: 5mm; }
+li { margin: 0 0 1.2mm; }
+li::marker { color: var(--v500); }
+code, .mono { font-family: "Mono"; font-size: 0.8em; color: var(--v300); }
+pre { font-family: "Mono"; font-size: 6.9pt; line-height: 1.55; color: #E5E5E5; background: var(--tile); border-radius: 2mm; padding: 3.5mm 4mm; margin: 0 0 3.5mm; white-space: pre-wrap; word-break: break-word; break-inside: avoid; }
+pre .c { color: var(--dim); }
+
+.tile { background: var(--tile); border-radius: 2mm; padding: 4.5mm 5mm; margin: 0 0 3.5mm; break-inside: avoid; }
+.tile > :last-child { margin-bottom: 0; }
+.tile h3:first-child, .tile h2:first-child { margin-top: 0; }
+.tile.purple { background: var(--v950); }
+.tile .label, .label { font-family: "Mono"; font-size: 6.8pt; letter-spacing: 0.08em; text-transform: uppercase; color: var(--v400); display: block; margin-bottom: 1.8mm; }
+.grid2 { display: grid; grid-template-columns: 1fr 1fr; gap: 3mm; margin: 0 0 3.5mm; }
+.grid2 > .tile { margin: 0; }
+.grid3 { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 3mm; margin: 0 0 3.5mm; }
+.grid3 > .tile { margin: 0; }
+
+.pull { font-family: "Head"; font-weight: 700; font-size: 14pt; line-height: 1.22; letter-spacing: -0.025em; color: var(--white); margin: 5mm 0 5mm; padding-left: 5mm; border-left: 0.8mm solid var(--v500); break-inside: avoid; }
+
+table { width: 100%; border-collapse: collapse; margin: 0 0 4mm; font-size: 8.6pt; line-height: 1.42; }
+th { text-align: left; font-family: "Mono"; font-weight: 400; font-size: 6.6pt; letter-spacing: 0.06em; text-transform: uppercase; color: var(--v400); padding: 0 3mm 1.6mm 0; border-bottom: 0.3mm solid var(--line); }
+td { vertical-align: top; padding: 1.8mm 3mm 1.8mm 0; border-bottom: 0.25mm solid var(--line); }
+td:first-child { color: var(--white); font-weight: 500; }
+tr { break-inside: avoid; }
+table.plain td:first-child { color: var(--text); font-weight: 300; }
+
+.check { list-style: none; padding: 0; counter-reset: c; }
+.check li { counter-increment: c; display: flex; gap: 3.5mm; margin: 0 0 2.2mm; break-inside: avoid; }
+.check li::before { content: counter(c); font-family: "Mono"; font-size: 7.5pt; color: var(--v400); min-width: 5mm; padding-top: 0.6mm; }
+
+.before-after { display: grid; grid-template-columns: 1fr 1fr; gap: 3mm; margin: 0 0 3.5mm; break-inside: avoid; }
+.before-after > div { border-radius: 2mm; padding: 4mm 4.5mm; background: var(--tile); }
+.before-after > div.good { background: var(--v950); }
+.before-after .label { margin-bottom: 1.5mm; }
+.before-after p { margin: 0 0 1.5mm; }
+
+/* figures */
+figure { margin: 0 0 4mm; break-inside: avoid; }
+figure img { display: block; width: 100%; border-radius: 1.6mm; }
+figcaption { font-size: 7.8pt; color: var(--dim); margin-top: 1.8mm; line-height: 1.4; }
+
+
+/* the hook's clock */
+.clock { background: var(--tile); border-radius: 2mm; padding: 6mm 5mm 4mm; margin: 0 0 4mm; break-inside: avoid; }
+.clock svg { width: 100%; height: auto; display: block; }
+.clock .marks { display: grid; grid-template-columns: repeat(5, 1fr); gap: 3mm; margin-top: 3mm; }
+.clock .marks div { font-size: 7.6pt; line-height: 1.4; }
+.clock .marks b { display: block; font-family: "Mono"; font-weight: 400; color: var(--v300); font-size: 8pt; margin-bottom: 0.8mm; }
+
+.small { font-size: 8pt; color: var(--muted); }
+.note { font-size: 8pt; color: var(--dim); }
+.avoid { break-inside: avoid; }
+.toc .part .p { float: right; font-family: "Mono"; color: var(--v300); }
+.lead-in { break-after: avoid; }
+.compact { font-size: 8.8pt; line-height: 1.42; }
+.compact h3 { margin: 3mm 0 1.2mm; }
+.compact .check li { margin: 0 0 1.1mm; }
+
+/* the end of every chapter: where doing it by hand breaks, then what the product does about it */
+.limits { background: var(--tile); border-radius: 2mm; padding: 4.5mm 5mm 2mm; margin: 7mm 0 3mm; break-inside: avoid; }
+.limits ul { margin: 0 0 2mm; }
+.cf { position: relative; border-radius: 2mm; padding: 4.5mm 5mm; margin: 0 0 3.5mm; break-inside: avoid; color: #F5F3FF;
+  background: radial-gradient(at 90% 0%, #7C3AED 0, transparent 60%), radial-gradient(at 0% 100%, #12052E 0, transparent 65%), #3B0F8C; }
+.cf .label { color: #E9D5FF; }
+.cf p { margin: 0 0 1.8mm; }
+.cf p:last-child { margin: 0; }
+.cf b { color: #FFFFFF; }
+
+/* prompts to paste: a label line above the block */
+.prompt { break-inside: avoid; margin: 0 0 3.5mm; }
+.prompt .label { margin-bottom: 1.2mm; }
+.prompt pre { margin: 0; border-left: 0.8mm solid var(--v600); }
+
+/* figures drawn in SVG */
+.fig { background: var(--tile); border-radius: 2mm; padding: 4mm 4.5mm; margin: 0 0 3.5mm; break-inside: avoid; }
+.fig svg { display: block; width: 100%; height: auto; }
+.fig figcaption { margin-top: 2.5mm; }
+.fig-side { display: grid; grid-template-columns: 52mm 1fr; gap: 6mm; align-items: start; }
+.ending { break-inside: avoid; margin-top: 7mm; }
+.ending .limits { margin-top: 0; }

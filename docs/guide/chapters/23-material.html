@@ -1,0 +1,109 @@
+<section class="unit chapter" id="material" data-num="8" data-part="B" data-title="Material you may use" data-sub="Where to find it, how to check each licence, and how to credit it">
+<header class="ch-head">
+  <span class="num">Chapter 08</span>
+  <h1>Material you may use</h1>
+  <p class="lede">Real material is what proves a reel is about something real. It also carries the most risk. A picture you were not allowed to use can take down the reel, or the account. Use only three kinds of licence, and check each file's own licence every time.</p>
+</header>
+
+<h2>The rule: CC0, CC BY, public domain</h2>
+<div class="grid3">
+  <div class="tile"><span class="label">Public domain</span><p style="margin:0">No copyright. It expired or never existed, or (for many US federal agencies) the work was made by government employees. Use it freely, and credit it anyway.</p></div>
+  <div class="tile"><span class="label">CC0</span><p style="margin:0">The author has given up their rights as far as the law allows. Use it freely. A credit is a courtesy.</p></div>
+  <div class="tile"><span class="label">CC BY</span><p style="margin:0">Use and change it, commercially too, if you credit the author, name the licence with a link, and say you changed it.</p></div>
+</div>
+<p>Everything else stays out, including licences that look open:</p>
+<table>
+  <tr><th style="width:44mm">Leave out</th><th>Why</th></tr>
+  <tr><td>ShareAlike (CC BY-SA)</td><td>Your whole reel would have to be released under the same licence. It is very common on Wikimedia Commons, so check every file.</td></tr>
+  <tr><td>NonCommercial (NC)</td><td>A monetised channel, a sponsored post or a business account is commercial use.</td></tr>
+  <tr><td>NoDerivatives (ND)</td><td>Cropping, grading, cutting out or annotating is a change, and ND forbids it.</td></tr>
+  <tr><td>Stock sites' own licences</td><td>Unsplash, Pexels, Pixabay and similar sites use their own terms instead of Creative Commons. Their restrictions vary and change, so they are not on the list.</td></tr>
+  <tr><td>"Royalty-free", "free to use", press kits</td><td>None of these is a licence. A press kit comes with the company's own terms. Leave it out unless it grants a CC licence.</td></tr>
+  <tr><td>Anything from a video site</td><td>Downloading other people's videos breaks most platforms' terms, and the video is not licensed to you anyway.</td></tr>
+</table>
+
+<h2>Check each file's own licence</h2>
+<p>Collections mix licences. A museum with an open-access programme still holds images it cannot release. Commons hosts CC BY-SA beside CC0. An archive's uploader may have claimed a licence they could not grant. The licence that counts is the one on the file's own page or in its own metadata. Keep a copy of it.</p>
+
+<table class="compact">
+  <tr><th style="width:36mm">Source</th><th style="width:44mm">What it has</th><th>Where the licence is, and what to watch</th></tr>
+  <tr><td>Wikimedia Commons</td><td>Photos, diagrams, maps, scans, some video</td><td>The file page's Licensing section, or <code>extmetadata.LicenseShortName</code> in the API. Much of it is CC BY-SA, so skip those. Take the author from the Artist field.</td></tr>
+  <tr><td>NASA (images.nasa.gov)</td><td>Space, Earth, aviation photos and video</td><td>Generally not copyrighted. Watch the description and credit for third-party material (partner agencies, universities, photographers). Do not use the insignia or imply endorsement.</td></tr>
+  <tr><td>Smithsonian Open Access</td><td>Objects, specimens, art, archives</td><td>Only items marked CC0. In the API, <code>metadata_usage.access</code> is <code>"CC0"</code>. Many items are not.</td></tr>
+  <tr><td>The Met Open Access</td><td>Art and objects from every period</td><td>Objects whose record says <code>isPublicDomain: true</code>; their images are CC0.</td></tr>
+  <tr><td>Art Institute of Chicago, Cleveland Museum of Art, National Gallery of Art, Rijksmuseum</td><td>Art, design, photography</td><td>Each flags public-domain works and releases their images as CC0 (Chicago <code>is_public_domain</code>, Cleveland <code>share_license_status</code>). Check the flag per object.</td></tr>
+  <tr><td>Library of Congress</td><td>Photos, maps, prints, film</td><td>Each item's rights statement. Take only items it states are public domain, and keep the statement.</td></tr>
+  <tr><td>Internet Archive (Prelinger and others)</td><td>Old films, ads, educational reels</td><td>The item's licence field. Uploaders vary. Trust items whose licence is clear and plausible, such as the Prelinger collection's public-domain films.</td></tr>
+  <tr><td>NOAA, USGS and other US federal agencies</td><td>Weather, oceans, maps, geology</td><td>Federal work is generally public domain. Credit lines show third-party exceptions.</td></tr>
+  <tr><td>Poly Haven, ambientCG, Kenney</td><td>HDR skies, textures, 3D models</td><td>Everything is CC0. The best source of real materials and light for three.js.</td></tr>
+  <tr><td>Natural Earth</td><td>Map data: borders, coasts, rivers</td><td>Public domain. Use it with d3-geo for maps.</td></tr>
+  <tr><td>Openverse</td><td>Search across many CC collections</td><td>Filter by licence (<code>license=cc0,by,pdm</code> in its API), then open the source page and confirm the licence there.</td></tr>
+</table>
+
+<h3>Check it in code</h3>
+<pre><span class="c">// commons-licence.mjs  ·  node commons-licence.mjs "File:Pin tumbler no key.svg"</span>
+const title = process.argv[2];
+const api = "https://commons.wikimedia.org/w/api.php?action=query&amp;format=json"
+  + "&amp;prop=imageinfo&amp;iiprop=url|extmetadata&amp;titles=" + encodeURIComponent(title);
+<span class="c">// Wikimedia asks scripts to name themselves and how to reach you: use your own</span>
+const res = await fetch(api, { headers: { "User-Agent": "my-reel-research/1.0 (your-site-or-handle)" } });
+const info = Object.values((await res.json()).query.pages)[0].imageinfo?.[0];
+if (!info) throw new Error(`no such file: ${title}`);
+const m = info.extmetadata, strip = (s) =&gt; (s ?? "").replace(/&lt;[^&gt;]+&gt;/g, "").trim();
+const licence = m.LicenseShortName?.value ?? "none";
+console.log({ licence, allowed: /^(CC0|Public domain|CC BY \d)/i.test(licence),  <span class="c">// "CC BY-SA" fails</span>
+  author: strip(m.Artist?.value), file: info.url, page: info.descriptionurl });</pre>
+<p>Run it on the best-known pin tumbler diagram on Commons and it prints <code>CC BY-SA 3.0</code> and <code>allowed: false</code>. So the lock reel draws its own cutaway instead.</p>
+<p>The same pattern works for the museums. The Met's <code>collectionapi.metmuseum.org/public/collection/v1/objects/&lt;id&gt;</code> returns <code>isPublicDomain</code> and <code>primaryImage</code>. The Smithsonian's open-access API (a free key from api.data.gov) returns the CC0 flag with each record.</p>
+
+<h2>Keep the record</h2>
+<p>For every file you use, keep one entry in <code>credits.json</code> with the title, the author, the source page, the file's URL, the licence and its link, the date you checked, and what you changed. Save the licence field itself (the API response, or a screenshot of the page). If a claim ever comes, this record is your answer. It also writes the credit line for you.</p>
+<div class="tile">
+  <span class="label">A CC BY credit, in the caption</span>
+  <p style="margin:0"><b>Lock cutaway:</b> "Pin tumbler lock" by A. Author, CC BY 4.0 (creativecommons.org/licenses/by/4.0), via Wikimedia Commons; cropped and colour-graded.</p>
+</div>
+<p class="small">Creative Commons asks for four parts: title, author, source and licence. CC BY also requires you to say what you changed. Put them in the post caption, or in a pinned comment if the caption is long.</p>
+
+<h2>Things a licence does not cover</h2>
+<ul>
+  <li><b>People.</b> A CC0 photo of a recognisable person does not give you their consent to appear in your reel. Many places protect a person's likeness separately. Prefer things, places and hands.</li>
+  <li><b>Logos and trademarks.</b> Showing a product to identify it is normal. Using a brand so it looks like the brand made or backs your reel is not.</li>
+  <li><b>Things inside the picture.</b> A free photo of a poster, a painting or a building can still show someone else's work.</li>
+</ul>
+
+<h2>Working material over</h2>
+<p>Raw material dropped into a film looks pasted. Work it like everything else. Grade it to the film's palette, frame it, and mark it on its own pixels. Open models that run on your own computer help with this:</p>
+<ul>
+  <li><b>Cut-outs:</b> background removal with BiRefNet (MIT) through transformers.js (Apache-2.0), or rembg (MIT), lifts a part or product off its photo so it can sit beside its key word.</li>
+  <li><b>Depth:</b> Depth Anything V2 <i>Small</i> (Apache-2.0) splits one photo into near and far layers a camera can drift through. Its larger models are licensed for non-commercial use only, so use the small one.</li>
+  <li><b>Search your own folder:</b> CLIP (MIT) finds "a key in a lock" among hundreds of downloaded files.</li>
+</ul>
+
+<div class="prompt">
+  <span class="label">Paste into Claude Code · find material</span>
+<pre>For each line of pictures.md that needs real material, search Wikimedia
+Commons, images.nasa.gov, the Smithsonian and Met open-access APIs,
+Poly Haven and Openverse (license=cc0,by,pdm) for the named thing
+itself, not something that looks like it. Accept a file only if its own
+licence field says CC0, public domain or CC BY (never BY-SA, NC or ND).
+Download accepted files into material/, and add each to credits.json:
+title, author, source page, file URL, licence + link, date checked, and
+the raw licence field. Show me a contact sheet of what you found, one
+row per line, with anything you rejected and why.</pre>
+</div>
+
+<div class="ending">
+<div class="limits">
+  <span class="label">Where it breaks by hand</span>
+  <ul>
+    <li><b>Off-subject footage.</b> The exact thing your story names is rarely in an open collection. What turns up is something that looks like it, and a near-miss photo of the wrong part is worse than a drawing.</li>
+    <li><b>Licence checks take hours.</b> You open every file page, read its licence, trace the author and keep the record. The shortcut ("it was on a free site") is how unlicensed pictures get in.</li>
+    <li><b>Material looks pasted.</b> Grading, cutting out and marking each file to match the film is skilled work for every single picture.</li>
+  </ul>
+</div>
+<div class="cf">
+  <span class="label">How Content Factory handles this</span>
+  <p>It searches the public web for real material of the thing each line names, and it studies each find before keeping it. A setting decides what it may use. By default it takes pictures, GIFs, video and 3D models from any public page and credits every source in the post caption. Whether each use is allowed where you post is yours to judge, as this chapter explains. With the setting off, it downloads a file only from a source whose licence allows the reuse. Those sources are Wikimedia Commons, Openverse and Internet Archive items whose own licence says CC0, CC BY or public domain, US government and museum public-domain works, Poly Haven and Unsplash. ShareAlike is refused. A page is shown as a capture only when it is the news itself, as commentary on that very page. Signed-in pages are read through Claude in Chrome, which only looks; for unattended runs set its extension to act without asking on all sites, or a per-site prompt waits for a click.</p>
+</div>
+</div>
+</section>

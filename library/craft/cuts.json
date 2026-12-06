@@ -1,0 +1,1823 @@
+[
+  {
+    "id": "hard-cut-carry",
+    "family": "hard",
+    "name": "Hard cut that carries",
+    "is": "The default join (60-80% of hand-made joins): the next sentence, with the eye kept on its place.",
+    "needs": "a shape, a place or a motion that holds across the cut: the same spot, size and speed on both sides",
+    "swap": "the first frame, on the beat just before the line's first word",
+    "energy": "hard",
+    "curve": "none: the carried part's own motion continues across the cut",
+    "frames": "0 frames, on the beat just before the line's first word.",
+    "sound": "Mostly none inside one look; a tick when the cut is the beat.",
+    "kit": "a Handoff passed as params {out: h} / {in: h}, exitKeys / entryKeys / heldAt, logged with measureHandoff (example-handoff)",
+    "hf": "the carried element on a track above both scenes, or the next subject placed at the same coordinates and size",
+    "strip": true,
+    "fails": "Two frames at rest with nothing carried.",
+    "refs": [
+      {
+        "slug": "gold-collage-per-word-ideas",
+        "at": "0.30-1.85",
+        "move": "full-bleed collage plates hard-cut every ~0.33 s (0.35, 0.70, 1.03, 1.35, 1.70) under a pinned cut-out speaker (bottom 45 %) and a pinned title box; only the plate swaps, the eye never leaves the speaker"
+      },
+      {
+        "slug": "gold-noun-matched-real-assets",
+        "at": "1.80-2.70",
+        "move": "the typed word stays on the same spot and size while the footage under it hard-cuts four times (2.15, 2.23, 2.50, 2.63); the word carries every join, 0-frame cuts"
+      },
+      {
+        "slug": "hm-power-of-one-percent-kurzgesagt",
+        "at": "22.83, 28.75, 33.48",
+        "engine": "after-effects (Kurzgesagt)"
+      },
+      {
+        "slug": "hm-why-being-poor-is-expensive-kurzgesagt",
+        "at": "2.07, 52.42",
+        "engine": "after-effects (Kurzgesagt)"
+      },
+      {
+        "slug": "hm-can-earth-run-out-of-water-kurzgesagt",
+        "at": "24.9, 55.6",
+        "engine": "after-effects (Kurzgesagt)"
+      },
+      {
+        "slug": "hm-how-antidepressants-work-kurzgesagt",
+        "at": "26.90",
+        "engine": "after-effects (Kurzgesagt)"
+      }
+    ]
+  },
+  {
+    "id": "ground-flip",
+    "family": "hard",
+    "name": "Ground or polarity flip",
+    "is": "Marking each scene, act or example with its own ground colour, so a hard cut reads as a new place in the same film.",
+    "needs": "something that crosses the flip: the subject or a pinned element on its spot",
+    "swap": "the first frame, on the beat before the line's first word",
+    "energy": "hard",
+    "curve": "none",
+    "kit": "each entry its Ground polarity or paperGround card tint; a hard cut on the beat before the line's first word, with the subject or a pinned element on its spot",
+    "hf": "a per-scene background variable and a hard cut at the beat, the carried element on a top track",
+    "strip": false,
+    "fails": "A flip with nothing carried across it.",
+    "refs": [
+      {
+        "slug": "gold-boiled-lettering-on-footage",
+        "at": "1.45-1.55, 2.80-2.88",
+        "move": "hard cuts on the beat, the ground flipping bone to crimson (1.50) and back to bone (2.83); each line's display word sits centred on the same spot, so the cut reads as a new place in the same film; no transition frames"
+      },
+      {
+        "slug": "gold-medium-flips-shape-match",
+        "at": "1.10-1.50",
+        "move": "the same small runner silhouette held near centre while the ground hard-cuts black, white, black, orange, black every 2-4 frames (cuts 1.13, 1.27, 1.33, 1.47); the figure inverts to stay readable on each ground"
+      },
+      {
+        "slug": "hm-power-of-one-percent-kurzgesagt",
+        "at": "11.05, 14.45, 22.75",
+        "engine": "after-effects (Kurzgesagt)"
+      },
+      {
+        "slug": "pm-indian-civilisation-history-film",
+        "at": "7.7, 17.7, 25.2, 42.5",
+        "engine": "unknown (buildfast generative-film skill)"
+      },
+      {
+        "slug": "pm-kinetic-type-showreel-zheke",
+        "at": "4.15-5.55",
+        "engine": "unknown (Opus 5.5)"
+      },
+      {
+        "slug": "hm-how-antidepressants-work-kurzgesagt",
+        "at": "63.75",
+        "engine": "after-effects (Kurzgesagt)"
+      }
+    ]
+  },
+  {
+    "id": "carried-mark",
+    "family": "hard",
+    "name": "Carried accent mark",
+    "is": "One accent object handed from scene to scene so every look reads as one film.",
+    "needs": "one accent object that belongs to the story, kept through every look",
+    "swap": "the picture swaps under the mark, which never leaves the frame",
+    "energy": "medium",
+    "curve": "leap between the scene anchors (EASE.cam)",
+    "kit": "pd-relay-mark; a Handoff carrying the mark, leap(t, t0, a, b) between scene anchors",
+    "hf": "one element on a top track, moved by a GSAP motion path between each scene's anchor point",
+    "strip": false,
+    "fails": "The mark blinking out at a cut.",
+    "refs": [
+      {
+        "slug": "gold-antique-collage-lime-words",
+        "at": "24.30-26.50",
+        "move": "the big accent word and a down arrow stay on their spot while the ground hard-cuts dark code view, black, pale paper; the output word steps up into the input slot and the next word lands under the arrow, relaying the chain through three looks"
+      },
+      {
+        "slug": "gold-camera-never-stops",
+        "at": "3.10-3.50",
+        "move": "the logo on a pinned polaroid lifts off and glows as the room darkens around it (3.13-3.43); it alone carries into the next scene (a dark void) at the same screen spot"
+      },
+      {
+        "slug": "pm-engraving-style-claude-ad",
+        "at": "0-14",
+        "engine": "html (SVG)"
+      },
+      {
+        "slug": "pm-full-stop-figure-sequence",
+        "at": "0-29",
+        "engine": "unknown (Opus 5.5)"
+      },
+      {
+        "slug": "pm-kinetic-type-showreel-zheke",
+        "at": "0-15",
+        "engine": "unknown (Opus 5.5)"
+      },
+      {
+        "slug": "tessel-launch",
+        "at": "0-33",
+        "engine": "remotion (code in library/repos)"
+      }
+    ]
+  },
+  {
+    "id": "bookend",
+    "family": "hard",
+    "name": "Bookend return",
+    "is": "Closing on the opening place with one thing changed, so the film lands as a whole.",
+    "needs": "the opening's framing again with one thing changed",
+    "swap": "the last frame leads into frame 0",
+    "energy": "soft",
+    "curve": "none",
+    "frames": "The last 1-2 s: the opening's framing with one thing changed, its last frame leading into frame 0.",
+    "sound": "The hook's sound again, resolved.",
+    "kit": "cin-bookend / aam-loop-callback: the first entry's framing again with its state changed; a recap that collects every plate's mark on one rail (indian-civ)",
+    "hf": "reuse scene 1's sub-composition with a variable set",
+    "strip": false,
+    "fails": "The same frame unchanged.",
+    "refs": [
+      {
+        "slug": "gold-ritual-bookend-lived-demos",
+        "at": "10.10-14.80, 141.13-155.00",
+        "move": "the opening's locked wide (clock wall, curtain, the man hanging a clock) returns at the close in the same framing; he hangs a clock and steps back, and the one change is the wordmark fading in, then black"
+      },
+      {
+        "slug": "gold-one-real-evidence-per-claim",
+        "at": "50.55-51.20, 63.50-64.50",
+        "move": "after two other examples, a hard cut back to the opening footage under the same title; the pinned cut-out is smaller, and the takeaway is spoken over example one to the end"
+      },
+      {
+        "slug": "gold-chore-panes-then-calm-cards",
+        "at": "63.70-65.90",
+        "move": "the close floods the frame with the same watercolour texture frame 0 opened in (0.00-0.13), now without the face, fading to white so the end leads back to the start"
+      },
+      {
+        "slug": "hm-dust-is-not-what-you-think-kurzgesagt",
+        "at": "~68",
+        "engine": "after-effects (Kurzgesagt)"
+      },
+      {
+        "slug": "hm-can-earth-run-out-of-water-kurzgesagt",
+        "at": "~76",
+        "engine": "after-effects (Kurzgesagt)"
+      },
+      {
+        "slug": "pm-indian-civilisation-history-film",
+        "at": "~79",
+        "engine": "unknown (buildfast generative-film skill)"
+      }
+    ]
+  },
+  {
+    "id": "jump-cut",
+    "family": "hard",
+    "name": "Jump cut",
+    "is": "Hard cuts inside one framing that skip time: the same screen, the state jumped ahead; waiting compressed into rhythm.",
+    "needs": "one framing, the state jumped ahead, the frame shifted 3-8% each cut",
+    "swap": "the first frame of each, on the beats",
+    "energy": "hard",
+    "curve": "none",
+    "frames": "Cuts 0.4-0.8 s apart on the beats, 3-6 in a run, the framing shifted 3-8% each time.",
+    "sound": "A tick on each cut, or the beat alone.",
+    "kit": "one scene module played by several timeline entries, E(id, scene, t0, t1, {params}) stepping its state, each start on onBeat(t), the Cam2D framing nudged between them",
+    "hf": "adjacent clips by data-start, or tl.set state swaps on the beat times",
+    "strip": false,
+    "fails": "The framing exactly the same (it reads as a glitch), or evenly spaced like a metronome.",
+    "refs": [
+      {
+        "slug": "gold-paddle-handoff-stat-callouts",
+        "at": "1.95-2.10, 5.00-5.15, 50.20-50.40",
+        "move": "one locked frame of a lounge chair: an empty chair jumps to a founder seated in it (2.04), then she jumps to her co-founder in the same pose and seat (5.09), and again at 50.30 under stat callouts that stay put; nothing else in the frame moves"
+      },
+      {
+        "slug": "gold-chore-panes-then-calm-cards",
+        "at": "56.20-56.32, 56.75-56.95",
+        "move": "a talking head against the same bay view cut twice inside one sentence, time skipped and the framing tightened about 10-15% each time (the second jump hidden by a 1-frame defocus)"
+      }
+    ]
+  },
+  {
+    "id": "j-l-cut",
+    "family": "hard",
+    "name": "J-cut and L-cut",
+    "is": "The sound crosses the picture's cut: the next line's voice or sound starts before its picture (J) or the last one trails over the new picture (L); cuts flow instead of chopping.",
+    "needs": "a voice or a sound that can start before its picture or trail over the next",
+    "swap": "the picture cuts on the line's key word; the sound crosses 0.2-0.6 s ahead or behind",
+    "energy": "soft",
+    "curve": "none: the sound is the move",
+    "frames": "The sound leads or trails by 0.2-0.6 s, never over 1 s.",
+    "sound": "The sound is the move: the voice leading, a whoosh or a place's tone starting early.",
+    "kit": "the picture cut on the line's key word rather than its first (cut('word') or said(w) in src/timeline.ts), the voice leading it 0.2-0.6 s; a cue in out/cues.json that starts before the cut",
+    "hf": "the next visual clip's data-start after its sound's",
+    "strip": false,
+    "fails": "A voice talking for a second or more about a picture not yet shown.",
+    "refs": [
+      {
+        "slug": "gold-framed-proof-diagram-claims",
+        "at": "21.95-22.45",
+        "move": "the subject is still talking on the interview picture when the next chapter's sound arrives under it; the picture cuts to the black diagram canvas only at about 22.40",
+        "sound": "below 70 Hz a boom swells from -51 dB (21.88) to -18 dB (22.24-22.28) under the interview, about 0.4 s ahead of the cut, then a 50 ms dip to -42 dB at 22.44-22.48 before the narrator resumes at -10 dB (22.56)"
+      },
+      {
+        "slug": "gold-metaphor-object-per-sentence",
+        "at": "53.40-53.95",
+        "move": "the boom for the next shot starts under the old framing of the clipboard; the push-in cut (about 1.3x) lands at 53.90",
+        "sound": "below 120 Hz the level rises from -28 dB at 53.40 to a -9 dB peak at 53.64-53.68, 0.26 s before the cut; the reel has no music bed, so the boom is the only sound leading it"
+      }
+    ]
+  },
+  {
+    "id": "cut-on-beat",
+    "family": "hard",
+    "name": "Cut on the beat and the drop",
+    "is": "Cuts, arrivals and hits land on the music's beats, and the biggest change on its drop: the edit feels inevitable.",
+    "needs": "music with a beat and a drop (out/audio.json)",
+    "swap": "within a frame of the beat; the biggest change on the drop",
+    "energy": "hard",
+    "curve": "none",
+    "frames": "Within a frame of the beat: the arrival's end on the beat, not its start.",
+    "sound": "The music's own beat; an impact or boom doubling the drop.",
+    "kit": "onBeat(t) and sceneCut(n) in src/timeline.ts; inside a line, f.beat and au.landings(t0, t1); the turn or the payoff on audio.json's drop; a move starts at beat - its length",
+    "hf": "data-start and tween ends on the beat times from audio.json",
+    "strip": false,
+    "fails": "A move starting on the beat so it lands late, or every beat filled (rhythm needs gaps).",
+    "refs": [
+      {
+        "slug": "gold-medium-flips-shape-match",
+        "at": "8.20-8.70, 11.95-12.10, 4.40-4.50",
+        "move": "three hard cuts (sunset plate, its negative, a black frame) at 8.25, 8.45 and 8.65 on three music onsets; the cuts at 12.00, 12.08 and 4.47 also sit on onsets",
+        "sound": "onsets measured at 8.23, 8.44, 8.65, 12.03, 12.09 and 4.45 s: every listed cut lands within 0.02-0.03 s of one, in a music-only reel"
+      }
+    ]
+  },
+  {
+    "id": "sound-hit",
+    "family": "hard",
+    "name": "Sound hit on the move",
+    "is": "Every designed move gets its sound: a whoosh on its fastest frame, a riser into a reveal, an impact on a landing, a pop on an arrival, a tick on a count.",
+    "needs": "a designed move with a fastest frame, or a landing",
+    "swap": "the sound on the move's fastest frame or the landing's first",
+    "energy": "any",
+    "curve": "none",
+    "frames": "A whoosh peaks on the move's fastest frame; a riser ends on the reveal; a hit on the landing's first frame.",
+    "sound": "whoosh, swipe, riser, impact, boom, pop, tick, tapestop, glitch: one a move, never stacked.",
+    "kit": "an sfx event in out/cues.json per designed move at its time (SOUND DESIGN in the brief); the factory aligns cues to the motion log (seams, hits, camera peaks, entrances), so log a HyperFrames beat's landings with logEnter",
+    "hf": "the same cues, at the beat's times",
+    "strip": false,
+    "fails": "A sound on every cut inside one look, or a whoosh where nothing moves.",
+    "refs": [
+      {
+        "slug": "gold-camera-never-stops",
+        "at": "17.27-17.40",
+        "move": "a circular iris opens from the centre over 4 frames onto the hills",
+        "sound": "the band above 2 kHz jumps from -42 to -21 dB at 17.30, the iris's first open frame, with a low tail 10 dB up at 17.33"
+      },
+      {
+        "slug": "gold-glass-ui-word-states",
+        "at": "7.85-7.97",
+        "move": "the rendered phone card lands out of the light leak",
+        "sound": "a low impact: below 150 Hz from -81 dB to -17 dB within 0.07 s (7.86-7.96), on the landing frame"
+      },
+      {
+        "slug": "gold-metaphor-object-per-sentence",
+        "at": "9.75-9.95",
+        "move": "hard cut from the cut-out portraits to the swinging ID badge at 9.90",
+        "sound": "below 150 Hz the boom builds from -17 to -7 dB at 9.80-9.86, leading the cut by about 0.1 s, while the highs fall away to -57 dB at 9.93; the reel has no music, every non-voice sound is a designed hit"
+      }
+    ]
+  },
+  {
+    "id": "black-beat",
+    "family": "hard",
+    "name": "Black beat before the hit",
+    "is": "The pause before the reel's one action: the eye resets so the impact lands.",
+    "needs": "one big action coming, and a pause that resets the eye",
+    "swap": "after 2-7 black frames, on the hit",
+    "energy": "hard",
+    "curve": "none",
+    "frames": "2-7 black frames, the hit on the first lit frame.",
+    "sound": "Silence on the black; the impact on the first lit frame.",
+    "kit": "sakuga(t, said, {black: 2-7}) gives black frames before the word (draw nothing, or return {fade: 1}), the music's hit on the first lit frame (example-cel, place 'key': two black frames)",
+    "hf": "a black div tl.set on for those frames",
+    "strip": false,
+    "fails": "A black no hit follows, or one long enough to read as a dropped frame.",
+    "refs": [
+      {
+        "slug": "gold-archival-noun-cover",
+        "at": "45.15-45.40",
+        "move": "4 black frames after the last shot (45.17-45.27), then the end title fades up",
+        "sound": "the full band sits at -35 to -38 dB over the black, then jumps to -16/-14 dB at 45.28-45.38 as the title lights"
+      },
+      {
+        "slug": "gold-noun-matched-real-assets",
+        "at": "11.55-11.88",
+        "move": "the outgoing fades to black in ~2 frames, ~5 frames of black (11.64-11.81), then the next shot lands",
+        "sound": "-29 to -30 dB under the black, then -12 dB at 11.85 on the first lit frames"
+      },
+      {
+        "slug": "pm-tsukikage-html-anime",
+        "at": "27.77-28.00 (7 frames), 53.93-54.00 (2 frames)",
+        "engine": "html (claimed HyperFrames; no source shipped)"
+      }
+    ]
+  },
+  {
+    "id": "relook-in-place",
+    "family": "dissolve",
+    "name": "Registered relook",
+    "is": "The same object in a new representation: product to X-ray, photo to drawing, UI to wireframe.",
+    "needs": "the same object on both sides at the same place and size, only its representation changing",
+    "swap": "across the overlap, along the sweep",
+    "energy": "soft",
+    "curve": "the mode's own: dissolve, drain, flood, edges, reskin",
+    "kit": "relook(r, f, out, {mode: 'dissolve' | 'drain' | 'edges' | 'reskin', handoff}) over registered layers",
+    "hf": "two registered layers, clip-path inset swept by a glowing 4 px bar",
+    "strip": true,
+    "fails": "A dissolve between two different subjects.",
+    "refs": [
+      {
+        "slug": "gold-medium-flips-shape-match",
+        "at": "0.13-0.55, 2.00-2.30",
+        "move": "registered hard-cut relooks 1-3 frames each: the same skeleton pose flips between a light-streak render, an ink etching and the etching in a black disc; then a real radio, cassette recorder and camera each cut to their own technical line drawing at the same position and size"
+      },
+      {
+        "slug": "gold-medium-flips-shape-match",
+        "at": "4.40-8.20",
+        "move": "one plate held ~4 s while its representation changes: photo with neon-outlined figures, then the same composition flipped to a negative (6.32) with the figures as black silhouettes, nothing repositioned"
+      },
+      {
+        "slug": "hm-dust-is-not-what-you-think-kurzgesagt",
+        "at": "22.0-22.45",
+        "engine": "after-effects (Kurzgesagt)"
+      },
+      {
+        "slug": "hm-tilted-laptops-mere-touch-decoy",
+        "at": "~15.6 in, ~20.5 out",
+        "engine": "code (hand-made)"
+      },
+      {
+        "slug": "pm-fitters-bible-app-promo",
+        "at": "~2-3",
+        "engine": "unknown (Opus 5.5)"
+      }
+    ]
+  },
+  {
+    "id": "relook-edges",
+    "family": "dissolve",
+    "name": "Relook through the edge trace",
+    "is": "The photo's edges traced into line art on the same pixels: a held pose flipping between a render and an ink etching, a sketch flashed as its chalk negative.",
+    "needs": "one held pose registered on both sides (a Handoff's at and size)",
+    "swap": "as the trace takes over, on the same pixels",
+    "energy": "medium",
+    "curve": "threshold 0.15 (relook edges)",
+    "kit": "relook(r, f, out, {mode: 'edges', handoff, ground, threshold}) (example-transition, seam 'relook')",
+    "hf": "the photo and its edge-detected copy registered on two layers, the copy revealed by a swept clip-path",
+    "strip": true,
+    "fails": "an edge trace of a different picture than the one it follows",
+    "refs": [
+      {
+        "slug": "gold-medium-flips-shape-match",
+        "at": "0.1-2.3",
+        "move": "One held pose flipping between a glowing line render and a black ink etching, and a sketch flashed as its chalk negative."
+      }
+    ]
+  },
+  {
+    "id": "ascii-relook",
+    "family": "dissolve",
+    "name": "Text-mode relook",
+    "is": "The same real object, photo or logo redrawn as characters on its own pixels: the picture drained into glyphs cell by cell, its outline traced in matched glyphs, then flooded back; a code, data or signal story told in its own medium.",
+    "needs": "a real object, photo or logo whose own pixels can become glyphs",
+    "swap": "cell by cell in a wave across the frame",
+    "energy": "medium",
+    "curve": "drain, glint, trace, flood",
+    "kit": "new AsciiRelook(mediaCanvas(photo), mediaCanvas(cut), rect, {cw: 16, scene}) in init, relook.draw(ctx, t, {drain, glint, trace, flood}) on a Layer2D (example-ascii); a logo by asciiPicture(..., {style: 'logo'}), a ground by asciiField(g, FIELDS.plasma.fn, t, FIELDS.plasma)",
+    "hf": "a <pre> of the precomputed characters per cell, revealed by a GSAP-staggered clip-path wave over the registered photo",
+    "strip": true,
+    "fails": "A faint grid of one character laid over a photo that still shows: the glyph must carry the shape.",
+    "refs": [
+      {
+        "slug": "gold-manifesto-word-per-image",
+        "at": "2.55-2.80",
+        "move": "a blue flower photo drains into character cells (glyphs over the photo at 2.58, the whole flower as text by 2.68), then gives way to the next image at 2.80; ~7 frames"
+      },
+      {
+        "slug": "gold-counter-to-dot-matrix-tease",
+        "at": "1.10-1.35",
+        "move": "the dark counter on pale breaks into a grey dither mosaic (1.13-1.23), then the same number redraws as white character-built lettering on black with a new word under it (1.27-1.33); a flash back to the dithered pale at 1.83-1.97"
+      }
+    ]
+  },
+  {
+    "id": "in-place-state",
+    "family": "transform",
+    "name": "In-place state change",
+    "is": "A process or system read as one machine: the frame stays and only what the system does changes.",
+    "needs": "a system whose state can change while its layout stays locked",
+    "swap": "the state changes on the word",
+    "energy": "soft",
+    "curve": "a creeping camera under the state changes",
+    "kit": "one entry whose state is keyed to said(w) times (a level, a count, a lit node, a stamp), a creeping camera, something new landing about once a second (never 2 s apart)",
+    "hf": "one composition, GSAP timeline labels at word times changing properties only",
+    "strip": false,
+    "fails": "More than about 8 s without a change of state, or the whole film locked (10 of 44 code films never change).",
+    "refs": [
+      {
+        "slug": "gold-villain-numbers-on-paper",
+        "at": "6.30-11.20",
+        "move": "one locked template (header, centre logo, arc gauge, legend): the red arc sweeps clockwise, the header builds word by word, a second outer arc draws for the comparison, then at 9.45 only the logo, header and legend face swap in place and the arcs redraw; something new lands about every 0.5-1 s"
+      },
+      {
+        "slug": "gold-before-after-editorial-panels",
+        "at": "12.40-16.40",
+        "move": "two locked panes; inside the After pane a framed board builds S, S&P 5, S&P 500 on the words, a push-in, then WENT UP and 80 then 80 % land on the same board; the layout never moves, only state"
+      },
+      {
+        "slug": "pm-token-bucket-rate-limiter",
+        "at": "0-18",
+        "engine": "html (Canvas)"
+      },
+      {
+        "slug": "pm-negroni-recipe-animation",
+        "at": "0-30",
+        "engine": "html (Opus 5.5)"
+      },
+      {
+        "slug": "pm-celld-job-ownership-explainer",
+        "at": "~28-38",
+        "engine": "unknown (Opus 5.5)"
+      },
+      {
+        "slug": "hm-why-redis-is-fast-bytebytego",
+        "at": "5-44",
+        "engine": "after-effects (ByteByteGo)"
+      }
+    ]
+  },
+  {
+    "id": "match-cut-outline",
+    "family": "transform",
+    "name": "Match cut or morph on the outline",
+    "is": "Saying one thing IS another: the dot becomes the full stop, the letter the place, the logo the interface.",
+    "needs": "two shapes with centres within 20 px and a scale of 0.57-1.3x, or an outline both pictures share",
+    "swap": "at rest on both sides; the morph 0.6 s in place, 0.33 s into a cut",
+    "energy": "medium",
+    "curve": "MORPH.cut 0.33 s; a cut on the outline pushes 100 -> 105% easing out into the cut, the incoming accelerating out of the cut from 105 -> 100%",
+    "frames": "At rest on both sides, or the push across it: 100 -> 105% over the last 6-10 frames, 105 -> 100% over the first 6-10 after, a 2-frame wipe reads as the cut; a morph 0.6 s in place, 0.33 s into a cut.",
+    "sound": "A soft pop or tick on the match, or the beat alone.",
+    "kit": "matchKey in Cam2D (centres within 20 px, scale 0.57-1.3x), or Morph / morphPath with textOutline and svgPts (example-morph, MORPH.cut 0.33 s)",
+    "hf": "the next scene's shape placed on the same rect (scale 1 -> 1.05 on power2.out into the cut, 1.05 -> 1 on power2.in after), or an SVG d tween between equal-point paths",
+    "strip": true,
+    "fails": "A morph between outlines with nothing in common; a match where nothing matches",
+    "refs": [
+      {
+        "slug": "gold-strobe-and-hold-cut-rhythm",
+        "at": "1.75-1.90",
+        "move": "an eye with two pupils hard-cuts (1.83) to a dividing cell whose two lobes sit where the pupils were; both sides at rest, 0 frames"
+      },
+      {
+        "slug": "gold-medium-flips-shape-match",
+        "at": "2.40-2.80",
+        "move": "a pencil pendulum swings over 3 frames, one chalk-negative frame (2.73), then a hard cut to a fairground swing ride whose arc continues the bob's arc"
+      },
+      {
+        "slug": "tessel-launch",
+        "at": "9.0-9.77",
+        "engine": "remotion (code in library/repos)"
+      },
+      {
+        "slug": "pm-full-stop-figure-sequence",
+        "at": "~0-6, ~24-28",
+        "engine": "unknown (Opus 5.5)"
+      },
+      {
+        "slug": "pm-indian-civilisation-history-film",
+        "at": "~2.7",
+        "engine": "unknown (buildfast generative-film skill)"
+      }
+    ]
+  },
+  {
+    "id": "particle-reform",
+    "family": "transform",
+    "name": "Particle re-form",
+    "is": "Joining two pictures of the same data or idea: the outgoing shape breaks into its items, which land as the incoming shape.",
+    "needs": "two pictures of one data or one idea, whose items can leave the first and land as the second",
+    "swap": "mid-flight, as the grains land",
+    "energy": "medium",
+    "curve": "flight [0.5, 0.45], curl 0.3",
+    "kit": "Particles (example-capability-particles, show 'hands': a word's blocks lifting off and landing as a photo's dot screen, assemble on dotScreen); for counted items, Swarm (graphics/count.ts: one dot an item, a grid's dots landing as bars or places, any solid form drawn at sw.solid(t, id) breaking out the same way), flight [0.5, 0.45], curl 0.3. Fallback: Morph",
+    "hf": "a canvas of seeded points driven by GSAP progress",
+    "strip": true,
+    "fails": "A confetti burst that re-forms into something unrelated.",
+    "refs": [
+      {
+        "slug": "gold-manifesto-word-per-image",
+        "at": "7.45-7.60, 8.55-8.95",
+        "move": "a glowing ring bursts into ~10 points that drift apart across the screen (7.48-7.57); at 8.6 they rush to centre and converge, landing as a hexagon mark by 8.90 (the incoming shape built from the outgoing's items)"
+      },
+      {
+        "slug": "gold-path-drawn-camera-flights",
+        "at": "10.80-11.65",
+        "move": "a drifting cloud of fine particles over a wireframe city gathers left to right into the letters of the title word, the last letters resolving out of the cloud by 11.6"
+      },
+      {
+        "slug": "pm-drone-emprit-showreel",
+        "at": "~3, ~7, ~10, ~12",
+        "engine": "unknown (Opus 5.5)"
+      },
+      {
+        "slug": "pm-full-stop-figure-sequence",
+        "at": "~17-21",
+        "engine": "unknown (Opus 5.5)"
+      },
+      {
+        "slug": "pm-distilbook-motion-explainer",
+        "at": "~3-7",
+        "engine": "unknown (Opus 5.5)"
+      },
+      {
+        "slug": "pm-kinetic-type-showreel-zheke",
+        "at": "~7",
+        "engine": "unknown (Opus 5.5)"
+      }
+    ]
+  },
+  {
+    "id": "take-apart-settle",
+    "family": "transform",
+    "name": "Taken apart, built from its parts",
+    "is": "The in-picture seam on real material: the outgoing capture comes apart part by part toward the next line, or the incoming one builds from its own parts in its real order.",
+    "needs": "a real capture or page whose parts can leave or arrive in their real order",
+    "swap": "every part gone by the cut, the plate under them",
+    "energy": "medium",
+    "curve": "assemble: leave by arrival from the cause, at in reading order",
+    "kit": "out, assemble with `leave` only (by arrival from the cause, bottom first or by distance), every part gone by the cut, the plate under them; in, assemble with `at` only (a build from the plate, in reading order); one part may carry across as a hand-off (section 5). Never on line 1: the hook opens on the source whole (realNotes, the hook check)",
+    "hf": null,
+    "strip": true,
+    "fails": "A crossfade between two captures; the hook opening on a half-built plate; parts crossing the part being read.",
+    "refs": [
+      {
+        "slug": "gold-glass-ui-word-states",
+        "at": "4.85-5.85",
+        "move": "the editor panel comes apart part by part on the line: a clip drops out (4.93-5.20), keyframe diamonds tumble out as squares (5.07-5.47), the waveform lane empties (5.40-5.53), the last clips tip and fall (5.60-5.80); everything gone by the cut at 5.85",
+        "sound": "the band under 150 Hz rises from -40 to -27 dB at 5.80 as the last clips fall"
+      },
+      {
+        "slug": "gold-word-synced-editorial-collage",
+        "at": "10.40-11.30",
+        "move": "four photo cut-outs tip and fly off the page one after another (physics scatter), the page empty before the next beat"
+      }
+    ]
+  },
+  {
+    "id": "implode",
+    "family": "transform",
+    "name": "Implode and expand",
+    "is": "The outgoing picture collapses into one marked point and the next opens out of it: a change of scale or place through a point both pictures share.",
+    "needs": "a point both pictures name: the carried dot, the logo's dot, a letter's hole, the coin that flares",
+    "swap": "at the collapse, as the point flares",
+    "energy": "big",
+    "curve": "in on a fast ease, out on a slower one",
+    "frames": "0.7-0.9 s",
+    "sound": "a whoosh rising into the collapse, an impact at the flare",
+    "kit": "implode(r, f, out, {at, fill}) (example-transition, seam 'implode'), at the point the voice names (cam.toScreen)",
+    "hf": "scale the outgoing to 0 on its point and the incoming from 0 on the same point, the swap at the flare",
+    "strip": true,
+    "fails": "a collapse onto the frame's centre when the story's point is elsewhere; a point nothing in the pair names",
+    "refs": [
+      {
+        "slug": "gold-center-coin-orbits",
+        "at": "45.3-45.45",
+        "move": "The picture collapsing into its carried point: an orbit crushed into the coin as it flares, dots rushing to the centre into one mark."
+      },
+      {
+        "slug": "gold-manifesto-word-per-image",
+        "at": "8.8-9.1",
+        "move": "The picture collapsing into its carried point: an orbit crushed into the coin as it flares, dots rushing to the centre into one mark."
+      }
+    ]
+  },
+  {
+    "id": "whip",
+    "family": "camera",
+    "name": "Whip pan",
+    "is": "Two places on one sheet or world, crossed fast; the swap hidden in the blur.",
+    "needs": "two places on one sheet or world",
+    "swap": "at the whip's fastest frame, inside the peak blur",
+    "energy": "hard",
+    "curve": "EASE.whip: a cubic ramp over 65% of the time to its fastest at the cut, a quart settle after",
+    "frames": "10 frames of blur, 5 a side of the cut, the blur 0 to its peak on the cut frame and back (a whole whip pan 15 frames in, 8 out)",
+    "sound": "A whoosh peaking on the burst.",
+    "kit": "travelCut({mode: 'whip', angle}) (23 frames, 0.77 s: 15 to its swap at WHIP_CUT, 8 after; the edit's whip join sets it), or Cam2D keys on EASE.whip with cam.smear for the blur (aam-whip-pan)",
+    "hf": "an x tween on HF.EASE.whip with a directional blur filter rising to its peak on the cut frame (HF.EASE.WHIP_CUT of the tween) and gone 5 frames after",
+    "strip": true,
+    "fails": "A whip between beats that share no place, a swap outside the blur, or a direction against the last move.",
+    "refs": [
+      {
+        "slug": "gold-chore-panes-then-calm-cards",
+        "at": "10.43-10.70",
+        "move": "a horizontal whip: ~5 frames of heavy lateral blur (10.47-10.63), the place swaps inside the blur, landing soft on the next set and sharp by 10.67",
+        "sound": "the full band rises from -28 to -17 dB at 10.50, inside the blur, while the band above 3 kHz falls to -46 dB"
+      },
+      {
+        "slug": "gold-ui-job-to-count-lock",
+        "at": "23.70-23.82",
+        "move": "after a hand sweeps the frame, a 2-frame lateral smear whips in to the next shot (a presenter), landing blurred and sharpening over 2 frames"
+      }
+    ]
+  },
+  {
+    "id": "slide",
+    "family": "camera",
+    "name": "Slide or carousel",
+    "is": "The next example at the same level, sitting on the same rail: the next store, the next room, the next step.",
+    "needs": "the next example on the same rail or row as the last",
+    "swap": "as the two sit side by side, mid-slide",
+    "energy": "medium",
+    "curve": "a dolly ease, the next card already moving",
+    "kit": "Board stations laid in a row (the camera travels laterally) or travelCut({mode: 'slide' | 'panels'}); a card with leap / carry",
+    "hf": "a horizontal track translated by GSAP on a dolly ease, the next card entering already moving",
+    "strip": true,
+    "fails": "A slide with no shared rail or row: the next example sits on the same line as the last.",
+    "refs": [
+      {
+        "slug": "gold-same-number-two-outcomes",
+        "at": "34.30-34.95",
+        "move": "a row of three step badges slides left until badge 3 sits centred and lit (34.40-34.75), then the row carries on off left as the next card (a calendar) enters from the right already moving"
+      },
+      {
+        "slug": "gold-hand-made-look-in-code",
+        "at": "31.18-31.65",
+        "move": "the next card (a real repo page) slides in from the right over the current film inside the same window, eased over ~0.4 s, on the first word of the line"
+      },
+      {
+        "slug": "hm-tilted-laptops-mere-touch-decoy",
+        "at": "~31-34",
+        "engine": "code (hand-made)"
+      },
+      {
+        "slug": "pm-ondefica-app-motion-reel",
+        "at": "~28-31",
+        "engine": "html (HyperFrames)"
+      }
+    ]
+  },
+  {
+    "id": "panels",
+    "family": "camera",
+    "name": "Panels",
+    "is": "The outgoing picture cut into panels that slide away in turn and the next standing behind them: a change of beat that keeps a rhythm in the move.",
+    "needs": "two pictures that can be cut along one axis without cutting through the thing being read",
+    "swap": "when the last panel clears",
+    "energy": "medium",
+    "curve": "the panels staggered on a dolly ease",
+    "frames": "0.5-0.7 s",
+    "sound": "a soft swipe per panel or one whoosh across the move",
+    "kit": "travelCut(r, f, out, {mode: 'panels', angle}) (example-transition, seam 'panels')",
+    "hf": "the outgoing sliced into strips by clip-path, each translated off in turn",
+    "strip": true,
+    "fails": "panels cutting through the word the viewer is reading; a direction against the last move",
+    "refs": []
+  },
+  {
+    "id": "defocus",
+    "family": "camera",
+    "name": "Defocus cut",
+    "is": "Two beats with nothing in common: the outgoing throws out of focus, the incoming snaps sharp already moving.",
+    "needs": "two beats with nothing in common (the answer to a crossfade)",
+    "swap": "at the peak of the blur",
+    "energy": "soft",
+    "curve": "blur out over 3 frames, soft for 3-6, snapped sharp",
+    "frames": "0.5-0.75 s: blurred out over 3 frames, swap, soft 3-6 frames, snapped sharp. On one stage, a blur swap: 8 px out over 0.13-0.2 s, in over 0.13 s, the ground never cutting.",
+    "sound": "A soft whoosh on the swap.",
+    "kit": "travelCut(r, f, out, {mode: 'defocus'}), 0.5-0.75 s",
+    "hf": "filter: blur() up on the outgoing and down on the incoming, the swap at peak blur",
+    "strip": true,
+    "fails": "A plain crossfade between different subjects: the code films' default (175 of 268 joins) and the hand-made films' rarest.",
+    "refs": [
+      {
+        "slug": "gold-hand-made-look-in-code",
+        "at": "5.75-6.10",
+        "move": "the clip throws out of focus over ~6 frames (5.80-5.97); at peak blur it swaps (6.00) to a blurred ground where the next chip arrives sharp"
+      },
+      {
+        "slug": "gold-story-lens-diagrams",
+        "at": "43.65-44.00",
+        "move": "hard cut, then the incoming list enters soft and snaps sharp over ~6 frames while sliding into place (the incoming half only)"
+      },
+      {
+        "slug": "mpg-15-second-persuasive-explainer-on-ending",
+        "at": "~5",
+        "engine": "html (Canvas + SVG; the prompt says Remotion)"
+      },
+      {
+        "slug": "pm-crux-motion-design-showreel",
+        "at": "5.1",
+        "engine": "unknown (Opus 5.5)"
+      }
+    ]
+  },
+  {
+    "id": "dolly",
+    "family": "camera",
+    "name": "Dolly or zoom through",
+    "is": "The picture rushes into a point through radial streaks, or through a dark gap in it (a doorway, a shadow, a letter's hole), and the next comes out of it: momentum through what both share.",
+    "needs": "a point or a gap the voice names, in the outgoing picture",
+    "swap": "at a third of the move, in the streaks",
+    "energy": "hard",
+    "curve": "an in-ease to the swap, the incoming settling; as a zoom, the scale to 300% at the cut under a 360-degree shutter (the blur a whole frame's travel) and a directional blur",
+    "frames": "0.3-0.45 s",
+    "sound": "a whoosh peaking on the swap, an impact on the landing for a hit",
+    "kit": "move(r, f, out, {kind: 'dolly', at, grow: 1.6}) (example-transition, seam 'move'); through a dark gap, into(r, f, out, {camera: true, box: the gap})",
+    "hf": "scale 1 to 3 on power3.in to the cut, a radial blur peaking on the cut frame, the incoming scaling down from 1.3",
+    "strip": true,
+    "fails": "from the frame's centre by habit when the subject is elsewhere; between beats that share no point",
+    "refs": [
+      {
+        "slug": "gold-camera-never-stops",
+        "at": "0.5-2.6",
+        "move": "Cuts hidden inside a continuous dolly through the room toward the polaroids."
+      },
+      {
+        "slug": "gold-villain-numbers-on-paper",
+        "at": "1.47-1.65",
+        "move": "the low-angle portrait swaps to the red villain poster inside a radial zoom blur: the incoming is already under heavy radial streaks at 1.50, resolves sharp by 1.63",
+        "sound": "the band above 3 kHz jumps from -37 to -22 dB at 1.48, a 0.08 s burst on the swap"
+      },
+      {
+        "slug": "gold-inserts-act-out-words",
+        "at": "9.45-9.85",
+        "move": "a swirling radial blur grows over the corridor shot and the next insert (the dumbbell close-up) comes out of the same blur at 9.80"
+      },
+      {
+        "slug": "gold-strobe-and-hold-cut-rhythm",
+        "at": "3.75-4.03",
+        "move": "a push straight into the pupil of an eye macro with growing blur, through the dark pupil into the cosmos behind it (3.93), the new world sharp by 4.00",
+        "sound": "below 200 Hz the level rises to a -10 dB peak at 3.80 during the dive (from -26 dB before 3.36)"
+      }
+    ]
+  },
+  {
+    "id": "spin-cut",
+    "family": "camera",
+    "name": "Spin cut",
+    "is": "The frame turns 90-180 degrees about a corner or the subject into the next beat, smeared along its turn: trailer energy for a list or a flipped state.",
+    "needs": "a beat turned into another with a corner or the subject to turn about",
+    "swap": "at the turn's fastest, in the rotational smear",
+    "energy": "hard",
+    "curve": "EASE.whip into the cut, the incoming opening at the opposite roll",
+    "frames": "0.4-0.65 s, fastest at the cut",
+    "sound": "A whoosh rising into the cut.",
+    "kit": "Cam2D keys with a roll r of 0.6-1.2 rad on EASE.whip into the cut, its layers through cam.smear, the incoming opening at the opposite roll and settling; across a cut, move(r, f, out, {kind: 'spin', angle}) (a 90 degree whip-spin, its rotational smear)",
+    "hf": "rotation on the root about a corner (transform-origin), a blur filter peaking mid-turn",
+    "strip": true,
+    "fails": "About the frame's centre (a cheap spin), or a spin against the direction of the last move.",
+    "refs": [
+      {
+        "slug": "gold-camera-never-stops",
+        "at": "4.40-4.70",
+        "move": "the tilted interface card starts turning at 4.40, rotates about 90 degrees under heavy rotational blur, fastest at 4.53-4.57, cut at 4.60 to the dark void where the incoming badge is still turning and settles by 4.70",
+        "sound": "below 150 Hz the bed drops from -24 to -48 dB at 4.18-4.29 (about 0.25 s before the spin), then a boom climbs to -9 dB at 4.58-4.62, on the cut frame"
+      },
+      {
+        "slug": "gold-camera-never-stops",
+        "at": "4.48-4.6",
+        "move": "A whip-spin: the card turning about 90 degrees under heavy rotational blur, the cut inside it."
+      }
+    ]
+  },
+  {
+    "id": "swoop",
+    "family": "camera",
+    "name": "Swoop",
+    "is": "The camera swings the frame away in perspective as it slides off, and the next card swings in from the other side and settles.",
+    "needs": "two cards or captures on one sheet: the next sits where the swing lands",
+    "swap": "at the swing's fastest",
+    "energy": "hard",
+    "curve": "a swing in perspective, the incoming settling",
+    "frames": "0.4-0.6 s",
+    "sound": "a whoosh peaking on the swap",
+    "kit": "move(r, f, out, {kind: 'swoop', angle}) (example-transition, seam 'move')",
+    "hf": "a rotateY swing on the wrapper with a blur filter peaking at the swap, the next clip entering already moving",
+    "strip": true,
+    "fails": "every cut a move; a swing against the direction of the last",
+    "refs": [
+      {
+        "slug": "gold-camera-never-stops",
+        "at": "8.4-13.2",
+        "move": "The camera swinging the frame away in perspective onto the next tilted card."
+      }
+    ]
+  },
+  {
+    "id": "camera-follow",
+    "family": "camera",
+    "name": "Camera follow",
+    "is": "Cause to effect: follow the falling or flowing thing out of one set into the next.",
+    "needs": "a falling or flowing thing that leaves one set and enters the next",
+    "swap": "at the pan's fastest",
+    "energy": "medium",
+    "curve": "EASE.cam keys following the object",
+    "frames": "A 0.4-0.6 s pan with the object, the cut taken at its fastest.",
+    "sound": "A whoosh at the object's speed.",
+    "kit": "Cam2D keys following the object (EASE.cam), the cut taken at speed with exitKeys, the next entry opening with entryKeys in the same direction",
+    "hf": "one tall world strip tweened in y by GSAP, content swapped inside the motion blur",
+    "strip": false,
+    "fails": "Losing the object at the cut, or the camera ping-ponging.",
+    "refs": [
+      {
+        "slug": "gold-claim-then-flight-to-dusk",
+        "at": "21.20-22.70",
+        "move": "a long-lens pan holds the flying craft near centre, the cloud background streaking past; the cut at 22.6 is taken while moving, to the craft head-on and still centred (the pan runs ~1.4 s, longer than the entry's 0.4-0.6 s)"
+      },
+      {
+        "slug": "hm-power-of-one-percent-kurzgesagt",
+        "at": "4.95-5.4",
+        "engine": "after-effects (Kurzgesagt)"
+      },
+      {
+        "slug": "hm-why-being-poor-is-expensive-kurzgesagt",
+        "at": "7.4-7.8, 42.32, 60-62.6",
+        "engine": "after-effects (Kurzgesagt)"
+      }
+    ]
+  },
+  {
+    "id": "iris",
+    "family": "mask",
+    "name": "Iris",
+    "is": "A circular iris opens from the marked point onto the next scene: a step down a scale or into a thing from the point the film marked.",
+    "needs": "a marked point in the outgoing picture (the lens's centre, the carried dot, a ring)",
+    "swap": "as the iris grows past the frame",
+    "energy": "calm",
+    "curve": "a staged ring, then the iris",
+    "frames": "0.33 s quick; staged from a ring 0.6 s; from a click 0.15 s",
+    "sound": "a whoosh in, a riser into a deep dive",
+    "kit": "into(r, f, out, {at, shape, calm, ring}) (example-transition, seam 'into'): shape 'circle', 'rrect' or a Layer2D outline as the mask",
+    "hf": "clip-path circle() growing from the marked point",
+    "strip": true,
+    "fails": "a centred iris through black; a dive never climbed back out of; the same iris again with no new point",
+    "refs": [
+      {
+        "slug": "gold-camera-never-stops",
+        "at": "17.25-17.45",
+        "move": "a circular iris opens from the centre over ~5 frames onto the next scene, the outgoing darkening at the frame edges; a soft vignette ring stays a few frames after"
+      },
+      {
+        "slug": "gold-antique-collage-lime-words",
+        "at": "7.28-7.85",
+        "move": "a small black dot appears (7.30) and grows in 2 frames into a large circle that holds the next scene (terminal text typing inside it); at 7.77 a white band flashes and the view pushes in so the circle's edge passes the frame"
+      },
+      {
+        "slug": "pm-photon-journey-from-sun",
+        "at": "~7.2",
+        "engine": "unknown (Opus 5.5)"
+      },
+      {
+        "slug": "pm-distilbook-motion-explainer",
+        "at": "~4.5",
+        "engine": "unknown (Opus 5.5)"
+      }
+    ]
+  },
+  {
+    "id": "lens",
+    "family": "mask",
+    "name": "Lens",
+    "is": "A lens holds on the marked point with the next picture playing inside it, then opens to the whole.",
+    "needs": "a drawn or real lens, porthole or ring that is part of the outgoing picture",
+    "swap": "inside the held lens",
+    "energy": "calm",
+    "curve": "grow, hold 1.4-2.3 s, open",
+    "frames": "1.4-2.3 s",
+    "sound": "a riser into the dive, a reverse swell out",
+    "kit": "into(r, f, out, {at, hold: true, from, focus}) (example-transition, seam 'into')",
+    "hf": "clip-path circle() growing from the marked point, held, then scaled to fill",
+    "strip": true,
+    "fails": "a lens with nothing at its point; the same lens again and again",
+    "refs": [
+      {
+        "slug": "gold-story-lens-diagrams",
+        "at": "10.40-10.95",
+        "move": "a drawn camera lens sits centred; its aperture blades open from a point (10.4-10.8) to show the next picture (the speaker's footage) inside the lens, a label typing beside it"
+      },
+      {
+        "slug": "hm-dust-is-not-what-you-think-kurzgesagt",
+        "at": "11.60-11.95, 29.60-29.95; pull 32.85-33.30",
+        "engine": "after-effects (Kurzgesagt)"
+      },
+      {
+        "slug": "hm-zooming-into-a-cpu-branch",
+        "at": "5.0-6.4; pull 32.2-34.3",
+        "engine": "3d (Branch)"
+      }
+    ]
+  },
+  {
+    "id": "genre-portal",
+    "family": "mask",
+    "name": "Portal into a frame",
+    "is": "Moving into the next look by pushing into a screen or frame inside the current one, the breadcrumb surviving.",
+    "needs": "a screen, window or frame inside the current picture, and a breadcrumb that survives the switch",
+    "swap": "at full scale, as the window fills the frame",
+    "energy": "medium",
+    "curve": "the camera pushes through the box",
+    "frames": "Through a button: 8% to 250% of the frame in 0.35 s on an ease-in.",
+    "kit": "into(r, f, out, {camera: true, shape: 'rrect', box}) into the window (or shape: the window's own Layer2D outline), the next entry opening with its own Ground and post, the hud-rail held",
+    "hf": "scale the frame element to fill (transform-origin at its centre), swap the sub-composition at full scale",
+    "strip": true,
+    "fails": "A switch with no thread, or a new genre every cut with nothing explained.",
+    "refs": [
+      {
+        "slug": "gold-blaa-wall-to-overflow-meter",
+        "at": "1.00-1.70",
+        "move": "an accelerating push into the laptop screen of a drawn typing-hands shot; at 1.68 (screen near full frame) it cuts to the screen's own flat interface full-bleed, the line being typed continuing across the cut as the breadcrumb"
+      },
+      {
+        "slug": "pm-recursion-explained-genres",
+        "at": "4.83, 10.03, 19.13",
+        "engine": "unknown (Opus 5.5)"
+      }
+    ]
+  },
+  {
+    "id": "shrink-into-card",
+    "family": "mask",
+    "name": "Shrink into a card or frame",
+    "is": "Turning a scene into one item of something bigger: the case becomes a card, the genre a video on a screen.",
+    "needs": "a place in the next picture for the scene to land as one item of it",
+    "swap": "as the scene reaches its card",
+    "energy": "medium",
+    "curve": "pull into the card's rect",
+    "frames": "0.45 s",
+    "kit": "pull(r, f, out, {into: the card's rect in the next picture})",
+    "hf": "FLIP the scene wrapper to the card's rect, its content kept live",
+    "strip": true,
+    "fails": "Shrinking to the centre with nothing at the point.",
+    "refs": [
+      {
+        "slug": "gold-framed-proof-diagram-claims",
+        "at": "2.45-2.60",
+        "move": "a full-frame film still snaps in 1 frame (2.52) to a small framed inset on black, then words land at its corners, so the scene becomes one boxed item of a diagram"
+      },
+      {
+        "slug": "gold-chore-panes-then-calm-cards",
+        "at": "32.00-32.55",
+        "move": "a floating passport card shrinks and tilts back into the photo corner of a larger application card that grows in around it, its content kept"
+      },
+      {
+        "slug": "gold-camera-never-stops",
+        "at": "16.40-16.75",
+        "move": "a tilted full-width editor timeline pulls back into a smaller card in the dark void as a caption slides in over it"
+      },
+      {
+        "slug": "hm-tilted-laptops-mere-touch-decoy",
+        "at": "~37-42",
+        "engine": "code (hand-made)"
+      },
+      {
+        "slug": "pm-recursion-explained-genres",
+        "at": "~35, ~70",
+        "engine": "unknown (Opus 5.5)"
+      }
+    ]
+  },
+  {
+    "id": "peel",
+    "family": "mask",
+    "name": "Peel",
+    "is": "A page curls back from a corner onto the next beat: a change that sweeps across the subject in a paper film.",
+    "needs": "a page, card or sheet as the outgoing picture, and a paper film",
+    "swap": "as the curl uncovers the next",
+    "energy": "medium",
+    "curve": "a curl from a corner",
+    "frames": "0.8-1.2 s",
+    "sound": "paper: a curl and a settle",
+    "kit": "peel(r, f, out, {from: 'br', radius: 'page'}) (example-transition, seam 'peel')",
+    "hf": "an SVG mask with feTurbulence on its edge tweened by GSAP, or a clip-path polygon along the curl",
+    "strip": true,
+    "fails": "a peel in a film that is not paper; a generic wipe between two unrelated scenes",
+    "refs": [
+      {
+        "slug": "gold-word-synced-editorial-collage",
+        "at": "20.25-20.55, 22.40-22.75",
+        "move": "a black ink blot spreads from the centre bolt across both cut-outs in ~6 frames (a 1-frame pink flash at its start), draining their colour to grey as it passes; the same move repeats on the next pair"
+      },
+      {
+        "slug": "mpg-15-second-persuasive-explainer-on-ending",
+        "at": "1.4-4.2",
+        "engine": "html (Canvas + SVG; the prompt says Remotion)"
+      },
+      {
+        "slug": "hm-tilted-laptops-mere-touch-decoy",
+        "at": "~15.6",
+        "engine": "code (hand-made)"
+      }
+    ]
+  },
+  {
+    "id": "rip",
+    "family": "mask",
+    "name": "Rip",
+    "is": "A paper card torn away on its word, revealing what sits under it.",
+    "needs": "a card or sheet whose tear is motivated by the word",
+    "swap": "as the tear passes",
+    "energy": "hard",
+    "curve": "a tear along an angle, optionally in two",
+    "frames": "0.6-0.9 s",
+    "sound": "paper tear on the word",
+    "kit": "peel(r, f, out, {mode: 'rip', angle, split, at}) (example-transition, seam 'peel')",
+    "hf": "two clip-path polygons parted along a jagged edge",
+    "strip": true,
+    "fails": "a tear with no paper; a tear across the line being read",
+    "refs": [
+      {
+        "slug": "gold-blur-masked-prop-cards",
+        "at": "8.9-9.5",
+        "move": "A paper card torn away on its word, revealing what sits under it."
+      }
+    ]
+  },
+  {
+    "id": "paint",
+    "family": "mask",
+    "name": "Paint wipe",
+    "is": "Brush strokes paint one subject's next medium over its last.",
+    "needs": "one subject changing medium (a photo painted into its engraving)",
+    "swap": "as the strokes cover",
+    "energy": "medium",
+    "curve": "3 strokes in turn",
+    "frames": "0.7-1.1 s",
+    "sound": "a brush swipe per stroke",
+    "kit": "paintWipe(r, f, out, {n, angle, seed}) (example-transition, seam 'paint')",
+    "hf": "a clip-path swept by wide strokes in turn",
+    "strip": true,
+    "fails": "a paint wipe between two unrelated subjects",
+    "refs": []
+  },
+  {
+    "id": "foreground-pass",
+    "family": "mask",
+    "name": "Foreground pass",
+    "is": "Handing over to the next speaker, place or example unseen: something from the scene swings at the camera, fills it, and the next picture is behind it.",
+    "needs": "something from the scene that can swing at the camera and cover the frame",
+    "swap": "at full cover",
+    "energy": "hard",
+    "curve": "EASE.burst until it covers",
+    "frames": "The cover 0.2-0.4 s, the swap at full cover, the uncover 0.2-0.3 s.",
+    "sound": "A whoosh into the cover, an impact at full cover.",
+    "kit": "pass(r, f, out, {layer, path, scale, angle, roll}) (example-transition, seam 'pass'): any texture (a cut-out, a ribbon render, a card) sweeps the lens on EASE.burst, the swap where it covers most, measured from its alpha",
+    "hf": "a cut-out PNG on the top track scaled 0.6 to 3 across the cut",
+    "strip": true,
+    "fails": "A thing foreign to the scene, dropped in to hide a cut, or one not covering the frame at the swap.",
+    "refs": [
+      {
+        "slug": "gold-paddle-handoff-stat-callouts",
+        "at": "38.00-38.52, 30.70-31.90",
+        "move": "the speaker swings a paddle at the lens; it grows to cover the frame in ~0.27 s (38.03-38.30), full black 38.33-38.47, then a hard cut to the next speaker; the earlier pass also uncovers by the paddle pulling off the lens (31.73-31.87)",
+        "sound": "a low thud at 38.25 s: the band under 150 Hz jumps from about -28 to -11 dB as the paddle nears full cover"
+      },
+      {
+        "slug": "gold-parallax-from-one-photo",
+        "at": "6.17-6.45",
+        "move": "clouds rise from the bottom over the card in ~6 frames until they cover it; the next photo is swapped in behind them at 6.40 and its own clouds carry the cover out"
+      },
+      {
+        "slug": "gold-type-roles-and-stickers",
+        "at": "0.00-0.30",
+        "move": "the reel opens with a hand filling the lens; it sweeps off to the right over ~5 frames, uncovering the speaker (the uncover half only)"
+      }
+    ]
+  },
+  {
+    "id": "scale-iris",
+    "family": "mask",
+    "name": "Scale iris",
+    "is": "An iris as a beat of its own: the subject flat at its own scale, a part ringed on its word, a lens growing out of the ring with the next scale playing in it, opening to the whole.",
+    "needs": "a subject whose part holds the next scale (a leaf and its pores); both scales drawn as the subject's real parts",
+    "swap": "inside the held lens, opening to the whole in the last 1-1.6 s",
+    "energy": "calm",
+    "curve": "the ring drawn, the lens grown over 0.8 s, held 2 s or more",
+    "frames": "5-7 s whole",
+    "sound": "a riser into the lens, a reverse swell out",
+    "kit": "scales picture pair in example-transition (params mark, markWord, openWord, scales)",
+    "hf": "an SVG ring drawn on the part, a circular clip-path growing out of it with the inner picture inside",
+    "strip": true,
+    "fails": "an inner scale that is not the subject's own part; a lens held under 2 s",
+    "refs": [
+      {
+        "slug": "hm-dust-is-not-what-you-think-kurzgesagt",
+        "at": "11.60-11.95, 29.60-29.95; pull 32.85-33.30",
+        "engine": "after-effects (Kurzgesagt)"
+      },
+      {
+        "slug": "hm-zooming-into-a-cpu-branch",
+        "at": "5.0-6.4; pull 32.2-34.3",
+        "engine": "3d (Branch)"
+      }
+    ]
+  },
+  {
+    "id": "flash-frame",
+    "family": "light",
+    "name": "Flash frame",
+    "is": "One or two white or accent frames on a hard cut or a hit: a camera-flash full stop that resets the eye.",
+    "needs": "a hard cut or a hit that wants a full stop",
+    "swap": "the cut's first frames, under the flash",
+    "energy": "hard",
+    "curve": "decays over its frames",
+    "frames": "1-2 frames on the beat (over 3 it reads as a fade)",
+    "sound": "A shutter or an impact on the frame.",
+    "kit": "flashAt(f.t, cut, {kind: 'white', frames: 2}) merged into the incoming's post overrides (the post's flash, decaying), the next picture already in (negative-flash for a negative, glitch-flash for a glitch)",
+    "hf": "a white div tl.set to opacity 0.8, then 0 two frames later",
+    "strip": true,
+    "fails": "As the seam between two unrelated beats, or over 3 frames (it reads as a fade).",
+    "refs": [
+      {
+        "slug": "gold-locked-frame-clip-collage",
+        "at": "0.50-0.60, 0.88-0.96",
+        "move": "inside the fixed window one pale white frame sits on the hard cut between two clips (0.542, then 0.917), the next clip already in on the following frame"
+      },
+      {
+        "slug": "gold-countup-to-flying-tasks",
+        "at": "22.74-22.87",
+        "move": "three pure white frames (22.767-22.833) between a night patio shot and a laptop close-up"
+      },
+      {
+        "slug": "gold-camera-never-stops",
+        "at": "13.77-13.90",
+        "move": "two white frames (13.80-13.83) on the send click, then the 3D timeline appears through a decaying green-white bloom",
+        "sound": "high-band clicks at 13.63 (cursor press) and 13.90 (into the timeline), each about 13 dB over the -35 dB floor"
+      }
+    ]
+  },
+  {
+    "id": "negative-flash",
+    "family": "light",
+    "name": "Negative flash",
+    "is": "The cut into a new world or onto the turn: the incoming's first 1-2 frames shown as their own negative, then the picture.",
+    "needs": "a big cut into a new world or onto the turn",
+    "swap": "the cut's first frame",
+    "energy": "hard",
+    "curve": "negativeHit on the first 3 frames",
+    "frames": "1-2 frames on the cut's first frame",
+    "sound": "An impact or boom on the cut, a tick on the negative.",
+    "kit": "the incoming returns flashAt(f.t, cut, {kind: 'negative', at}) merged into its post overrides (its first 3 frames cut to true black and white and swapped: negativeHit), on a hard cut (example-transition, seam 'flash'); {kind: 'white'} for a white flash decaying over its frames",
+    "hf": "filter: invert(1) tl.set on the clip at the cut, off two frames later",
+    "strip": true,
+    "fails": "On a small cut, inside a run of matched cuts, or as a cover for a join that carries nothing.",
+    "refs": [
+      {
+        "slug": "gold-strobe-and-hold-cut-rhythm",
+        "at": "3.35-3.50",
+        "move": "hard cut to a new eye whose first 3 frames (3.38-3.45) are its own negative (dark sclera), then the positive from 3.48",
+        "sound": "the band under 150 Hz jumps from -27 to -13 dB in the 3.35-3.40 window, landing with the negative frames"
+      },
+      {
+        "slug": "gold-word-synced-editorial-collage",
+        "at": "5.62-5.88",
+        "move": "the outgoing skyline flips to its own negative for 3 frames (5.67-5.80), then a hard cut to the next picture",
+        "sound": "the full band jumps from -32 to -7 dB over 5.60-5.75 across the negative frames and falls back to -32 by 5.90"
+      },
+      {
+        "slug": "gold-medium-flips-shape-match",
+        "at": "2.70-2.77",
+        "move": "one chalk-negative frame of the sketch (2.73) right before the hard cut to the real ride"
+      },
+      {
+        "slug": "gold-strobe-and-hold-cut-rhythm",
+        "at": "0.38-6.08",
+        "move": "One- or two-frame negative flashes on the big cuts, and a held negative of the same composition."
+      },
+      {
+        "slug": "gold-medium-flips-shape-match",
+        "at": "6.8-6.8",
+        "move": "One- or two-frame negative flashes on the big cuts, and a held negative of the same composition."
+      }
+    ]
+  },
+  {
+    "id": "strobe-hold",
+    "family": "light",
+    "name": "Strobe burst, then a hold",
+    "is": "A run of images of one idea (hands, faces, versions of one object) hard-cut every 2-4 frames, landing on the big image held long enough to read.",
+    "needs": "a run of images of one idea, and a big image to land on",
+    "swap": "each frame of the burst; the hold on the last",
+    "energy": "hard",
+    "curve": "2-4 frames each, then a hold of 0.6-1.2 s",
+    "frames": "A burst of 6-15 images at 2-3 frames each (0.4-0.9 s), one or two of them negative, then a hold of 0.6-1.2 s",
+    "sound": "A click or tick on every image of the burst, a boom on the hold.",
+    "kit": "strobeAt(t, t0, {frames: STROBE, negative: [i...]}) gives the burst's image index on whole frames, held, and whether it is shown negative (the post's invert); the scene draws image i and holds the last one (example-transition, seam 'strobe')",
+    "hf": "tl.set swaps on the frame times, a filter: invert(1) on the listed ones",
+    "strip": true,
+    "fails": "An even rhythm with no hold, images that are not of one idea, or a burst under a spoken line the viewer must read.",
+    "refs": [
+      {
+        "slug": "gold-strobe-and-hold-cut-rhythm",
+        "at": "2.20-3.37",
+        "move": "a burst of 15 images of one idea (reaching hands as silhouette, grey, x-ray, painted; a crowd; smeared faces, some inverted) at 1-2 frames each (2.23-2.88), landing on a closed eye held ~0.5 s"
+      },
+      {
+        "slug": "gold-strobe-and-hold-cut-rhythm",
+        "at": "7.38-7.90",
+        "move": "a second burst of 11 cuts in 0.5 s (anatomy drawing, ink-blotted drawing, screaming faces, skulls), then a long hold on the next image from 7.87"
+      },
+      {
+        "slug": "gold-strobe-and-hold-cut-rhythm",
+        "at": "2.4-7.6",
+        "move": "A strobe burst of images two to four frames each, then the long hold."
+      }
+    ]
+  },
+  {
+    "id": "glitch-flash",
+    "family": "light",
+    "name": "Glitch or RGB split",
+    "is": "Only a beat that is about error, noise or a system breaking: a one-off accent, never a seam.",
+    "needs": "a beat that is about error, noise or a system breaking",
+    "swap": "2-3 frames on the word",
+    "energy": "hard",
+    "curve": "ca 8-20 on the frames",
+    "frames": "2-3 frames on the word",
+    "sound": "A glitch on its first frame.",
+    "kit": "a 2-3 frame per-scene post override on the word: ca up to 8-20 (the RGB split); a negative is negative-flash",
+    "hf": "two offset copies with mix-blend-mode screen for 2-3 frames",
+    "strip": false,
+    "fails": "A glitch with nothing digital, broken or noisy in the pair or the beat, or one that hides a join carrying nothing.",
+    "refs": [
+      {
+        "slug": "gold-in-world-type-push",
+        "at": "4.60-5.40",
+        "move": "on the stakes word (a line about AI ending humanity) the word glitches: horizontal slice offsets and a red smear alternating with the clean word frame by frame, scan-line breaks, then it settles red; the rest of the frame untouched (longer than 2-3 frames, intermittent over ~0.8 s)"
+      },
+      {
+        "slug": "gold-word-synced-editorial-collage",
+        "at": "1.65-1.82",
+        "move": "black rectangles block out parts of the picture for 4 frames, then clear"
+      },
+      {
+        "slug": "pm-fitters-bible-app-promo",
+        "at": "~1.4",
+        "engine": "unknown (Opus 5.5)"
+      }
+    ]
+  },
+  {
+    "id": "color-dip",
+    "family": "light",
+    "name": "Colour dip",
+    "is": "From one cel shot to the next of the same place or act, the dip in the incoming's ground or the accent keying it.",
+    "needs": "two cel shots of one place or act",
+    "swap": "at the hold under the cover",
+    "energy": "soft",
+    "curve": "cover 0.25 s in-quad, hold 0.05 s, uncover 0.35 s out-quad",
+    "frames": "A 0.65 s overlap: cover 0.25 s, hold 0.05 s, uncover 0.35 s. The short dip: the outgoing darkens about 40% over its last 3 frames, then a hard cut.",
+    "sound": "A soft whoosh or swipe at the cut.",
+    "kit": "dip(r, f, out, {fill}) over a 0.65 s overlap, E('a', ..., cut + 0.4) then E('b', ..., cut - 0.25): cover 0.25 s in-quad to the cut, hold 0.05 s (the pictures swap under it), uncover 0.35 s out-quad, the incoming in its hero frame; logged as seam kind 'dip' at the cut (example-cel, seam 'dip')",
+    "hf": "#dip on a higher track, tl.to opacity 1 at cut - 0.25 (power2.in), back to 0 at cut + 0.05 (0.35 s, power2.out)",
+    "strip": false,
+    "fails": "A dip joining two unrelated subjects with nothing carried, or a white fill passed off as a dip (that is a flash).",
+    "refs": [
+      {
+        "slug": "gold-parallax-from-one-photo",
+        "at": "62.70-63.30",
+        "move": "an amber-to-white wash builds over the outgoing in ~5 frames (62.73-62.90), full white 1 frame (62.93), cut under it, then the warm tint decays off the incoming over ~0.3 s (63.0-63.27); same subject both sides, the dip in the reel's warm accent"
+      },
+      {
+        "slug": "pm-tsukikage-html-anime",
+        "at": "(taught by html-anime's films/roof 5.75-6.40; the film itself hard-cuts)",
+        "engine": "html (HyperFrames)"
+      }
+    ]
+  },
+  {
+    "id": "light-leak",
+    "family": "light",
+    "vault": [
+      "overlay",
+      "transition"
+    ],
+    "name": "Light leak, burn or burst",
+    "is": "A warm, irregular burst of light washes over a cut: an analog, remembered, 'back then' feeling between two moments of one story.",
+    "needs": "two moments of one story that want an analog, remembered feel, or a real burn, smoke or ink clip",
+    "swap": "under the burst's peak, where it covers most",
+    "energy": "medium",
+    "curve": "a burst peaking at 0.3, never past 0.6",
+    "frames": "0.5-0.8 s, the cut under its peak",
+    "sound": "A soft reverse swell.",
+    "kit": "clipCut(r, f, out, clip, {swap, view: {blend}}) (example-transition, seam 'clip'): a real burn, smoke or ink-burst clip over both sides, blend 'screen' for one on black",
+    "hf": "a radial-gradient div in mix-blend-mode screen, opacity 0 to 0.3 to 0 over 0.7 s, drifting",
+    "strip": true,
+    "fails": "A uniform round gradient; the frame washed white; a leak that nothing in the pair or the music motivates.",
+    "refs": [
+      {
+        "slug": "gold-glass-ui-word-states",
+        "at": "1.83-2.10, 5.83-6.10",
+        "move": "a warm diagonal streak of light washes across the whole frame for about 4 frames at a chapter change; the old headline is gone under it and the next state is already there as it fades (it recurs at 7.75, 14.60 and 16.45)",
+        "sound": "at 1.80-1.96 the band above 3 kHz swells from -59 to -22 dB through the leak, then a low hit at 2.00-2.12 (below 150 Hz from -56 to -16 dB) as the next word lands"
+      },
+      {
+        "slug": "gold-word-synced-editorial-collage",
+        "at": "20-22.4",
+        "move": "An ink burst spreading over the picture and draining it before the next beat."
+      }
+    ]
+  },
+  {
+    "id": "shader-flash-through-white",
+    "family": "light",
+    "name": "Flash through white",
+    "is": "Both pictures burn to white and the next comes up out of it: a hard change of world in a breath.",
+    "needs": "a big change (a new act, a reveal) on a hit in the music",
+    "swap": "inside the effect, at its middle (an iris at 0.3)",
+    "energy": "high",
+    "curve": "to white by 0.45 of the overlap, the swap under it, out of white from 0.5",
+    "frames": "0.35-0.5 s",
+    "sound": "a riser into a boom on the white",
+    "kit": "shader(r, f, out, {name: 'flash-through-white', tint, at, angle}) (example-transition, seam 'shader', shader 'flash-through-white')",
+    "hf": "the scene's own seam in the engine; in a HyperFrames beat the registry's templates (out/edit.json joins with engine 'hf')",
+    "strip": true,
+    "fails": "a flash on a join with nothing in the music or the story to motivate it",
+    "refs": []
+  },
+  {
+    "id": "shader-chromatic-split",
+    "family": "light",
+    "name": "Chromatic split",
+    "is": "The colour channels tear apart radially and come back together on the next picture.",
+    "needs": "the same subject closer or further, or a glitchy tech world",
+    "swap": "inside the effect, at its middle (an iris at 0.3)",
+    "energy": "medium",
+    "curve": "the split peaks at the middle",
+    "frames": "0.35-0.5 s",
+    "sound": "a short digital zap",
+    "kit": "shader(r, f, out, {name: 'chromatic-split', tint, at, angle}) (example-transition, seam 'shader', shader 'chromatic-split')",
+    "hf": "the scene's own seam in the engine; in a HyperFrames beat the registry's templates (out/edit.json joins with engine 'hf')",
+    "strip": true,
+    "fails": "two strangers joined by a split: it reads as a crossfade",
+    "refs": []
+  },
+  {
+    "id": "shader-sdf-iris",
+    "family": "mask",
+    "name": "Light iris",
+    "is": "A circle opens out of a point under three rings of light: the next picture lives inside the point.",
+    "needs": "a point the voice names in the outgoing (a node, a dot, a lamp)",
+    "swap": "inside the effect, at its middle (an iris at 0.3)",
+    "energy": "medium",
+    "curve": "the radius on EASE.move, the glow strongest at the middle",
+    "frames": "0.45-0.7 s",
+    "sound": "a soft swell under a tick",
+    "kit": "shader(r, f, out, {name: 'sdf-iris', tint, at, angle}) (example-transition, seam 'shader', shader 'sdf-iris')",
+    "hf": "the scene's own seam in the engine; in a HyperFrames beat the registry's templates (out/edit.json joins with engine 'hf')",
+    "strip": true,
+    "fails": "an iris out of nothing in particular",
+    "refs": []
+  },
+  {
+    "id": "shader-glitch",
+    "family": "light",
+    "name": "Glitch",
+    "is": "Lines and blocks tear the picture, blocks of the next one break through early, the whole frame snaps to it.",
+    "needs": "a digital world, a system failing, a hack, a fast change of screens",
+    "swap": "inside the effect, at its middle (an iris at 0.3)",
+    "energy": "high",
+    "curve": "the tear grows to the middle, blocks swap by 0.75",
+    "frames": "0.3-0.5 s",
+    "sound": "a glitch burst with a bitcrushed tail",
+    "kit": "shader(r, f, out, {name: 'glitch', tint, at, angle}) (example-transition, seam 'shader', shader 'glitch')",
+    "hf": "the scene's own seam in the engine; in a HyperFrames beat the registry's templates (out/edit.json joins with engine 'hf')",
+    "strip": true,
+    "fails": "glitch on a calm, warm subject",
+    "refs": []
+  },
+  {
+    "id": "shader-light-leak",
+    "family": "light",
+    "name": "Light leak",
+    "is": "Light floods in from off frame, overexposing the outgoing, and the next picture is there when it ebbs.",
+    "needs": "time passing, a memory, warmth; the same place at another time",
+    "swap": "inside the effect, at its middle (an iris at 0.3)",
+    "energy": "low",
+    "curve": "the leak grows over the first half, the blend over 0.15-0.85",
+    "frames": "0.7-1.1 s",
+    "sound": "a warm swell",
+    "kit": "shader(r, f, out, {name: 'light-leak', tint, at, angle}) (example-transition, seam 'shader', shader 'light-leak')",
+    "hf": "the scene's own seam in the engine; in a HyperFrames beat the registry's templates (out/edit.json joins with engine 'hf')",
+    "strip": true,
+    "fails": "a leak on a hard, fast edit",
+    "refs": []
+  },
+  {
+    "id": "shader-cross-warp-morph",
+    "family": "dissolve",
+    "name": "Warp morph",
+    "is": "Both pictures bend along one noise field while the next takes over in patches: one subject changing medium.",
+    "needs": "one subject in two mediums or two states, registered",
+    "swap": "inside the effect, at its middle (an iris at 0.3)",
+    "energy": "medium",
+    "curve": "patches by noise, on EASE.move",
+    "frames": "0.7-1.1 s",
+    "sound": "a liquid whoosh",
+    "kit": "shader(r, f, out, {name: 'cross-warp-morph', tint, at, angle}) (example-transition, seam 'shader', shader 'cross-warp-morph')",
+    "hf": "the scene's own seam in the engine; in a HyperFrames beat the registry's templates (out/edit.json joins with engine 'hf')",
+    "strip": true,
+    "fails": "two different subjects: a double exposure",
+    "refs": []
+  },
+  {
+    "id": "shader-whip-pan",
+    "family": "camera",
+    "name": "Whip pan (shader)",
+    "is": "Both pictures smear along the travel, the swap inside the blur, on EASE.whip (a slow ramp in, a short settle).",
+    "needs": "motion along the same direction on both sides",
+    "swap": "where EASE.whip passes half its travel, just before its fastest frame",
+    "energy": "high",
+    "curve": "EASE.whip",
+    "frames": "0.35-0.5 s",
+    "sound": "a whoosh panned with it",
+    "kit": "shader(r, f, out, {name: 'whip-pan', tint, at, angle}) (example-transition, seam 'shader', shader 'whip-pan')",
+    "hf": "the scene's own seam in the engine; in a HyperFrames beat the registry's templates (out/edit.json joins with engine 'hf')",
+    "strip": true,
+    "fails": "a travel against the last move",
+    "refs": []
+  },
+  {
+    "id": "shader-cinematic-zoom",
+    "family": "camera",
+    "name": "Cinematic zoom",
+    "is": "A push through a point under a radial, colour-split blur; the next picture arrives still pushing in.",
+    "needs": "a point to push through, the next picture closer in",
+    "swap": "inside the effect, at its middle (an iris at 0.3)",
+    "energy": "high",
+    "curve": "the push accelerates to the middle, the next one settles",
+    "frames": "0.4-0.7 s",
+    "sound": "a rising whoosh into an impact",
+    "kit": "shader(r, f, out, {name: 'cinematic-zoom', tint, at, angle}) (example-transition, seam 'shader', shader 'cinematic-zoom')",
+    "hf": "the scene's own seam in the engine; in a HyperFrames beat the registry's templates (out/edit.json joins with engine 'hf')",
+    "strip": true,
+    "fails": "a zoom out after it: the direction reversed",
+    "refs": []
+  },
+  {
+    "id": "shader-gravitational-lens",
+    "family": "mask",
+    "name": "Gravitational lens",
+    "is": "The outgoing bends into a horizon at a point and falls into it, colour-split at the rim.",
+    "needs": "a point that swallows (a hole, a drain, a black box, a sink)",
+    "swap": "inside the effect, at its middle (an iris at 0.3)",
+    "energy": "medium",
+    "curve": "the pull and horizon over the overlap, the blend 0.3-0.9",
+    "frames": "0.7-1.1 s",
+    "sound": "a low suck into a sub drop",
+    "kit": "shader(r, f, out, {name: 'gravitational-lens', tint, at, angle}) (example-transition, seam 'shader', shader 'gravitational-lens')",
+    "hf": "the scene's own seam in the engine; in a HyperFrames beat the registry's templates (out/edit.json joins with engine 'hf')",
+    "strip": true,
+    "fails": "a lens on a point with no meaning",
+    "refs": []
+  },
+  {
+    "id": "shader-ripple-waves",
+    "family": "transform",
+    "name": "Ripple",
+    "is": "Waves run out of a point and carry the next picture in on their crests.",
+    "needs": "a drop, a touch, a sound wave, water",
+    "swap": "inside the effect, at its middle (an iris at 0.3)",
+    "energy": "low",
+    "curve": "linear blend, waves out of at",
+    "frames": "0.7-1.1 s",
+    "sound": "a drop and its ring",
+    "kit": "shader(r, f, out, {name: 'ripple-waves', tint, at, angle}) (example-transition, seam 'shader', shader 'ripple-waves')",
+    "hf": "the scene's own seam in the engine; in a HyperFrames beat the registry's templates (out/edit.json joins with engine 'hf')",
+    "strip": true,
+    "fails": "ripples on a dry, hard subject",
+    "refs": []
+  },
+  {
+    "id": "shader-swirl-vortex",
+    "family": "transform",
+    "name": "Swirl",
+    "is": "The outgoing twists into a vortex about a point and the next untwists out of it.",
+    "needs": "a spin, a drain, a turn of fortune; one subject",
+    "swap": "inside the effect, at its middle (an iris at 0.3)",
+    "energy": "high",
+    "curve": "the twist on EASE.move, the blend 0.3-0.7",
+    "frames": "0.6-0.9 s",
+    "sound": "a spinning whoosh",
+    "kit": "shader(r, f, out, {name: 'swirl-vortex', tint, at, angle}) (example-transition, seam 'shader', shader 'swirl-vortex')",
+    "hf": "the scene's own seam in the engine; in a HyperFrames beat the registry's templates (out/edit.json joins with engine 'hf')",
+    "strip": true,
+    "fails": "a swirl for decoration",
+    "refs": []
+  },
+  {
+    "id": "shader-thermal-distortion",
+    "family": "transform",
+    "name": "Heat haze",
+    "is": "A heat shimmer rises from the foot of the frame and the next picture shimmers in.",
+    "needs": "heat, summer, engines, a desert, a server room",
+    "swap": "inside the effect, at its middle (an iris at 0.3)",
+    "energy": "low",
+    "curve": "the shimmer peaks early, the blend 0.25-0.75",
+    "frames": "0.8-1.2 s",
+    "sound": "a low rumble",
+    "kit": "shader(r, f, out, {name: 'thermal-distortion', tint, at, angle}) (example-transition, seam 'shader', shader 'thermal-distortion')",
+    "hf": "the scene's own seam in the engine; in a HyperFrames beat the registry's templates (out/edit.json joins with engine 'hf')",
+    "strip": true,
+    "fails": "haze with no heat in the story",
+    "refs": []
+  },
+  {
+    "id": "shader-domain-warp",
+    "family": "dissolve",
+    "name": "Domain warp",
+    "is": "The outgoing burns away along a warped, glowing edge in the accent, the area gone matching the time gone.",
+    "needs": "the same place or subject changing (day to night, then to now)",
+    "swap": "inside the effect, at its middle (an iris at 0.3)",
+    "energy": "medium",
+    "curve": "equalised: half the frame gone at the middle",
+    "frames": "0.9-1.3 s",
+    "sound": "a burning crackle",
+    "kit": "shader(r, f, out, {name: 'domain-warp', tint, at, angle}) (example-transition, seam 'shader', shader 'domain-warp')",
+    "hf": "the scene's own seam in the engine; in a HyperFrames beat the registry's templates (out/edit.json joins with engine 'hf')",
+    "strip": true,
+    "fails": "two unrelated subjects",
+    "refs": []
+  },
+  {
+    "id": "shader-ridged-burn",
+    "family": "light",
+    "name": "Ridged burn",
+    "is": "The outgoing burns like paper along ridges, a white-hot rim and sparks in the accent.",
+    "needs": "the past giving way to now, a document destroyed, a fire",
+    "swap": "inside the effect, at its middle (an iris at 0.3)",
+    "energy": "medium",
+    "curve": "equalised: half the frame gone at the middle",
+    "frames": "1.0-1.4 s",
+    "sound": "a fire crackle and a whoosh",
+    "kit": "shader(r, f, out, {name: 'ridged-burn', tint, at, angle}) (example-transition, seam 'shader', shader 'ridged-burn')",
+    "hf": "the scene's own seam in the engine; in a HyperFrames beat the registry's templates (out/edit.json joins with engine 'hf')",
+    "strip": true,
+    "fails": "a burn on a happy, light subject",
+    "refs": []
+  },
+  {
+    "id": "shader-noise-dissolve",
+    "family": "dissolve",
+    "name": "Noise dissolve",
+    "is": "The outgoing is erased in organic blots under an accent rim; the share erased is exactly the time gone.",
+    "needs": "one subject in its next medium, or a page becoming its print",
+    "swap": "inside the effect, at its middle (an iris at 0.3)",
+    "energy": "low",
+    "curve": "power1.inOut, equalised",
+    "frames": "0.9-1.9 s",
+    "sound": "a granular hiss",
+    "kit": "shader(r, f, out, {name: 'noise-dissolve', tint, at, angle}) (example-transition, seam 'shader', shader 'noise-dissolve')",
+    "hf": "the scene's own seam in the engine; in a HyperFrames beat the registry's templates (out/edit.json joins with engine 'hf')",
+    "strip": true,
+    "fails": "two strangers joined by noise",
+    "refs": []
+  },
+  {
+    "id": "shader-shader-wipe",
+    "family": "mask",
+    "name": "Smear wipe",
+    "is": "A soft, bent diagonal edge sweeps across, both pictures stretched along it near the edge.",
+    "needs": "a sentence to a number, light to dark scenes, a chapter turn with force",
+    "swap": "inside the effect, at its middle (an iris at 0.3)",
+    "energy": "medium",
+    "curve": "sine.inOut",
+    "frames": "0.7-1.1 s",
+    "sound": "a swipe",
+    "kit": "shader(r, f, out, {name: 'shader-wipe', tint, at, angle}) (example-transition, seam 'shader', shader 'shader-wipe')",
+    "hf": "the scene's own seam in the engine; in a HyperFrames beat the registry's templates (out/edit.json joins with engine 'hf')",
+    "strip": true,
+    "fails": "the smear over the whole frame (too strong) or a straight hard edge",
+    "refs": []
+  },
+  {
+    "id": "cover-blob",
+    "family": "mask",
+    "name": "Blob cover",
+    "is": "A living blob in the brand's colour grows to cover, a second colour follows inside it, and the next picture opens inside that (Figma's lime then green).",
+    "needs": "a brand with a bold colour and a soft, friendly tone; a change of world",
+    "swap": "at full cover, the middle of the overlap",
+    "energy": "medium",
+    "curve": "the first band in-cubic to cover by the middle, this scene's out-cubic after",
+    "frames": "0.7-1.0 s",
+    "sound": "a soft whoosh and a pop",
+    "kit": "cover(r, f, out, {shape: 'blob', colour: [up to 3 bands], from, angle, cells, order}) (example-transition, seam 'cover')",
+    "hf": "the scene's own seam in the engine; in a HyperFrames beat the registry's templates (out/edit.json joins with engine 'hf')",
+    "strip": true,
+    "fails": "a colour from nowhere: use the brand's own",
+    "refs": []
+  },
+  {
+    "id": "cover-pill",
+    "family": "mask",
+    "name": "Pill wipe",
+    "is": "A frame-wide rounded bar slides across in the brand's colour and the next picture follows it.",
+    "needs": "a UI or brand world with rounded shapes; a list of features",
+    "swap": "at full cover, the middle of the overlap",
+    "energy": "medium",
+    "curve": "in-cubic then out-cubic, joined at the swap",
+    "frames": "0.6-0.9 s",
+    "sound": "a swipe",
+    "kit": "cover(r, f, out, {shape: 'pill', colour: [up to 3 bands], from, angle, cells, order}) (example-transition, seam 'cover')",
+    "hf": "the scene's own seam in the engine; in a HyperFrames beat the registry's templates (out/edit.json joins with engine 'hf')",
+    "strip": true,
+    "fails": "the bar against the last move's direction",
+    "refs": []
+  },
+  {
+    "id": "cover-logo",
+    "family": "mask",
+    "name": "Logo cover",
+    "is": "The brand's own mark grows until its solid part fills the frame, then the next picture opens inside it.",
+    "needs": "the brand's mark (the brand kit's), a moment that belongs to the brand",
+    "swap": "at full cover, the middle of the overlap",
+    "energy": "medium",
+    "curve": "the mark grows exponentially, the swap at full cover",
+    "frames": "0.8-1.1 s",
+    "sound": "the brand's sonic tick or a deep whoosh",
+    "kit": "cover(r, f, out, {shape: 'logo', colour: [up to 3 bands], from, angle, cells, order, logo, focus}) (example-transition, seam 'cover')",
+    "hf": "the scene's own seam in the engine; in a HyperFrames beat the registry's templates (out/edit.json joins with engine 'hf')",
+    "strip": true,
+    "fails": "a mark whose focus point is a hole: it never covers",
+    "refs": []
+  },
+  {
+    "id": "word-window",
+    "family": "mask",
+    "name": "Through the word",
+    "is": "The word the line turns on is set heavy over the outgoing picture with the next one showing only through its letters; held while it reads, then its thickest stroke grows until the next picture fills the frame.",
+    "needs": "one short word the voice says on the cut, heavy enough that its letters carry picture, and a next picture worth seeing through them",
+    "swap": "at full cover, as the stroke the dive goes through fills the frame",
+    "energy": "medium",
+    "curve": "the word grows in fast, holds while it reads, then grows exponentially through its thickest stroke",
+    "frames": "1.4-2.2 s (the word must read)",
+    "sound": "a low swell under the hold, a whoosh into the cover",
+    "kit": "into(r, f, out, {shape: the word's Layer2D (black glyphs, a '#0f0' rim), at and from: wordOpening(path, box), hold: true}) (example-transition, seam 'into', shape 'word'); any typecraft word drawn on a Layer2D is a mask the same way",
+    "hf": "a text element as the incoming clip-path (background-clip: text over the next sub-composition), then scaled about its thickest stroke to cover",
+    "strip": true,
+    "fails": "a thin or light face whose strokes carry no picture; a long word set small; a word the voice never says on the cut",
+    "refs": []
+  },
+  {
+    "id": "cover-cells",
+    "family": "mask",
+    "name": "Block cover",
+    "is": "A grid of blocks grows in turn (from a point, at random or scanned) to cover, then the next picture comes up the same way (Pulse It's pixel blocks).",
+    "needs": "a pixel, data or grid world; a system assembling",
+    "swap": "at full cover, the middle of the overlap",
+    "energy": "high",
+    "curve": "each block on smoothstep, staggered over 60% of its front",
+    "frames": "0.7-1.0 s",
+    "sound": "a ticking rush of small clicks",
+    "kit": "cover(r, f, out, {shape: 'cells', colour: [up to 3 bands], from, angle, cells, order}) (example-transition, seam 'cover')",
+    "hf": "the scene's own seam in the engine; in a HyperFrames beat the registry's templates (out/edit.json joins with engine 'hf')",
+    "strip": true,
+    "fails": "blocks in a soft, organic world",
+    "refs": []
+  },
+  {
+    "id": "cover-diagonal",
+    "family": "mask",
+    "name": "Band wipe",
+    "is": "Staggered colour bands sweep across on a diagonal and the next picture follows (HyperFrames' staggered blocks).",
+    "needs": "a fast list, a chapter, a brand's colours in turn",
+    "swap": "at full cover, the middle of the overlap",
+    "energy": "high",
+    "curve": "power3 in-out in bands, the swap under the last",
+    "frames": "0.5-0.8 s",
+    "sound": "two swipes a frame apart",
+    "kit": "cover(r, f, out, {shape: 'diagonal', colour: [up to 3 bands], from, angle, cells, order}) (example-transition, seam 'cover')",
+    "hf": "the scene's own seam in the engine; in a HyperFrames beat the registry's templates (out/edit.json joins with engine 'hf')",
+    "strip": true,
+    "fails": "bands in colours outside the brand",
+    "refs": []
+  },
+  {
+    "id": "one-becomes-many",
+    "family": "transform",
+    "name": "One becomes many",
+    "is": "The outgoing shrinks into every cell of a grid, one picture becoming a wall of it, and the next picture uncovers the wall.",
+    "needs": "scale: one user becoming millions, one post becoming a feed",
+    "swap": "at full cover, the middle of the overlap",
+    "energy": "high",
+    "curve": "cells by distance, then this scene uncovers them",
+    "frames": "0.9-1.3 s",
+    "sound": "a rising cascade of ticks",
+    "kit": "cover(r, f, out, {shape: 'cells', fill: 'tiles', cells, order, from}) (example-transition, seam 'many')",
+    "hf": "the scene's own seam in the engine; in a HyperFrames beat the registry's templates (out/edit.json joins with engine 'hf')",
+    "strip": true,
+    "fails": "a wall of something that is not the story's one thing",
+    "refs": []
+  },
+  {
+    "id": "burn-bloom",
+    "family": "light",
+    "name": "Bloom out",
+    "is": "The exposure ramps and the highlights halate until the frame is white, the pictures swap inside it, and the light decays on the next (camera-never-stops at 13.4 s).",
+    "needs": "a reveal, a turn, a light in the story",
+    "swap": "at full cover, the middle of the overlap",
+    "energy": "high",
+    "curve": "in-cubic to the peak at the swap, out-quad after",
+    "frames": "0.4-0.6 s",
+    "sound": "a riser into a soft boom",
+    "kit": "burn(r, f, out, {kind: 'bloom', colour, at}) (example-transition, seam 'burn')",
+    "hf": "the scene's own seam in the engine; in a HyperFrames beat the registry's templates (out/edit.json joins with engine 'hf')",
+    "strip": true,
+    "fails": "a white-out with no build: a flash",
+    "refs": []
+  },
+  {
+    "id": "burn-streaks",
+    "family": "light",
+    "name": "Light-speed burst",
+    "is": "Streaks fly out of a point at light speed into a flare core and a white-out; the next picture comes out of the burst (Pulse It at 10.2 s).",
+    "needs": "speed, energy, a jump in scale or time",
+    "swap": "at full cover, the middle of the overlap",
+    "energy": "high",
+    "curve": "warp in-cubic to the peak, decaying out-quad",
+    "frames": "0.4-0.6 s",
+    "sound": "a whoosh into an impact",
+    "kit": "burn(r, f, out, {kind: 'streaks', colour, at}) (example-transition, seam 'burn')",
+    "hf": "the scene's own seam in the engine; in a HyperFrames beat the registry's templates (out/edit.json joins with engine 'hf')",
+    "strip": true,
+    "fails": "a burst between two calm beats",
+    "refs": []
+  },
+  {
+    "id": "burn-flare",
+    "family": "light",
+    "name": "Flare out",
+    "is": "A lens flare at a light in the picture swells to a white-out and the next picture comes out of it.",
+    "needs": "a light source in the outgoing (a lamp, the sun, a screen)",
+    "swap": "at full cover, the middle of the overlap",
+    "energy": "medium",
+    "curve": "in-cubic to the peak, out-quad after",
+    "frames": "0.5-0.7 s",
+    "sound": "a shimmer into a swell",
+    "kit": "burn(r, f, out, {kind: 'flare', colour, at}) (example-transition, seam 'burn')",
+    "hf": "the scene's own seam in the engine; in a HyperFrames beat the registry's templates (out/edit.json joins with engine 'hf')",
+    "strip": true,
+    "fails": "a flare from a point with no light",
+    "refs": []
+  },
+  {
+    "id": "container-morph",
+    "family": "transform",
+    "name": "Container morph",
+    "is": "One element of the outgoing (a toggle, a card) changes shape into what it becomes, through a card to the whole frame, with the next picture arriving inside it (cinetic 4.2).",
+    "needs": "a UI element that opens into the next screen",
+    "swap": "at full cover, the middle of the overlap",
+    "energy": "medium",
+    "curve": "EASE.burst per leg; the content swaps after the speed peak",
+    "frames": "0.8-1.3 s; an object becoming the world grows over 0.65 s while its surroundings blur about 15 px and fade over 0.3 s",
+    "sound": "a soft whoosh and a click as it lands",
+    "kit": "morph(r, f, out, {from, via, radius, card}) (example-transition, seam 'morph')",
+    "hf": "the scene's own seam in the engine; in a HyperFrames beat the registry's templates (out/edit.json joins with engine 'hf')",
+    "strip": true,
+    "fails": "two elements that are not the same thing (a double exposure)",
+    "refs": []
+  },
+  {
+    "id": "scramble",
+    "family": "transform",
+    "name": "Scramble",
+    "is": "The outgoing's word scrambles out on its spot and the next word decodes in on the same spot as the pictures cut under it (Pulse It's type seams).",
+    "needs": "a key word on both sides, on the same spot",
+    "swap": "at full cover, the middle of the overlap",
+    "energy": "medium",
+    "curve": "glyphs on twos, settling left to right",
+    "frames": "0.6-1.0 s",
+    "sound": "a digital ticking under the letters",
+    "kit": "decodeText out (its time mirrored at the swap) and in on one spot over swapCut(r, f, out, {kind: 'scramble'}) (example-transition, seam 'scramble')",
+    "hf": "the scene's own seam in the engine; in a HyperFrames beat the registry's templates (out/edit.json joins with engine 'hf')",
+    "strip": true,
+    "fails": "A decode is right only where the word is really decoded, cracked or computed (a code, a password, a model's output); a label, kicker or name decoding in is the machine-made tell. Words in different places or sizes.",
+    "refs": []
+  }
+]

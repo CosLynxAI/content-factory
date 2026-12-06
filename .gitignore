@@ -1,0 +1,54 @@
+# Dependencies (npm install; npm run engine:install)
+node_modules/
+
+# Secrets: only the template is versioned
+.env
+.env.*
+!.env.example
+
+# The channel the studio's Channel page saves (lib/channelFile.js): the owner's, never overwritten by an update
+/channel.json
+/channel.json.*
+/channels/
+# The brand kit's files (lib/brandKit.js: its fonts, logos and pictures, under the brand's own licence): the owner's, never committed or shipped
+/brand/
+
+# Each agent's skills folder, linked to .agents/skills where the factory runs (lib/directorSession.js linkSkills)
+/.claude/skills
+/.cursor/skills
+/.gemini/skills
+
+# Runtime (config.js machine.stateDir): the ledger, lock, job folders with their agent workspaces and renders,
+# the voice cache, shelf sheets made on demand, replays and logs. The film engine's renders and per-piece inputs,
+# when it runs in its own folder, are in engine/.gitignore.
+/state/
+*.log
+
+# Build and tool caches
+.vite/
+*.tsbuildinfo
+.DS_Store
+Thumbs.db
+
+# The library's media (lib/store.js): the store's files (library/store.json) downloaded, and the recipes' outputs
+# (library/recipes.json) made, to these paths the first time a run needs each; never committed
+/library/videos/*/video.mp4
+# another's film's frames are its recipe's (library/recipes.json), made on each machine by watching its page
+# (lib/filmView.js) and kept there for private study; our own films' are committed with git add -f (tessel-launch,
+# pm-tsukikage-html-anime)
+/library/videos/*/contact.jpg
+/library/videos/*/sheet16.jpg
+/library/videos/*/hook.jpg
+/library/videos/*/strip-*.jpg
+/library/music/*/*
+!/library/music/*/.gitkeep
+/library/sfx/*.mp3
+/library/models/*.onnx
+!/library/models/selfie-segmentation.onnx
+/library/sources/*/*.jpg
+/library/repos/*/
+# The plates clips made on first need from bench/plates/clips.json (lib/bench/plates.js clipRecipes)
+/bench/plates/fetched/
+
+# The owner's private folder (recipes, notes, media, the identity patterns make-release scans for): a local folder, never tracked in the public repo
+/owner/

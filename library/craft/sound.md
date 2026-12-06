@@ -1,0 +1,12 @@
+# Sound
+
+Read when the film's bed plan (`sound/bed.json`) is written; `node run.js help sound` is the contract. Ranked by the faults rated films were marked down for: a chopped, flat read, "no SFX", "bad sfx (out of sync)", stock clicks.
+
+1. **The voice carries the film.** `timeline/guide.wav` is never moved: the picture and the sound follow it. Its pace is fixed at the read (`library/craft/story-tests.md`), never in the mix.
+2. **One sound design, not a sound per move.** After `film join`, `out/cues.json` holds every builder's cues, and you are the film's sound editor. Cast its family of sounds from what the subject is made of (paper, glass, a machine, a hand, a crowd) in the bed plan's `sfx` (`node run.js sound list`), so one film sounds like one world and two films never sound alike. The channel's sonic logo (`sonic`, when its brand has one) is its signature: placed where the story gives it a job, never pasted on every ending.
+3. **Cast each sound by what makes it.** The object and its gesture choose it: a landing a hit, a push a low body, a counted step a tick, the marker a pen, a screenshot a shutter, a camera move a whoosh as long as the move. A sound picked by the event's class (a click on every cursor, a pop on every panel) is the stock one; in a material explainer clicks are almost none of the hits. Give a cue its own `sound` where the family's would ring false.
+4. **Not every move gets a sound.** Hits go on what lands and on the cuts that carry weight; a run of small moves is one accent; `weight` (0 to 1) says which matter. A quiet beat is chosen, never left.
+5. **Weight comes from valleys.** Where no part of the bed plan plays, the bed is out: before a turn line, so it comes in dry, once or twice a film. Change the section at each act's turn (a drop, the drums in on a word, a break), cut on the track's own bars (`music.json`).
+6. **End by choice, as gold does:** the track's own last note ringing under or after the last word (`check.txt` gives the track second), a hot cut that restarts hot, or a sting; never a faded mix.
+7. **Read `sound/check.txt`, its sheet a beat a row, and `sound/strip.jpg`** (its frames over its spectrogram): a hit off its landing or on a stressed word, a sound on every move, a hole that is not silent, a masked word. Fix the plan, not the numbers.
+8. **The track is brand-safe and chosen for the story's shape:** where its drop or change can land on the turn.

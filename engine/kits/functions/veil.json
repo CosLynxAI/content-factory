@@ -1,0 +1,93 @@
+{
+  "kit": "veil",
+  "cards": [
+    "veil"
+  ],
+  "hash": "55i93v",
+  "parts": [
+    {
+      "part": "veil",
+      "move": "hold",
+      "takes": [
+        "type",
+        "object",
+        "screen",
+        "drawn"
+      ],
+      "job": "the viewer notices one sharp line of light because the sheet around it only drifts off as dust",
+      "fails": "Behind dense facts, a chart or a busy capture it is decoration stealing contrast; a plain hold on the material itself reads better.",
+      "code": "engine/src/engine/graphics/veil.ts Veil | engine/src/engine/graphics/veil.ts defaultVeil | engine/src/engine/graphics/lightField.ts litRamp",
+      "composes": [
+        "a key word or title over it",
+        "a brand mark standing in its light",
+        "a capture or cut-out standing in its light",
+        "a HyperFrames beat's transparent frames",
+        "the timeline camera moving the sheet"
+      ],
+      "covers": [
+        "light veil"
+      ],
+      "carry": [
+        "one sharp white-hot line rising across the tall frame on a diagonal",
+        "the sheet lifting off it and dissolving into fine sparkle dust",
+        "a softer fold behind it out of focus",
+        "its edges fringed in the ramp's own hues"
+      ],
+      "look": "One bright curved line rising from lower left to upper right across the tall frame, a soft blurred fold beside it, the sheet drifting slowly for the whole beat."
+    },
+    {
+      "part": "words-in-shadow",
+      "move": "reveal",
+      "takes": [
+        "type"
+      ],
+      "job": "the viewer notices the words because they arrive where the light is lowest, never across its core",
+      "fails": "With a long line or several lines there is no unlit band; a plain cut to the words alone reads better.",
+      "code": "engine/src/engine/graphics/veil.ts Veil | engine/src/engine/type.ts font | engine/src/engine/util.ts ease | engine/src/engine/gl.ts Layer2D",
+      "composes": [
+        "a spoken word timing the landing",
+        "HF.reveal or HF.lit on the words",
+        "a sweep across the words on their word",
+        "a short line under the key words"
+      ],
+      "covers": [
+        "light veil"
+      ],
+      "carry": [
+        "Light, shaped",
+        "The launch, in its own colours",
+        "shaped",
+        "the title lands in the veil's dark on its word"
+      ],
+      "look": "A centred title with a small line under it fading and rising slightly into the upper unlit band at 0.8 s, then holding."
+    },
+    {
+      "part": "veil-over",
+      "move": "transform",
+      "takes": [
+        "footage",
+        "photo",
+        "screen",
+        "object"
+      ],
+      "job": "the viewer notices the picture beneath as lit because a slow line of light passes over it",
+      "fails": "Over a face, readable text or a picture with its own strong light it muddies both; a plain hold on the picture reads better.",
+      "code": "kit veil --alpha",
+      "composes": [
+        "footage or a photo beneath",
+        "a capture beneath",
+        "another kit's frame beneath",
+        "a lockup or close over it"
+      ],
+      "covers": [
+        "light veil"
+      ],
+      "carry": [
+        "one sharp white-hot line rising across the tall frame on a diagonal",
+        "a softer fold behind it out of focus"
+      ],
+      "look": "The sheet drawn on a transparent ground as a rising diagonal across the frame, laid whole over another picture for the beat's length."
+    }
+  ],
+  "not_parts": []
+}

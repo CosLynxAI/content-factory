@@ -1,0 +1,905 @@
+{
+ "note": "The library's files that are ours or freely licensed, as the backend serves them (lib/store.js): written by node run.js --store-upload. Everything third-party is a recipe (library/recipes.json).",
+ "files": {
+  "models/birefnet-lite.onnx": {
+   "bytes": 224005088,
+   "sha256": "5600024376f572a557870a5eb0afb1e5961636bef4e1e22132025467d0f03333"
+  },
+  "models/depth-anything-v2-small.onnx": {
+   "bytes": 99060839,
+   "sha256": "afb6a5c28f3b6bf1618c6e43f02073ef9dfdc70e937502d51603e57b0a1df10c"
+  },
+  "models/mobile-sam-encoder.onnx": {
+   "bytes": 28157093,
+   "sha256": "580f5fb648ea1062c0aabc26217aed56921985f03f0cbbd852bba81d760cc749"
+  },
+  "models/sam-mask-decoder.onnx": {
+   "bytes": 16501323,
+   "sha256": "93915fc7c993ab9d59ab8c9ccd3bce37f7509c81ab4150a74abd4d2abbd8570d"
+  },
+  "models/selfie-segmentation.onnx": {
+   "bytes": 462352,
+   "sha256": "3241ac4ad8aa35bdaf33946776db29f7c283a413aa0b0dacb9483594b4531aad"
+  },
+  "music/educational/Bubbles - HoliznaCC0.mp3": {
+   "bytes": 2953964,
+   "sha256": "8f867bef6592ade84de66e4f980c8ee42f95753f9231bbd77d9e1a0b57494f38"
+  },
+  "music/educational/Chillin with a drink at the club - Loyalty Freak Music.mp3": {
+   "bytes": 3828179,
+   "sha256": "c86198c34844dd04be26e30569be5fdc0b48f8a8e415ead19246a33ca6fda4fb"
+  },
+  "music/educational/Deep Dive - Rafael Archangel.mp3": {
+   "bytes": 2590604,
+   "sha256": "6531024ced7a365135298d5043fcd46e12bc1695a71f42c8b6dae42df165cb3f"
+  },
+  "music/educational/Doodles - HoliznaCC0.mp3": {
+   "bytes": 2767724,
+   "sha256": "109cccf1b4fcb1b661bb7c1b13d4be449e1ae08041fdeb5a8d7b9d0a3b54186b"
+  },
+  "music/educational/Freeway Fumes - Zane Little.mp3": {
+   "bytes": 3601004,
+   "sha256": "b23bbd895ac469c873f5aea03e66c2f6a8df648f9b745f3b7bdb8943274c345f"
+  },
+  "music/educational/Little Ducklin - Maarten Schellekens.mp3": {
+   "bytes": 2839860,
+   "sha256": "69b07fd10de969e22bc12cc1cf548523680de68b15a56079ce71f1419dd3081c"
+  },
+  "music/educational/Lullabies For The End Of The World No. 4 - HoliznaCC0.mp3": {
+   "bytes": 3341324,
+   "sha256": "8503da21acb400f67cab96cea93627f757ab9ceb5298897073410b92d35cfc48"
+  },
+  "music/educational/Morning Coffee - HoliznaCC0.mp3": {
+   "bytes": 3601004,
+   "sha256": "fdf192e82268a2dae47ba821765dc964f989ea1393a959346fa6253dc9c6d0f6"
+  },
+  "music/educational/Mystical song - Dorfi.mp3": {
+   "bytes": 3601004,
+   "sha256": "6a2fe21b8ec2919cf82ec8b4ea4ff78b0f858ddc283dbb5dc88f63cb3c3524af"
+  },
+  "music/educational/Old Key - Loyalty Freak Music.mp3": {
+   "bytes": 3393096,
+   "sha256": "f739bf1aca7819b19f9c83e54ce8c3643715b37b3e3b884641ae80a485759384"
+  },
+  "music/educational/Once more with you - Loyalty Freak Music.mp3": {
+   "bytes": 3835656,
+   "sha256": "4b436e6badac0fcfa67eed949f70ebfb2f6e4e60e69ec3144682cacc3a94d572"
+  },
+  "music/educational/Sector - SRG774.mp3": {
+   "bytes": 1087244,
+   "sha256": "affc21f9bcae5910dc2b007c38228238fbcb67a03b3c8044dd134da6b8fc236c"
+  },
+  "music/educational/Title - SRG774.mp3": {
+   "bytes": 3601004,
+   "sha256": "17fd0515a7544fbf83c8a8d8d02e816089381d477631618f3eebc18d14a0ffb8"
+  },
+  "music/educational/Tranquil Mindscape - HoliznaCC0.mp3": {
+   "bytes": 3072044,
+   "sha256": "73847451f076a2c0fe8aab6eeeed6c1c39f900a2b0679d2319aabb6ee5c48b89"
+  },
+  "music/educational/Variatio 16 a 1 Clav Ouverture - Kimiko Ishizaka.mp3": {
+   "bytes": 3601004,
+   "sha256": "5c8785e90a1159e5da6399cf5176845ffa74d55593bcf3cc0cd20515f1494b2c"
+  },
+  "music/emotional/Abyss - Rafael Archangel.mp3": {
+   "bytes": 2686124,
+   "sha256": "def26c6a6a7f34ab05c9a98ff8e0e1f6abd56397c4fb7504391c608a8eac9c7b"
+  },
+  "music/emotional/Barque sur le lac - Komiku.mp3": {
+   "bytes": 4701264,
+   "sha256": "b7a09f6c40979884e9b7d31c6be9cee8f1216790cf138173e84e19c7de2f632f"
+  },
+  "music/emotional/Canon Event - HoliznaCC0.mp3": {
+   "bytes": 3067244,
+   "sha256": "9065c15b47b7cdc153d5b35576f09f182588a630a23d17758f67dfc45cd725df"
+  },
+  "music/emotional/Drifting Piano - HoliznaCC0.mp3": {
+   "bytes": 2210924,
+   "sha256": "954d673a40cc09d30c57fa3b9a269035bfe1ccafb0256406cdc60a5b81c5f2ee"
+  },
+  "music/emotional/Entering the centre of the self - Soft and Furious.mp3": {
+   "bytes": 3601004,
+   "sha256": "3d3c4986aa679b9debbc294bbe195d1758206fcaaeddefe18e4479bfabc8835a"
+  },
+  "music/emotional/For Ivanka 2 full orchestral version - Ondrosik.mp3": {
+   "bytes": 3554444,
+   "sha256": "3425bec84970773edaf4b260bc3dcaa269e389503436b01a5cb5899a66a600c7"
+  },
+  "music/emotional/Four Years - Monplaisir.mp3": {
+   "bytes": 1446764,
+   "sha256": "207933e333126ed1a047e2e54ee8b8b71bc29fa6debf60a3f7989439aa52fb17"
+  },
+  "music/emotional/Le Grand Village - Komiku.mp3": {
+   "bytes": 3182064,
+   "sha256": "e772eb72cc49fa10087945d7744ab51019d0c087e2063b02f4d957ac1638d9af"
+  },
+  "music/emotional/Lullabies For The End Of The World No. 1 - HoliznaCC0.mp3": {
+   "bytes": 3298124,
+   "sha256": "1336c80cd38ac49c38fd659746fcf458695be7f7682301a1736b840cbbc16cd9"
+  },
+  "music/emotional/Lullabies For The End Of The World No. 2 - HoliznaCC0.mp3": {
+   "bytes": 2861324,
+   "sha256": "aaba994875faa5f57957a3fcdb82566602daaf8b8d933114b5b791c6c8017ec4"
+  },
+  "music/emotional/Lullabies For The End Of The World No. 5 - HoliznaCC0.mp3": {
+   "bytes": 2899244,
+   "sha256": "14122ab826298efbd714627499b43f321fe0e27e3720b17aaebf08114a3a4fe9"
+  },
+  "music/emotional/Remember the time we use to play - Komiku.mp3": {
+   "bytes": 2911656,
+   "sha256": "5358a4bcad3e972685d986da2c0692d19805186b423c1586f0460d78308d8441"
+  },
+  "music/emotional/Seen from the Unseen - Ondrosik.mp3": {
+   "bytes": 2536844,
+   "sha256": "30a3003cda02254c02d6dd6763d3fa95cb15b5a34c962aef92fa50033d58a50e"
+  },
+  "music/emotional/The Budding of Consciousness - Yoiyami.mp3": {
+   "bytes": 3601004,
+   "sha256": "78d84847ad0f5cb188c7c7b72bcb755f0d9d8984122c393e01445347940abe07"
+  },
+  "music/emotional/The first person crossing the bridge since a century - Komiku.mp3": {
+   "bytes": 4907174,
+   "sha256": "d6bbfdb0d73bf273144909c59260b0badf15d9e19f2a1a2aa9041343fef14ec9"
+  },
+  "music/emotional/Too Brief A Time To Be Anything - HoliznaCC0.mp3": {
+   "bytes": 3601004,
+   "sha256": "1efafd3b52e6354fc486f653e1b62fe5b698e6c9479fcad47b0af3dbc5e3f6c6"
+  },
+  "music/emotional/Variatio 13 a 2 Clav - Kimiko Ishizaka.mp3": {
+   "bytes": 3601004,
+   "sha256": "3ffa92c9ded3886d53484ad9bf539bee15fc0659aae399de845bff750d568bf4"
+  },
+  "music/emotional/Vestiaire - Monplaisir.mp3": {
+   "bytes": 2962825,
+   "sha256": "73e8e10633b24f8c053865a15208b239c457a2300844d83b679986b83cb063b5"
+  },
+  "music/inspirational/Burnout - Ondrosik.mp3": {
+   "bytes": 3601004,
+   "sha256": "c449eebaab29872a9b11030fb6f75c136b8e3cba9c65b0b7e0e00fa1f3b13149"
+  },
+  "music/inspirational/Coast - TRG Banks.mp3": {
+   "bytes": 3601004,
+   "sha256": "d2c909ce8f5e280facd46f6d9c140aca68b6a96e6c3ad39be57c4b635d0f1a84"
+  },
+  "music/inspirational/Everyone - Loyalty Freak Music.mp3": {
+   "bytes": 3828179,
+   "sha256": "12bf0427bf4ab209fa06502fa9f430a861fbb9ab3fe246346bb0d8504ae25ffc"
+  },
+  "music/inspirational/Final Level - HoliznaCC0.mp3": {
+   "bytes": 3601004,
+   "sha256": "fba27195b9386735af7d8d561e964ccc17ecf5306e4e801ec0e32cf6aba66d81"
+  },
+  "music/inspirational/Interstellar Space - John Bartmann.mp3": {
+   "bytes": 2298284,
+   "sha256": "1b831685d8706dda11d64b784c53495953180eab831e14000d77e083bb1d7669"
+  },
+  "music/inspirational/Legends - HoliznaCC0.mp3": {
+   "bytes": 3601004,
+   "sha256": "d4e041f376a7127d9c5dd53a2dec2c9bce9d579bc1b1420b551b49069231677d"
+  },
+  "music/inspirational/Lonely Journey - Art Flower.mp3": {
+   "bytes": 3539084,
+   "sha256": "dcce6d2f546d6e07d5417707b025e3e4f5daa1ce485d294980648c5313daeb1e"
+  },
+  "music/inspirational/Midnight Cruiser - Zane Little.mp3": {
+   "bytes": 2889164,
+   "sha256": "b7c29721fea7e27bc1cc5029e53e3e906a355f5f2c194ad47ba77984146d49bd"
+  },
+  "music/inspirational/ONLY HUMAN - HoliznaCC0.mp3": {
+   "bytes": 3201164,
+   "sha256": "b7eaf55a7722166413d0635b25931b72ad204a56a73c33f6965eb76f541993e4"
+  },
+  "music/inspirational/Pantheon - HoliznaCC0.mp3": {
+   "bytes": 3601004,
+   "sha256": "26d4cb15504fb0cfbbe32daaac9d2cd6bbb2f6ca8a5974180b50b292f7bc8863"
+  },
+  "music/inspirational/Ride with the moon - TRG Banks.mp3": {
+   "bytes": 3601004,
+   "sha256": "8b8d64eb7af9d38474b65eae0e2cac356f9b6d346f8fde6b74f61c61cdd584d1"
+  },
+  "music/inspirational/Stairwell Harmony - Amarent.mp3": {
+   "bytes": 2401484,
+   "sha256": "a3a51bd01307f2c1e411561bea8e43d62d1501a90e084f7a5428b64085e45280"
+  },
+  "music/inspirational/Theme Song - Monplaisir.mp3": {
+   "bytes": 2022985,
+   "sha256": "9936716b67d5408e1494851bee26a2907aad85f6ab25bc2ea8cc15d7d4d0f723"
+  },
+  "music/inspirational/Urgent - SRG774.mp3": {
+   "bytes": 1121324,
+   "sha256": "456ca2b676c7c14f4584b4cee73a55207bc1f64d66d9d7e6d419f303ce384809"
+  },
+  "music/storytelling/Airy - SRG774.mp3": {
+   "bytes": 1271084,
+   "sha256": "6f2d714532e2185000ecb18a849a6e229149724770d15e874583b4c5257dc016"
+  },
+  "music/storytelling/Balance - Komiku.mp3": {
+   "bytes": 4752249,
+   "sha256": "cde677873371925646fd4a395eaf7ef2e37ad4fc3ef7b8a3e77871a513f7ce43"
+  },
+  "music/storytelling/City In The Rearview - HoliznaCC0.mp3": {
+   "bytes": 3514124,
+   "sha256": "ba8b83c29b8667b1e4337fd969fa5480cca435030d3d272f6d19cc713973ccd1"
+  },
+  "music/storytelling/Dans la piscine - Frederic Lardon feat Laura Palmee.mp3": {
+   "bytes": 3544364,
+   "sha256": "e54201267faf28b5ce06a3ea0eff9925a8f0c0aa5ab1e79e90dc2f8c13b0dc71"
+  },
+  "music/storytelling/Distant - Rafael Archangel.mp3": {
+   "bytes": 3542924,
+   "sha256": "4c73aac77a5c1a32dcece10672004dfd722af9b0863439a61c11eea1cc3d0376"
+  },
+  "music/storytelling/Horace Westons Old Time Jig March 3 2010 - Lucas Gonze.mp3": {
+   "bytes": 1949804,
+   "sha256": "14750f9f07429b00378548763861d0b394a6f7b5352c973ab97552b7eeeb088b"
+  },
+  "music/storytelling/ITS A TRAP - HoliznaCC0.mp3": {
+   "bytes": 1421804,
+   "sha256": "cf48180695250004345f1edfd3909ec40b2ef5a3f40199f193db11502f5b48db"
+  },
+  "music/storytelling/Love Her - Loyalty Freak Music.mp3": {
+   "bytes": 3098581,
+   "sha256": "ab3a95b5c95ee7d43d7bf88968166cc025822dd44e37187551c5eb176178a0b0"
+  },
+  "music/storytelling/Love Him - Loyalty Freak Music.mp3": {
+   "bytes": 3798421,
+   "sha256": "1de40821b1bef5083cbdeeb91932ed596c17b5ed36395b9822f1be05d406a483"
+  },
+  "music/storytelling/Medieval Theme - Maarten Schellekens.mp3": {
+   "bytes": 3136364,
+   "sha256": "8bfe939398f55e6110506a0e726d8d1492dbf2a858af964ba3eca0d848608ac5"
+  },
+  "music/storytelling/RetroSpect - HoliznaCC0.mp3": {
+   "bytes": 3601004,
+   "sha256": "53988394ffb6ae1ff920db63a39cd31495334b9ebaa28bf92c5f700bee825d3e"
+  },
+  "music/storytelling/Sax and Piano (free track) - Maarten Schellekens.mp3": {
+   "bytes": 1948020,
+   "sha256": "9d596e06b75562f9d974bba39b5ff8a9cc91615d65e10115e82e1c7884c18840"
+  },
+  "music/storytelling/Strange Signal - HoliznaCC0.mp3": {
+   "bytes": 2182124,
+   "sha256": "afab6cab3cb86342d9e16409b612c74b0e5b9ee181fb4200147318acdee49241"
+  },
+  "music/storytelling/Tale on the Late (Main Theme) - Komiku.mp3": {
+   "bytes": 2520456,
+   "sha256": "47655cebc11a4b7420e71288f8f608c0f73a5a8a11fd7da765f4af78ba58d10d"
+  },
+  "music/storytelling/Time - Komiku.mp3": {
+   "bytes": 4752249,
+   "sha256": "5368702b8a49ca7c5f15322dfc672434437a01004a0bc65598c145a76cb00948"
+  },
+  "music/storytelling/Transmission - SRG774.mp3": {
+   "bytes": 1881164,
+   "sha256": "c3a855ebe0a8c622930faa978f5edf7562cbd2185b148537015eadb8f79dc11c"
+  },
+  "music/storytelling/West in Africa - John Bartmann.mp3": {
+   "bytes": 3484844,
+   "sha256": "1700485bca6862e760c303d4a9ede1b0c4b2be907504be0b27d365ed50e08878"
+  },
+  "repos/3brown1blue.json.gz": {
+   "bytes": 278515,
+   "sha256": "a751f8da21b120423a816d442005b58e4f576ba4b124f43419cb55b61dfe4fbe"
+  },
+  "repos/anatomy.json.gz": {
+   "bytes": 683448,
+   "sha256": "71ec0d2a8726128877f4ccb02787e01e06042dfc83fe489b0625f77195f54223"
+  },
+  "repos/animate.json.gz": {
+   "bytes": 3495803,
+   "sha256": "e7dde7eb584f32a8c2ef2cdfb874ed09ce1276826063f0defa5b74b1ec1168c5"
+  },
+  "repos/awesome-ai-motion.json.gz": {
+   "bytes": 33419682,
+   "sha256": "35c3fe32654efea3312ca2ba3418905c12971bc132b8efc4bd656d8be5e3c18c"
+  },
+  "repos/buildfast-skills.json.gz": {
+   "bytes": 5863360,
+   "sha256": "e83c413826d4b882506762b7dec1a0629ad8d3d25275f07f69850e5817ffe3b4"
+  },
+  "repos/cinetic.json.gz": {
+   "bytes": 1183034,
+   "sha256": "ce7e0132d93568b8e43516c142cd32507b9fcc4e0f6cf7a68122feb4ca4cea5d"
+  },
+  "repos/claude-content-skills.json.gz": {
+   "bytes": 35702,
+   "sha256": "2a3302861dd40d00864a72debae5c713560df81559a70e0b95d695164dfa4b4a"
+  },
+  "repos/claude-launchvideo.json.gz": {
+   "bytes": 11064469,
+   "sha256": "967b4ae9fe5c0787ea0f9f9752b3c5557c6cab32143d84b58e55a69fe5099d3a"
+  },
+  "repos/gsap-skills.json.gz": {
+   "bytes": 36055,
+   "sha256": "aa7d7084026ba2b48e1b205c3d040349a42184bc4182538a92a58ec74b22a53e"
+  },
+  "repos/html-anime.json.gz": {
+   "bytes": 189682,
+   "sha256": "3fd18ad0f17788560c551c9de80a528e9a413b6460c6171bba05e9aa4bf42027"
+  },
+  "repos/hyperframes-community-skills.json.gz": {
+   "bytes": 323144,
+   "sha256": "c942a3fafa8443887fdf3cb6b029bf2991653a32c277c0c10e0317224c26085a"
+  },
+  "repos/hyperframes.json.gz": {
+   "bytes": 1027447,
+   "sha256": "bee796a8d7a159bbe77e479d29c106da340c6698834a1d99cf23875bfdc75d04"
+  },
+  "repos/KimiK3Manim.json.gz": {
+   "bytes": 103250,
+   "sha256": "1201000a3aca3e1dfe2c5cbf5defef55152e30130e803d05baddac3ca5f0ec1a"
+  },
+  "repos/lemo-opuscar.json.gz": {
+   "bytes": 8497088,
+   "sha256": "7e8e51e6af3f70c2164cab6177f142ea0aad27960375f72b6ba1e3c75948f969"
+  },
+  "repos/liquid-glass-js.json.gz": {
+   "bytes": 31826,
+   "sha256": "10dffae01f4521f956136941e6eb2f565bab333af80c1933248525a34f9deb79"
+  },
+  "repos/motion-canvas.json.gz": {
+   "bytes": 133186,
+   "sha256": "64a357d1ad77bc1e930bd8ffa95ec995f2282a61a085ff3a4835d385931c4bf8"
+  },
+  "repos/motion-graphics.json.gz": {
+   "bytes": 91877,
+   "sha256": "a9d9207f5e655b70e3a3df8f9a98e6c1c66350869d83370eada2ba1ba1f827ec"
+  },
+  "repos/noto-emoji.json.gz": {
+   "bytes": 31657162,
+   "sha256": "07c373a08b7e6dd3a3fa8c4b6537d2fce92903d43be3319627699fc8fe4caa47"
+  },
+  "repos/paper-shaders.json.gz": {
+   "bytes": 165851,
+   "sha256": "7158059d42e6471c81d790ca6968ea523491fef645acb52858bb4975f693fcd1"
+  },
+  "repos/product-film-skill.json.gz": {
+   "bytes": 45292,
+   "sha256": "ca9fc627e45bbb1044b5ba3f4006b3b0ea3f14e5818e5c9856a78e96c92e86b2"
+  },
+  "repos/react-three-fiber.json.gz": {
+   "bytes": 80600,
+   "sha256": "3faa2adfeb62b5aba1bd0aee6b4c9e4b6a68e5ee5819cd1d9b17d59a1586d3c0"
+  },
+  "repos/shadergradient.json.gz": {
+   "bytes": 93273,
+   "sha256": "8a4b1cfa7c4a9ba7d6deca74d12af467c74cd558a61674c271d78cf771522cc3"
+  },
+  "sfx/ba-dum-tss.mp3": {
+   "bytes": 61100,
+   "sha256": "6d80c4e54ceacff6b85f292b9fadbc314aaf2c950400ec1ba837776e4d7606fd"
+  },
+  "sfx/boom-bassdrop.mp3": {
+   "bytes": 93356,
+   "sha256": "84b39f9800c06373734bd57629d16d5ced3cef0afc652564842146a4cd797d73"
+  },
+  "sfx/boom-rumble.mp3": {
+   "bytes": 37868,
+   "sha256": "ce220e843a9ff10cb8dc91496de8e708e7568396141dc89c2b7da61bc0fe4350"
+  },
+  "sfx/boom-subdrop.mp3": {
+   "bytes": 88172,
+   "sha256": "36b83fa05b5e09316ae8bcf154e76e0508a4ab457db51a3ec13724c06bd16b56"
+  },
+  "sfx/braam-brass.mp3": {
+   "bytes": 36644,
+   "sha256": "6874be3632de9216773567ba28b0631e523dcfbbd36e8bf8cb857a717e0c2675"
+  },
+  "sfx/braam-synth.mp3": {
+   "bytes": 50564,
+   "sha256": "9265b76649c3cf1c38fdf8230245b559e99822cf66275f18a638fa928d25ea16"
+  },
+  "sfx/buzz-wrong.mp3": {
+   "bytes": 9260,
+   "sha256": "cbbd2e144e3338762ffc723d451e93cd7917c542286ab24d3335e4aa601c1435"
+  },
+  "sfx/cash-bell.mp3": {
+   "bytes": 34220,
+   "sha256": "ab5255dcc06a10047017064c2ba4bf84674f2fc527a1ffda0c7655f53b91e9c5"
+  },
+  "sfx/click-mouse.mp3": {
+   "bytes": 2780,
+   "sha256": "c25f3c5d5097672a2b88b141e03465c98504476493c9f9d362f652e0599690ad"
+  },
+  "sfx/click-normal.mp3": {
+   "bytes": 2924,
+   "sha256": "a03c11f41fdbc1329bfc3f28f3c701c93dc8632c6570b3d7bb7fa3b7fe59fb6b"
+  },
+  "sfx/correct-ding.mp3": {
+   "bytes": 20924,
+   "sha256": "a29eff479055ad3d4ed1e6658cf3c9b91d464ce8460698040804d16239113b4c"
+  },
+  "sfx/ding-bell.mp3": {
+   "bytes": 8468,
+   "sha256": "77e34447ba8bef03d573db4e7d275f46f8fc85d45fa412b71cd8c415a67ced91"
+  },
+  "sfx/ding-glass.mp3": {
+   "bytes": 9164,
+   "sha256": "2359a282446784e7333ac5ed158825c5ee96118119e915de8133d8bdacbed5d4"
+  },
+  "sfx/ding-spoon-glass.mp3": {
+   "bytes": 9092,
+   "sha256": "69e5b80cb2a2dd218902e63429e9464385c024af229c3a82130a8d011dc9b833"
+  },
+  "sfx/ding-wind-chime.mp3": {
+   "bytes": 37100,
+   "sha256": "4a4508c042c63271a6c840efd926d965754ef6d62e90531fb46be09a34f39e77"
+  },
+  "sfx/downlifter-noise.mp3": {
+   "bytes": 152372,
+   "sha256": "f5c5b399f1da513d1766e3941d3dba008b4f37ac6284a5872932ff1e0f1de034"
+  },
+  "sfx/drone-dark.mp3": {
+   "bytes": 111836,
+   "sha256": "8956c0306f6c6b7024128f1e3c54cc3c2a1acf4fdcc3afbecdfe75ae88a314e0"
+  },
+  "sfx/drone-low.mp3": {
+   "bytes": 49892,
+   "sha256": "63644583b3a10f6fc51348e20d11ab92a4c2aff7ea4cbc4bc880aacdb88abcca"
+  },
+  "sfx/glitch-burst.mp3": {
+   "bytes": 38636,
+   "sha256": "94d1e8398ea8383afeced170adbc692538fcb6eeff1977ff2167a4132077d287"
+  },
+  "sfx/glitch-scifi.mp3": {
+   "bytes": 10412,
+   "sha256": "3ce4e97c742d577b851fa74ffba832579be421218349137bfddf7757fe4aa724"
+  },
+  "sfx/glitch.mp3": {
+   "bytes": 22028,
+   "sha256": "394b85647354ea84e4d22007b187fe3e188ca59c1394648b3f358e84e6ea363b"
+  },
+  "sfx/heartbeat-double.mp3": {
+   "bytes": 8948,
+   "sha256": "ecd394f9576b95154b6d49709105fa5d56690aa3193449ce4484cda42fb3137c"
+  },
+  "sfx/impact-design.mp3": {
+   "bytes": 38636,
+   "sha256": "371ba07f4f0e66d2d1f20c5cceb1f773ca98d5f3f985a6b365fbaafaaa9e2908"
+  },
+  "sfx/impact-trailer.mp3": {
+   "bytes": 32564,
+   "sha256": "f3b9d90d02f34832234562f902d5f1f260c353a3931325f1a3dfd7902e1fd093"
+  },
+  "sfx/key-tactile.mp3": {
+   "bytes": 6380,
+   "sha256": "b793269ffe47e7eb5b48e41d2c9726e051d1cbe1a75c2d4a5f51846c3a6d613a"
+  },
+  "sfx/keyboard-typing.mp3": {
+   "bytes": 46460,
+   "sha256": "abec034f00b8b78b6e2ab4ae40b52298d4a42860ad8d5e37dd14cd19535c2755"
+  },
+  "sfx/paper-page.mp3": {
+   "bytes": 13532,
+   "sha256": "c243d3fad05ef6c48c5c16842575891a945f30c32a12371cd21d4275e555bd8e"
+  },
+  "sfx/pop-bright.mp3": {
+   "bytes": 3092,
+   "sha256": "5124dc17d733faefd28963d77ca74c37d638adbdac372bd731697160fc3ce0d4"
+  },
+  "sfx/pop-mouth.mp3": {
+   "bytes": 2348,
+   "sha256": "e185fa74fae0349440d49f1f6d9ad6ca265e6de73fb3af0d04fbe08a9a4eb726"
+  },
+  "sfx/pop-switch.mp3": {
+   "bytes": 2804,
+   "sha256": "798d109cbc75f1f5335302f516285afcd5951bac1045c76ba306db577aa79680"
+  },
+  "sfx/reverse-crash.mp3": {
+   "bytes": 31004,
+   "sha256": "e55a5e80080f6c5c7f7fb23ab29dc26454d6253b920775083e359d33a7695fa7"
+  },
+  "sfx/reverse-swell-short.mp3": {
+   "bytes": 32636,
+   "sha256": "0a44beeb22c32cbd6c04407201e0f7c4846d84a8a7bedc551fb2d6141d35c43e"
+  },
+  "sfx/reverse-swell.mp3": {
+   "bytes": 17132,
+   "sha256": "31b502c6f36456e4c94f16903b389cc0c967d71d78185ded858184357c5a5618"
+  },
+  "sfx/riser-hit.mp3": {
+   "bytes": 63740,
+   "sha256": "33becb5a138f329cc17f2039fe997fd067fe24bc682b94aa0a8eed0f107b932a"
+  },
+  "sfx/riser-stop.mp3": {
+   "bytes": 59276,
+   "sha256": "e7abb826be0a14749711063b651d242e2627ffa53682b425fbe92c054fb32b7f"
+  },
+  "sfx/riser-subtle.mp3": {
+   "bytes": 18836,
+   "sha256": "5aa88c08352fe66ac5b34ea1b90e940856adae210dbb1eaeb731f9f6ef9d2452"
+  },
+  "sfx/riser-synth.mp3": {
+   "bytes": 46700,
+   "sha256": "face9626506fd76126d447314c5ba9398b01ae69687d2088763dd9352488505a"
+  },
+  "sfx/riser-uplift.mp3": {
+   "bytes": 65300,
+   "sha256": "956a58a562e7b6ff919dffbb3ba29d74b5f45f54101e07a7768a210b6f58235c"
+  },
+  "sfx/room-house.mp3": {
+   "bytes": 139052,
+   "sha256": "fe5f53b76a13db9ce8dd74a0e60432d02c12fa618e2d85db04cd81851bc396a8"
+  },
+  "sfx/scratch-needle.mp3": {
+   "bytes": 21140,
+   "sha256": "034281596faecaf299d19649fb753531f5dc18c9e39868f8e960181eccc97e75"
+  },
+  "sfx/scratch-record.mp3": {
+   "bytes": 8540,
+   "sha256": "326fbf21b48646a2fb6336a2390582821d47fd674954ab5479ffa65d745802b9"
+  },
+  "sfx/shutter-camera.mp3": {
+   "bytes": 6140,
+   "sha256": "057ad847435a4220623b997d54d37d12abf56540ffa2cf87eb28fe699588d601"
+  },
+  "sfx/slide.mp3": {
+   "bytes": 14348,
+   "sha256": "358b41886600d34bb7b11387ec5a99ccfdf661b26fb22e7dc48eae97361e4655"
+  },
+  "sfx/sparkle-bar-chimes.mp3": {
+   "bytes": 78572,
+   "sha256": "0f94fde95cf9384e075c669bd7fc4ab2a028b81a790dab6bb3733d338337f596"
+  },
+  "sfx/sparkle-glockenspiel.mp3": {
+   "bytes": 14636,
+   "sha256": "64f5a18a3392430a5b352a848c645e9c44e146fd71829ab2acc04d4d47199260"
+  },
+  "sfx/sparkle-triangle.mp3": {
+   "bytes": 20636,
+   "sha256": "3d8b48fece74710dbb9633aa154943c9c8abb6357df4c007e8ca39459db4673f"
+  },
+  "sfx/stamp-rubber.mp3": {
+   "bytes": 3980,
+   "sha256": "f47af3bef920643c1608dcf6ccf443ada4bdbefdfc90b8aaa22a65efb8341519"
+  },
+  "sfx/sub-boom.mp3": {
+   "bytes": 12692,
+   "sha256": "38b0f53488b052138387c3842c0ef47fc5d457eac84f14cd0a7a2b607e1666bc"
+  },
+  "sfx/swipe.mp3": {
+   "bytes": 9692,
+   "sha256": "0a98db01abcb08ff0378dd19a893e86cb0d733f157870dc1ea8bc9d56fcbe860"
+  },
+  "sfx/tapestop-bar.mp3": {
+   "bytes": 12452,
+   "sha256": "e078c0d982ee85c9598961a2ce86fdb12d4954d891162088576f9e8f85ae025a"
+  },
+  "sfx/tapestop-machine.mp3": {
+   "bytes": 8588,
+   "sha256": "3f4b6ec2bf1c8010c34e28d9d409f32cfe996290ea2fef29a7f3fd69d46eb005"
+  },
+  "sfx/tick-button.mp3": {
+   "bytes": 2924,
+   "sha256": "29badc38b457685b8f202f59c441d637e7b96c5eb867e52342fe1b888ec3c1e5"
+  },
+  "sfx/tick-pen.mp3": {
+   "bytes": 5828,
+   "sha256": "da85547b2e0436bc48dff3ed7786cf215adbf7bd311177105cfd6e0bb4c78dcc"
+  },
+  "sfx/tick-switch.mp3": {
+   "bytes": 3188,
+   "sha256": "14eca1218741059291b8d722a99759d9e705b0be9bcbfdd5659fad64e7edcb93"
+  },
+  "sfx/tick-tock.mp3": {
+   "bytes": 10724,
+   "sha256": "0d9d670c41a82165a2a5f0fd1d690c4c2f7c8c41a6af75eecd5f6a7870afd059"
+  },
+  "sfx/typewriter-bell.mp3": {
+   "bytes": 17948,
+   "sha256": "01e52bad0fd9b5cc0bd988da026776dad1f91e69a89cd039612bc024c13e8a28"
+  },
+  "sfx/typewriter.mp3": {
+   "bytes": 52028,
+   "sha256": "0da76b6f53c873a0b2622888eba6778305cb95abd8fa4e31568dddc657ecc3e1"
+  },
+  "sfx/wah-wah.mp3": {
+   "bytes": 94508,
+   "sha256": "13ea8cf0db4ec9fb36c98ce36ef2c4330cddb31ca1f3fc1703518d085f412ff7"
+  },
+  "sfx/whip-zoom.mp3": {
+   "bytes": 6476,
+   "sha256": "f802f2004eb2197278d4d803053aaf5c902db12877045fa8ff46e60ae9a0e93c"
+  },
+  "sfx/whoosh-airy.mp3": {
+   "bytes": 37388,
+   "sha256": "f13f1da376874991e209847e5725b355dfbaf8a8378c3b9901004c26daf204f8"
+  },
+  "sfx/whoosh-design.mp3": {
+   "bytes": 32300,
+   "sha256": "3b1687a084169abc388bb3769ae5daf996ca2dabc62fe0e8ddfa277bcb0197dc"
+  },
+  "sfx/whoosh-fast.mp3": {
+   "bytes": 10748,
+   "sha256": "f2cbfde65075a84f08f758fb56187858205ac09211dbe86caf522282f65f3abf"
+  },
+  "sfx/whoosh-quick.mp3": {
+   "bytes": 7532,
+   "sha256": "d15020671da5db0bb532d590748826aa72bb23723221aeae3ec056e3db1210b7"
+  },
+  "sfx/whoosh-sweep.mp3": {
+   "bytes": 50156,
+   "sha256": "add8443bb67e46c37b534a2bac5694971efea0367943a8296938a87f33a955ef"
+  },
+  "sources/anatomy/01-raptor-engine-apart.jpg": {
+   "bytes": 74698,
+   "sha256": "20dc4fc2577d3212e4546d69c22eb06d546cdfd53f9dd34e887c7d8a08517ab4"
+  },
+  "sources/anatomy/02-raptor-engine-firing.jpg": {
+   "bytes": 77000,
+   "sha256": "1e6a2ff68d369d5c29c14a4047111cf78598d1a84664bf4f19fc511d1472b63e"
+  },
+  "sources/anatomy/03-dial-indicator.jpg": {
+   "bytes": 41222,
+   "sha256": "294fb5fd516364168495097bcf8f174a7aa878db0a430876a3a6a7bd85851a52"
+  },
+  "sources/anatomy/04-turning-dial.jpg": {
+   "bytes": 59561,
+   "sha256": "5de0d2ac0c77669f7eecab1c3a491df08a00e74db5ae1326edde37ba8358068b"
+  },
+  "sources/anatomy/05-ripple-tank.jpg": {
+   "bytes": 74145,
+   "sha256": "7e3c2c911c5d2bf438f79daa1d05b0ce267233712442e308b43e07a94d3c2724"
+  },
+  "sources/animate/01-math-style-frame.jpg": {
+   "bytes": 16188,
+   "sha256": "90cef9498f2e7ddacec9f96f6a2c8842d5080a0d430471caf31a111c0f35d808"
+  },
+  "sources/awesome-ai-motion/01-points-scattered.jpg": {
+   "bytes": 65283,
+   "sha256": "2db28b04fa65aafa6a0e97062bb376b13169a0dbe1f2cc056094765e4d422faa"
+  },
+  "sources/awesome-ai-motion/02-points-flying.jpg": {
+   "bytes": 118375,
+   "sha256": "5351e69698de9fc7b77eb1d281c2a87880d35e426437928379f135ab6c52d5a4"
+  },
+  "sources/awesome-ai-motion/03-points-gathering.jpg": {
+   "bytes": 118047,
+   "sha256": "e612cd7ba8a00596cc738fd464805e3d11d9ce319c5f6375ca90de9164a5cf6a"
+  },
+  "sources/awesome-ai-motion/04-figure-formed.jpg": {
+   "bytes": 110152,
+   "sha256": "f315c8d936363600fa114784f4eca4c8ba83bbbc5546eb59dd3285592dfdbb0a"
+  },
+  "sources/awesome-ai-motion/05-share-lit.jpg": {
+   "bytes": 115695,
+   "sha256": "9289e33b3e343f3147d9b3ec568784d2a6aa6ec8e3cf2eafb2f6896551d3f289"
+  },
+  "sources/awesome-ai-motion/06-share-held.jpg": {
+   "bytes": 115833,
+   "sha256": "56c808b11e23aad23d2bda5442e59f722938cb3e506b20dd572109704a19af7f"
+  },
+  "sources/html-anime/01-place-hold.jpg": {
+   "bytes": 52108,
+   "sha256": "615ba57a199424826d2b1a6729e7bb072ea37c575428b7d79eb1d5886c263fb8"
+  },
+  "sources/html-anime/02-object-hold.jpg": {
+   "bytes": 56271,
+   "sha256": "22b794a9255a9ec104271c7e131f8c0d416973cc7667ac31b49025e8f2baf45c"
+  },
+  "sources/html-anime/03-impact-frame.jpg": {
+   "bytes": 21783,
+   "sha256": "7ad80347584557fa141588a7d8a98ea18567c2e53ba037b052bbdad2f63d6a29"
+  },
+  "sources/html-anime/04-cracked-moon.jpg": {
+   "bytes": 47951,
+   "sha256": "07bed127ffd28e9e5acb56f133197be999e930bffa64c18bc9dead3378006be3"
+  },
+  "sources/html-anime/05-crack-on-blade.jpg": {
+   "bytes": 51774,
+   "sha256": "92d4aec7602a5004727dc00714f2f1678dc87fa2189bcc9a81508b7546b60f7c"
+  },
+  "sources/html-anime/06-eclipse-slash.jpg": {
+   "bytes": 68546,
+   "sha256": "cce17e24f00c5e3c32d508ce8f3992f9ebfb5dd2c40bc0f518812087d8a95772"
+  },
+  "sources/html-anime/07-moon-over-town.jpg": {
+   "bytes": 58933,
+   "sha256": "702b9ac0dc5ac7c5021a4fa63a92bad5d472aa76e9c15e0138e8f832e512f62b"
+  },
+  "sources/hyperframes/01-kinetic-type.jpg": {
+   "bytes": 34023,
+   "sha256": "863a9476978d31e536ef260c0615ae6f9784bfce2b46e780b3d2d7136a9d6aee"
+  },
+  "sources/hyperframes/02-dot-grid.jpg": {
+   "bytes": 31047,
+   "sha256": "4acdb3886a22c188b4b08e773f855db668585366ac7d27bcdae1538c637d7238"
+  },
+  "sources/hyperframes/03-bubbles-on-map.jpg": {
+   "bytes": 33777,
+   "sha256": "435cc39ee91041138b3c8c0d89fdc2dec1e2a8e988522fea444fd19d58c0973e"
+  },
+  "sources/hyperframes/04-figure-as-image.jpg": {
+   "bytes": 41019,
+   "sha256": "84abb3059f7a7a121cc4faadb8cad21f0d5b8ef606ee47516719f7bdaf63b684"
+  },
+  "sources/hyperframes/05-ring-chart.jpg": {
+   "bytes": 54115,
+   "sha256": "a68e0605c9fa2c816164953a3c46b7c160bdf9d95e82b892c3af1aba0fb12358"
+  },
+  "sources/hyperframes/06-ranked-bars.jpg": {
+   "bytes": 61697,
+   "sha256": "87ef62265ca8819b4847bf3031d6c44294c56bfc5474ffa9162db36978e0600d"
+  },
+  "sources/hyperframes/07-bar-line-chart.jpg": {
+   "bytes": 28062,
+   "sha256": "c245f0461873ca6d0e9ff4369b867615f9c92cc62916e1682bbbeb9dc057705b"
+  },
+  "sources/hyperframes/08-prompt-typed.jpg": {
+   "bytes": 41591,
+   "sha256": "fa66fd50153c08c7042f9bfbd57c156388425fc19adc4531ead3f78e6dab5d6f"
+  },
+  "sources/lucide/01-icon-set.jpg": {
+   "bytes": 64439,
+   "sha256": "041f225dfac92fae8c9b6521cbec04494533db98dd214e17d4f27a071933e408"
+  },
+  "sources/motion-graphics/01-station-one.jpg": {
+   "bytes": 24666,
+   "sha256": "990a79409c97efb2ef696793a7fa3455ebd00c1504ff317fd8ce729b525f2aef"
+  },
+  "sources/motion-graphics/02-camera-travels.jpg": {
+   "bytes": 22972,
+   "sha256": "80b62456a284b6d1b3cb801fc635f0e7c1870334f80a4ab37608a08db1b25226"
+  },
+  "sources/motion-graphics/03-station-two.jpg": {
+   "bytes": 23889,
+   "sha256": "d9727b5759f2573280862655d9a88221a5c27d0a21842aa2cc323da4ac133945"
+  },
+  "sources/motion-graphics/04-pull-out-whole-course.jpg": {
+   "bytes": 30062,
+   "sha256": "79ee1f6a1b8fb048b8288829618866800c4b79b001c87a582702ff1f82d232b1"
+  },
+  "sources/motion-graphics/05-whole-course-wide.jpg": {
+   "bytes": 28886,
+   "sha256": "dd417cb0212837a99abb5727e3146a43f1722a9cd06dc2d08a7bcfca1902529f"
+  },
+  "sources/pdoom-video/01-hot-ink-on-grid.jpg": {
+   "bytes": 115364,
+   "sha256": "c573ea0a0de49cc7627156a2726094018eab2a1a43dd31332a06c48a7f46d8c6"
+  },
+  "sources/pdoom-video/02-plot-drawn-on.jpg": {
+   "bytes": 24594,
+   "sha256": "deaf69a6453a5b7734740168f3c4f97495496174da634132e3920ac66af965cf"
+  },
+  "sources/pdoom-video/03-3d-stage-callouts.jpg": {
+   "bytes": 161660,
+   "sha256": "65df7556b8474ad18af8a46b12969bacdf6ff7088012d82a780b173db22c2988"
+  },
+  "sources/pdoom-video/04-world-type.jpg": {
+   "bytes": 171168,
+   "sha256": "850df32750e8ba60115d6b820d09d5fcdc083c568ffa7015e08952185520d731"
+  },
+  "sources/pdoom-video/05-engraved-relief.jpg": {
+   "bytes": 282534,
+   "sha256": "f8a2d685a89412709f9b64b217087e0407c6077577f6e0a8a0996dc0aef748b2"
+  },
+  "sources/pdoom-video/06-odometer.jpg": {
+   "bytes": 105631,
+   "sha256": "6ff6530eeb338759e96dd2950e1c0903d6e359e4865b4add3c1c493fd01bf976"
+  },
+  "sources/pdoom-video/07-print-plate.jpg": {
+   "bytes": 96960,
+   "sha256": "451bfc85da6f5871ab53b14134f818276868398ad07324e04dfcac1e75545bee"
+  },
+  "sources/pdoom-video/08-bureau-form.jpg": {
+   "bytes": 77930,
+   "sha256": "f14a82c2acf71cb228ca297de62aecc1f4dd772d3f4b68c1a72b58b68331486f"
+  },
+  "sources/perfect-freehand/01-card-strokes.jpg": {
+   "bytes": 23615,
+   "sha256": "19e1a311c3ba32811b5e96072d02998b7b8946683736d5da6a24c62eac05da0f"
+  },
+  "sources/perfect-freehand/02-pressure-icons.jpg": {
+   "bytes": 34324,
+   "sha256": "230da6cd07ae16bbc2051885ece1180d2e26cd11f29f91c53a92b257e44c2f82"
+  },
+  "sources/perfect-freehand/03-drawing-stroke.jpg": {
+   "bytes": 42958,
+   "sha256": "52688c6624b7b429a1671ae9f8e2c4e48fd8d6def5cd7e86604ebbaa23270d0f"
+  },
+  "sources/perfect-freehand/04-finished-stroke.jpg": {
+   "bytes": 23746,
+   "sha256": "b9976ac4274416770845a9891cd7a6b99ece00ba3d027d0f26360d18e431c8db"
+  },
+  "sources/remocn/01-chat-bubbles.jpg": {
+   "bytes": 28621,
+   "sha256": "4f59641c3430691362c6af8ca1f87db7506c8feafeb7522f53cb2eb13887460c"
+  },
+  "sources/remocn/02-chat-flow-phone.jpg": {
+   "bytes": 37696,
+   "sha256": "0383515251b32ad21caa431543f22abd5a5f568bd24e4fc3c340eef3f48101d1"
+  },
+  "sources/remocn/03-imessage-typing.jpg": {
+   "bytes": 35979,
+   "sha256": "5942956dee147f11391a33091c0c1441a24dbaa94f7b726dca65bdfe3f54468e"
+  },
+  "sources/remocn/04-telegram-reactions.jpg": {
+   "bytes": 39652,
+   "sha256": "a1e0a94dafe68136619a56faa8676a89ac89ae3cc1b7c13adabf0eae691f1ea7"
+  },
+  "sources/remocn/05-letters-arriving.jpg": {
+   "bytes": 15150,
+   "sha256": "35b6cce92d9c37a154ee52d2f5eb4915ee867c51b706ffabd2f016c780e514a3"
+  },
+  "sources/remocn/06-top-down-letters.jpg": {
+   "bytes": 21742,
+   "sha256": "937dcff1a17688c316ccee7cffc9b1628d5d18f70b53381052a2ef964b642f70"
+  },
+  "sources/remocn/07-letters-rising.jpg": {
+   "bytes": 14427,
+   "sha256": "a98415e1ad9c2bd14552240d737093ded423993b2ee387d35a1f0e1ee1f27d35"
+  },
+  "sources/remocn/08-focus-blur-resolve.jpg": {
+   "bytes": 21937,
+   "sha256": "61dd8c8e1986673e3cbf22cee23f0f17580c45fc22e7b6d3fe0be26305c9a793"
+  },
+  "sources/roughjs/01-shapes-filled.jpg": {
+   "bytes": 31154,
+   "sha256": "9e7fbe2c980228d2409fe1bcda15f279493aa4d4b00ef2178908c2cb68ca116f"
+  },
+  "sources/roughjs/02-fill-styles.jpg": {
+   "bytes": 56459,
+   "sha256": "2464ee4ac9232bf4669fd0370af0e705c865acdeb2e1b1cf1b88e3ba58db730d"
+  },
+  "sources/roughjs/03-hachure-shapes.jpg": {
+   "bytes": 12185,
+   "sha256": "c2bd646896558baf5254baa00dca661bc3ce741f4fcf0615a61b46b52699567e"
+  },
+  "sources/roughjs/04-map-sketched.jpg": {
+   "bytes": 100599,
+   "sha256": "f9478aeb60704b7c27f03b99fd870428a75475023857afc9e09ecc7c0f4de46e"
+  },
+  "sources/roughjs/05-hachure-outline.jpg": {
+   "bytes": 15755,
+   "sha256": "a4031979f8db8f93fd2fc918184ae886b16cc240bfed1085d10ef08a25a09146"
+  },
+  "sources/roughjs/06-arcs.jpg": {
+   "bytes": 15306,
+   "sha256": "0c4efc133d8f79cf74f153bc6b631eeca48b66f681b2d02384ffc76acf20f7ed"
+  },
+  "sources/three-edge-projection/01-banner-projected-edges.jpg": {
+   "bytes": 83656,
+   "sha256": "8a009844e94ffcbb1593d754925f3029f2c0eadaad4a4958e6e28f907c7d457d"
+  },
+  "sources/video-shotcraft/01-flow-before-freeze.jpg": {
+   "bytes": 43195,
+   "sha256": "ebbc404a84f25a9d31e58ccd80913f15999e7a215eac02d7faa241d5f8bd593a"
+  },
+  "sources/video-shotcraft/02-freeze-ring.jpg": {
+   "bytes": 74021,
+   "sha256": "7fcbe22d811e6401386f3f2bc109ecac6a8c9a9b8f114801e410d437772aa575"
+  },
+  "sources/video-shotcraft/03-freeze-annotated.jpg": {
+   "bytes": 77911,
+   "sha256": "589f706e27de9ee8eb1024f9c54d95140f43ad1f90b209008f0f2ff5a3a835cd"
+  },
+  "sources/video-shotcraft/04-thaw-pin-kept.jpg": {
+   "bytes": 63739,
+   "sha256": "d76a8cedd89d1845f3c11cf3a364701cd38904bec45da8526a0101aeeec502fc"
+  },
+  "sources/video-shotcraft/05-voice-wave-listening.jpg": {
+   "bytes": 39588,
+   "sha256": "d6990aa51d168b9975593cf177f8f6335a800be5f909d47a39ff4a8bd679da4d"
+  },
+  "sources/video-shotcraft/06-voice-wave-words.jpg": {
+   "bytes": 45031,
+   "sha256": "b291dd51b6d633a66c67c7caf3ea38472e1d412f504c6e95307d4092f04e4c55"
+  },
+  "sources/video-shotcraft/07-voice-wave-loud.jpg": {
+   "bytes": 50652,
+   "sha256": "ca4229f9e6f772e3339c45e4c34a2c96876f312260f6ed655ec542e4a1a62146"
+  },
+  "sources/video-shotcraft/08-voice-wave-sent.jpg": {
+   "bytes": 44497,
+   "sha256": "ad0774310024816dee9a6e287173f18ac38f6b89f7483f1e2ae4ae50503700df"
+  },
+  "videos/pm-tsukikage-html-anime/video.mp4": {
+   "bytes": 37133535,
+   "sha256": "8baeb16c6fd0c253e785999259f82567b7b347b35a38a30d864f72ed9bf34d01"
+  },
+  "videos/tessel-launch/video.mp4": {
+   "bytes": 27182385,
+   "sha256": "ddb16bc31a4d6438ce58a0d38a181602c42c243ec626eb610612fa95e347f3b1"
+  }
+ }
+}

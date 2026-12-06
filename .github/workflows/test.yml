@@ -1,0 +1,71 @@
+# The engine typecheck and the whole test suite: on Linux for every pull request to main; on Windows, macOS and Linux when
+# run by hand (Actions > test > Run workflow). No secrets: tests/_env.js blanks every key, turns posting off and leaves the
+# library store out. The library's media (the store's files need the free install token; the recipes' films come from their
+# creators' sites) are never downloaded here: a test that reads them skips without them (tests/_fixtures.js hasSfx,
+# hasRepos, hasWithheldFilms), and so does one that needs the maintainer's private owner/ folder.
+name: test
+
+# Every change lands as a pull request, and the suite runs on it.
+on:
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: test-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  test:
+    strategy:
+      fail-fast: false
+      matrix:
+        os: ${{ github.event_name == 'workflow_dispatch' && fromJSON('["windows-latest", "macos-latest", "ubuntu-latest"]') || fromJSON('["ubuntu-latest"]') }}
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 45
+    steps:
+      # (no LFS: the repo has no LFS files; library media comes from the store or its recipes, and CI never downloads it)
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+
+      - uses: oven-sh/setup-bun@v2
+        with:
+          bun-version: 1.4.2
+
+      - uses: actions/cache@v4
+        with:
+          path: ~/.bun/install/cache
+          key: bun-${{ runner.os }}-${{ hashFiles('engine/bun.lock') }}
+          restore-keys: bun-${{ runner.os }}-
+
+      # A full ffmpeg build (libx264, libsoxr, libass), as docs/SETUP.md asks on each system
+      - name: ffmpeg (Linux)
+        if: runner.os == 'Linux'
+        run: sudo apt-get update && sudo apt-get install -y --no-install-recommends ffmpeg
+      - name: ffmpeg (macOS, ffmpeg-full)
+        if: runner.os == 'macOS'
+        run: |
+          brew install ffmpeg-full
+          echo "$(brew --prefix)/opt/ffmpeg-full/bin" >> "$GITHUB_PATH"
+      - name: ffmpeg (Windows, gyan.dev full build)
+        if: runner.os == 'Windows'
+        run: choco install ffmpeg-full -y --no-progress
+      - run: ffmpeg -hide_banner -version
+
+      - run: npm ci --no-audit --no-fund
+      - name: engine install
+        working-directory: engine
+        run: bun install --frozen-lockfile
+      - name: engine typecheck
+        working-directory: engine
+        run: node node_modules/typescript/bin/tsc --noEmit -p tsconfig.json
+
+      - run: npm test
+        timeout-minutes: 25

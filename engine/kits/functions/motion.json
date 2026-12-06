@@ -1,0 +1,119 @@
+{
+  "kit": "motion",
+  "cards": [
+    "motion"
+  ],
+  "hash": "1x2ml3w",
+  "parts": [
+    {
+      "part": "throw",
+      "move": "carry",
+      "takes": [
+        "object",
+        "photo",
+        "screen",
+        "post",
+        "drawn",
+        "type"
+      ],
+      "job": "the viewer notices the thing's weight because it dips back before leaving and overshoots its mark before settling",
+      "fails": "On interface parts or calm facts the dip and overshoot read as cartoon bounce; a straight eased slide or plain cut does better.",
+      "code": "engine/src/engine/motion.ts act | engine/src/engine/motion.ts arc | HF.arc | HF.keys",
+      "composes": [
+        "a cut-out object",
+        "a captured post or screen",
+        "a stat figure",
+        "a logo or mark",
+        "a drawn part"
+      ],
+      "covers": [
+        "weight and time"
+      ],
+      "carry": [
+        "A card thrown on a curved path"
+      ],
+      "look": "A small dark rectangle rises from lower left on a bowed path, leaning into the curve, its shadow shrinking, to right of centre, overshooting and settling by about 1.2 s."
+    },
+    {
+      "part": "trail",
+      "move": "carry",
+      "takes": [
+        "object",
+        "type",
+        "drawn",
+        "screen",
+        "post"
+      ],
+      "job": "the viewer notices one thing leading another because the second starts late, travels less and overshoots more",
+      "fails": "With a lag past six frames or a share near one it reads as two separate moves; move them together, or cut.",
+      "code": "engine/src/engine/motion.ts follow",
+      "composes": [
+        "a label under its object",
+        "a shadow",
+        "the layer stacked behind",
+        "a caption riding a thrown thing"
+      ],
+      "covers": [
+        "weight and time"
+      ],
+      "carry": [
+        "its chip trailing late"
+      ],
+      "look": "A small pill sits under the thrown shape and slides after it a few frames late, stopping short, below and left of where the shape lands."
+    },
+    {
+      "part": "jolt",
+      "move": "strike",
+      "takes": [
+        "footage",
+        "object",
+        "photo",
+        "screen",
+        "drawn",
+        "type"
+      ],
+      "job": "the viewer notices a contact land because the whole frame jolts on the exact frame it touches",
+      "fails": "Off the sound's hit, or on every landing, it reads as a glitch; a clean cut on the contact does better.",
+      "code": "engine/src/engine/motion.ts impact | HF.cue",
+      "composes": [
+        "any landing",
+        "a stamp or a number's arrival",
+        "an impact sound cue",
+        "footage of a real hit"
+      ],
+      "covers": [
+        "weight and time"
+      ],
+      "carry": [],
+      "look": "The whole picture shakes a few pixels with a slight punch-in for about four frames as the thrown shape reaches its mark, around 0.4 s."
+    },
+    {
+      "part": "slowed-hit",
+      "move": "hold",
+      "takes": [
+        "footage",
+        "object",
+        "drawn",
+        "screen",
+        "photo"
+      ],
+      "job": "the viewer notices the moment of contact because time slows at it, then catches up to speed",
+      "fails": "Held past a second, or on a moment with nothing new to see, it drags; a short freeze or a plain hold does better.",
+      "code": "engine/src/engine/motion.ts rampTime | engine/src/engine/motion.ts EASE",
+      "composes": [
+        "footage of an action",
+        "a burst of marks at a landing",
+        "a number arriving",
+        "a camera move"
+      ],
+      "covers": [
+        "weight and time"
+      ],
+      "carry": [
+        "a ring and sparks"
+      ],
+      "look": "A thin circle widens slowly round the landed shape with six dots spreading on an upper arc, fading by about 1.2 s while the words above stay at speed."
+    }
+  ],
+  "not_parts": []
+}

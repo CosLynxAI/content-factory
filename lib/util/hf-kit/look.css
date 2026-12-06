@@ -1,0 +1,13 @@
+/* look.css: this film's own look over the starter (the look starter, lib/util/hf-kit/hfkit.js THE FILM'S LOOK). The look step
+   copies it to out/beats/shared/look.css, writes the film's choices here once, and every beat links it after
+   vendor/hfkit.css and shared/tokens.css. The roles come from tokens.css (the brand): move one here only for a reason the
+   brief gives, never a new colour. The faces are this film's, cast once here (library/craft/type.md 1): --type-key,
+   --type-label and --type-tag (a third voice) in :root, each a family key of engine/fonts/fonts.json or a brand face; the
+   gate sets 'HF Cond' (heroes, figures, .turn) in the key face and 'HF Sans' (labels, the caption) in the label face. */
+:root {
+  --cap-face: 'HF Sans';   /* the caption's face: the cast's label face (the gate sets HF Sans to it), or a family key of fonts.json */
+  --cap-weight: 700;
+}
+
+/* the turn: the film's one display moment (type as the picture), in the cast's key face; one stressed word in var(--tint-2) */
+.turn { position: absolute; font-family: 'HF Cond'; font-weight: 800; line-height: .92; letter-spacing: -.01em; }

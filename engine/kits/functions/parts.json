@@ -1,0 +1,294 @@
+{
+  "kit": "parts",
+  "cards": [
+    "parts-chart",
+    "parts-photo",
+    "parts-row",
+    "parts"
+  ],
+  "hash": "4erzpe",
+  "parts": [
+    {
+      "part": "chart-regrow",
+      "move": "reveal",
+      "takes": [
+        "screen",
+        "page",
+        "post"
+      ],
+      "job": "the viewer notices each value rebuilt in turn because every bar regrows from its own printed pixels",
+      "fails": "Wrong when one bar alone is the point or bars touch and merge; a held crop on that bar, marked, reads faster.",
+      "code": "engine/src/engine/graphics/source.ts barsOf | engine/src/engine/graphics/source.ts arrival | engine/src/engine/graphics/source.ts regrow | engine/src/engine/graphics/source.ts regrowK | engine/src/scenes/example-parts.ts paperOf | engine/src/scenes/example-parts.ts labelsIn",
+      "composes": [
+        "a report's bar chart capture",
+        "a counter landing with the last bar",
+        "a lens on the bar that landed",
+        "a spoken trend"
+      ],
+      "covers": [
+        "chart regrow",
+        "real parts"
+      ],
+      "carry": [
+        "media/chart.png"
+      ],
+      "look": "Chart edge to edge on its paper under a headline; bars sink together, then regrow left to right, a hairline and lit tip riding, an x-label tag below."
+    },
+    {
+      "part": "played-line",
+      "move": "reveal",
+      "takes": [
+        "screen",
+        "page",
+        "post"
+      ],
+      "job": "the viewer notices the trend unfold over time because the line's own data replays from its start",
+      "fails": "Wrong on a grey line or many crossing series; a held capture with the one series that matters marked reads better.",
+      "code": "engine/src/scenes/example-parts.ts dataBox | engine/src/scenes/example-parts.ts lineEnd | engine/src/scenes/example-parts.ts held | engine/src/scenes/example-parts.ts sweepX",
+      "composes": [
+        "a price or traffic line capture",
+        "an area chart screenshot",
+        "a counter rolling over the whole play",
+        "a lens riding the front"
+      ],
+      "covers": [
+        "chart regrow"
+      ],
+      "carry": [],
+      "look": "The front runs back to the start, the rest held flat at its values, then plays forward to the end under an accent hairline with its x-label tag."
+    },
+    {
+      "part": "rolling-figure",
+      "move": "strike",
+      "takes": [
+        "type",
+        "page",
+        "screen"
+      ],
+      "job": "the viewer notices the figure as earned because it counts up with the data and lands on it",
+      "fails": "Wrong when the material never prints the figure or it is a guess; the printed figure held and marked is truer.",
+      "code": "engine/src/engine/graphics/statement.ts rollValue | engine/src/engine/graphics/statement.ts drawFigure | engine/src/engine/graphics/source.ts drawTag | HF.count",
+      "composes": [
+        "a regrowing bar chart",
+        "a played line chart",
+        "a stat line's spoken figure",
+        "a change chip such as a percentage"
+      ],
+      "covers": [
+        "rolling figure"
+      ],
+      "carry": [
+        "146",
+        "+46%"
+      ],
+      "look": "A large figure under the headline (beside the chart on a wide frame), rolling from zero with the last bar; its chip drops in under it once it lands."
+    },
+    {
+      "part": "growth-step",
+      "move": "compare",
+      "takes": [
+        "screen",
+        "page",
+        "post"
+      ],
+      "job": "the viewer notices how much grew because the gain lifts out of the later bar onto the earlier",
+      "fails": "Wrong on lines or bars of unlike units, or a tiny change; the chart held with both figures marked reads better.",
+      "code": "engine/src/engine/graphics/source.ts stepOf | engine/src/engine/graphics/source.ts lift | engine/src/engine/graphics/source.ts partTag",
+      "composes": [
+        "any capture's bar chart",
+        "a rolling figure of the later value",
+        "a spoken since-then comparison",
+        "a tag naming the span"
+      ],
+      "covers": [
+        "real parts",
+        "chart regrow"
+      ],
+      "carry": [
+        "since 2019",
+        "the growth since 2019 lifts out of the 2023 bar"
+      ],
+      "look": "The step, outlined in a copy of the last bar, lifts and lands hatched on top of the first bar, its recess left dashed, its tag above."
+    },
+    {
+      "part": "lens",
+      "move": "hold",
+      "takes": [
+        "screen",
+        "page",
+        "post",
+        "photo"
+      ],
+      "job": "the viewer notices the small detail because the source's own pixels are enlarged beside it with a leader",
+      "fails": "Wrong when the detail already reads or the source is low resolution; a slow push in on the capture itself reads cleaner.",
+      "code": "engine/src/engine/media.ts drawMedia | engine/src/engine/media.ts MAX_UPSCALE | engine/src/scenes/example-parts.ts closeupMarks | engine/src/scenes/example-parts.ts playedLens | HF.callout",
+      "composes": [
+        "a regrowing chart's last bar",
+        "a played line's front",
+        "a dense screenshot's figure",
+        "a document's fine print"
+      ],
+      "covers": [
+        "clipped media"
+      ],
+      "carry": [],
+      "look": "A round ringed window inset in the picture's top left corner, a leader and dot to the part, gliding onto each bar as it lands and resting on the last."
+    },
+    {
+      "part": "part-lift",
+      "move": "reveal",
+      "takes": [
+        "screen",
+        "page",
+        "post"
+      ],
+      "job": "the viewer notices the one line that matters because it lifts out of its page, leaving its recess",
+      "fails": "Wrong when the row is too wide to read large or several rows matter; the page held with a marker on them is clearer.",
+      "code": "engine/src/engine/graphics/source.ts partsOf | engine/src/engine/graphics/source.ts partAt | engine/src/engine/graphics/source.ts lift | engine/src/engine/graphics/source.ts partTag | engine/src/scenes/example-parts.ts blockAt | HF.rack",
+      "composes": [
+        "a checkout or invoice capture",
+        "one bubble of a chat thread",
+        "a settings screen's row",
+        "a contract's clause",
+        "a spec table's row"
+      ],
+      "covers": [
+        "real parts"
+      ],
+      "carry": [
+        "media/fees.png",
+        "Where $25.85 hides",
+        "$25.85",
+        "a fee for processing",
+        "processing-fee row",
+        "the link that steals"
+      ],
+      "look": "Page edge to edge, headline on a shade over its top; the row flies to the middle as a hero card on its shadow, tag above, page blurred, dimmed."
+    },
+    {
+      "part": "page-split",
+      "move": "transform",
+      "takes": [
+        "screen",
+        "page",
+        "post"
+      ],
+      "job": "the viewer notices where the answer sits because the page parts at its seams around that block",
+      "fails": "Wrong on a page with no blank seams or one short block; the page held with that block ringed reads as well.",
+      "code": "engine/src/scenes/example-parts.ts bandsOf | engine/src/scenes/example-parts.ts drawBands | engine/src/engine/media.ts drawShadow | HF.slice",
+      "composes": [
+        "a long web page capture",
+        "a terms page",
+        "an article screenshot",
+        "a part lift that follows it"
+      ],
+      "covers": [
+        "real parts"
+      ],
+      "carry": [],
+      "look": "Bands part up and down away from the block's band over a dark gap, each on its shadow, turned slightly; the block's band ringed in the accent, then all close."
+    },
+    {
+      "part": "block-lines",
+      "move": "transform",
+      "takes": [
+        "screen",
+        "page",
+        "post"
+      ],
+      "job": "the viewer notices each line of the passage because each lifts off in turn, stacked in order",
+      "fails": "Wrong on a block over eight lines or of tiny type; a held crop of the passage with the key words marked reads better.",
+      "code": "engine/src/scenes/example-parts.ts rowsIn | engine/src/scenes/example-parts.ts piecesOf | engine/src/scenes/example-parts.ts column | engine/src/engine/graphics/source.ts lift",
+      "composes": [
+        "a repository's About paragraph",
+        "a list on a page",
+        "a code block",
+        "a quote in an article"
+      ],
+      "covers": [
+        "real parts"
+      ],
+      "carry": [],
+      "look": "Lines lift off 0.07 s apart into one left-aligned column centred in the safe area, the tag on the first, going home 0.12 s apart."
+    },
+    {
+      "part": "retype",
+      "move": "reveal",
+      "takes": [
+        "screen",
+        "page",
+        "post"
+      ],
+      "job": "the viewer notices the total because its real figure erases and types itself back",
+      "fails": "Wrong when the figure is tiny or its change is the point; the capture held with the figure marked, or a counter, reads better.",
+      "code": "engine/src/engine/graphics/source.ts writeBack | engine/src/engine/graphics/source.ts partsOf | engine/src/engine/graphics/source.ts partAt | HF.type",
+      "composes": [
+        "a checkout's total",
+        "a price on a product page",
+        "a balance in an app capture",
+        "a part lift above it"
+      ],
+      "covers": [
+        "real parts"
+      ],
+      "carry": [],
+      "look": "In place on the page: the figure cleared, then retyped left to right behind a caret in its ink over 0.9 s."
+    },
+    {
+      "part": "thread-reassemble",
+      "move": "reveal",
+      "takes": [
+        "screen",
+        "post"
+      ],
+      "job": "the viewer notices how the messages arrived because each bubble returns in its real order",
+      "fails": "Wrong when the thread is too small to read or its order is not the point; a crop on the bubbles, held, reads better.",
+      "code": "engine/src/engine/graphics/source.ts partsOf | engine/src/engine/graphics/source.ts assemble | engine/src/engine/graphics/source.ts arrival | engine/src/engine/motion.ts STAGGER",
+      "composes": [
+        "a chat or SMS capture",
+        "a comment thread",
+        "a notification stack",
+        "a feed's list of posts",
+        "a lift of one bubble after it"
+      ],
+      "covers": [
+        "real parts"
+      ],
+      "carry": [
+        "media/thread.png",
+        "The text you got",
+        "scam SMS thread"
+      ],
+      "look": "Bubbles leave bottom first, then pop back one by one top to bottom from their own corners, the capture held in a phone body."
+    },
+    {
+      "part": "photo-peel",
+      "move": "reveal",
+      "takes": [
+        "photo",
+        "object",
+        "person"
+      ],
+      "job": "the viewer notices the subject itself because it peels off its own print toward them",
+      "fails": "Wrong when the cut is ragged or the subject is small in its picture; a slow push on the whole photo reads better.",
+      "code": "engine/src/engine/graphics/source.ts subjectOf | engine/src/engine/graphics/source.ts peelPhoto | engine/src/engine/graphics/source.ts peelMarks | HF.depth",
+      "composes": [
+        "a product photo with its lift cut",
+        "a building or landmark photo",
+        "a person in a photo",
+        "a found object's picture"
+      ],
+      "covers": [
+        "clipped media",
+        "real parts"
+      ],
+      "carry": [
+        "media/tower-night.jpg",
+        "Its lights climb after dark",
+        "the lit tower"
+      ],
+      "look": "The photo as a print on its blurred darkened self under the headline; the subject rises 10% larger off it, die-cut edge, tag and hand-drawn arrow near its top."
+    }
+  ],
+  "not_parts": []
+}

@@ -1,0 +1,202 @@
+{
+  "title": "How your phone knows the clocks changed",
+  "question": "How does your phone know the clocks changed?",
+  "concept": "A phone and an oven clock on a dark kitchen counter: the phone's clock rolls back along a glowing thread to a shared rulebook, while the oven, with no thread, stays an hour wrong.",
+  "journey": "The kitchen counter in 3D, the date set as type, down through the wall into a cutaway of the thread, the rulebook's page, then back up to the clock faces in type: the phone's clock and its thread carried throughout, one engraved finish.",
+  "protagonist": "the phone's lock-screen clock",
+  "spine": "the two clock faces side by side, phone and oven, always ticking",
+  "turn": "a glowing thread appears behind the phone: it never worked the change out, it read it from a rulebook people keep, and the oven has no thread",
+  "payoff": "On Sunday morning you trust the phone and set the oven, microwave and car clocks back by hand.",
+  "loop": "the camera settles back on the phone's lock screen at 1:59, the first frame",
+  "mute": "A phone and an oven clock on a dark counter: the phone rolls 1:59 back to 1:00, the oven stays on 2:00. Who changed the phone?",
+  "lever": "contrarian",
+  "hook": {
+    "3": "A glowing thread snaps out of the phone's back and races through the wall toward something unseen.",
+    "0.5": "The phone's 1:59 is already rolling back while the oven beside it stays lit on 2:00.",
+    "1.2": "The phone lands on 1:00 as \"Who tells your phone?\" finishes building, word by word, as it is said."
+  },
+  "shows": [
+    {
+      "line": 3,
+      "picture": "A glowing thread runs from the phone's clock through the wall to a huge open rulebook of clock rules"
+    },
+    {
+      "line": 4,
+      "picture": "A new edition of the rulebook slides in and the thread carries it down to the phone's clock"
+    },
+    {
+      "line": 5,
+      "picture": "The oven clock has no thread behind it and blinks 2:00, an hour wrong"
+    }
+  ],
+  "voice": "alice",
+  "bpm": 120,
+  "mood": "educational",
+  "track": "",
+  "references": [
+    {
+      "slug": "gold-camera-never-stops",
+      "works": "one relay object that never leaves the screen: here the hour itself, carried along the thread from the rulebook to the phone",
+      "differently": "one kitchen counter at night instead of a launch stage, and the turn is the oven the relay never reaches"
+    }
+  ],
+  "script": [
+    {
+      "say": "Who tells your phone the clocks changed?",
+      "keyWords": "Who tells your phone?",
+      "happens": "Frame 0: a dark kitchen counter, the phone's lock screen rolling 1:59 back to 1:00 while the oven clock beside it stays on 2:00.",
+      "material": "graphic",
+      "medium": "3d",
+      "technique": "counter-roll",
+      "change": null,
+      "job": "hook",
+      "showpiece": ""
+    },
+    {
+      "say": "UK clocks go back an hour at 2am on Sunday 25 October.",
+      "keyWords": "Sunday 25 October",
+      "happens": "A wall calendar above the counter turns to Sunday 25 October; both clock faces tick toward 2am, side by side.",
+      "material": "graphic",
+      "medium": "type",
+      "technique": "split-flap",
+      "change": {
+        "kind": "next",
+        "carry": "the two clock faces held on their spots",
+        "transition": "hard-cut-carry"
+      },
+      "job": "number",
+      "showpiece": ""
+    },
+    {
+      "say": "Your phone reads a shared list of the world's time zone rules,",
+      "keyWords": "A shared list of clock rules",
+      "happens": "A glowing thread runs from the phone's clock through the wall to a huge open rulebook, a page of clock rules for every country.",
+      "material": "graphic",
+      "medium": "cutaway",
+      "technique": "line-draw",
+      "change": {
+        "kind": "down",
+        "carry": "the phone's clock, its thread starting there",
+        "transition": "iris-lens-push"
+      },
+      "job": "mechanism",
+      "showpiece": "The reveal: the thread seen running into the rulebook is how the phone knows; line-work cutaway, the wall opened as the thread is drawn"
+    },
+    {
+      "say": "and a new edition goes out to your phone whenever those rules change.",
+      "keyWords": "New rules, new edition",
+      "happens": "A country's page is rewritten, a new edition of the rulebook slides in, and the thread carries it down to the phone's clock.",
+      "material": "graphic",
+      "medium": "document",
+      "technique": "diagram-assemble",
+      "change": {
+        "kind": "follow",
+        "carry": "the thread, carrying the new page",
+        "transition": "camera-follow"
+      },
+      "job": "process",
+      "showpiece": ""
+    },
+    {
+      "say": "[deadpan] Your oven has no list like that, so it just waits for you.",
+      "keyWords": "No list",
+      "happens": "The oven clock has no thread behind it: it blinks 2:00, an hour wrong, while the phone's clock already reads 1:00.",
+      "material": "graphic",
+      "medium": "type",
+      "technique": "split-compare",
+      "change": {
+        "kind": "up",
+        "carry": "the thread climbing back out to the phone",
+        "transition": "match-cut-outline"
+      },
+      "job": "compare",
+      "showpiece": ""
+    },
+    {
+      "say": "Sunday morning: trust your phone, fix the oven.",
+      "keyWords": "",
+      "happens": "A hand turns the oven clock back an hour; the camera settles on the phone's lock screen at 1:59 again, the first frame.",
+      "material": "graphic",
+      "medium": "type",
+      "technique": "callout-ring",
+      "change": {
+        "kind": "stay",
+        "carry": "",
+        "transition": "bookend"
+      },
+      "job": "loop",
+      "showpiece": ""
+    }
+  ],
+  "facts": [
+    {
+      "say": "In the UK the clocks go back one hour at 2am on Sunday 25 October.",
+      "tier": "story",
+      "source": "Clocks in the UK go back one hour at 2am on Sunday 25 October",
+      "ref": ""
+    },
+    {
+      "say": "Many oven, microwave and car clocks must be changed by hand.",
+      "tier": "story",
+      "source": "Many oven, microwave and car clocks do not, and will need to be changed by hand",
+      "ref": ""
+    },
+    {
+      "say": "The world's time zones and daylight saving rules are kept in one shared database, made for computer programs and operating systems.",
+      "tier": "known",
+      "source": "a collaborative compilation of information about the world's time zones and rules for observing daylight saving time, primarily intended for use with computer programs and operating systems",
+      "ref": "Tz database"
+    },
+    {
+      "say": "New editions of that database come out whenever the rules change, usually several times a year.",
+      "tier": "known",
+      "source": "New editions of the database and code are published as changes warrant, usually several times per year",
+      "ref": "Tz database"
+    }
+  ],
+  "anchor": null,
+  "caption": "How your phone knows the clocks go back this Sunday, while your oven stays an hour wrong\n\nPhones follow a shared list of the world's time zones and daylight saving rules, and a new edition goes out whenever those rules change. Ovens, microwaves and car clocks have no such list, so they wait for you.\n\nWhich clock in your home will be wrong on Sunday: the oven or the car?",
+  "hashtags": [
+    "#daylightsaving",
+    "#clocksgoback",
+    "#smartphone",
+    "#howitworks"
+  ],
+  "searchKeywords": "how does my phone know the time changed, daylight saving time, clocks go back, phone clock changes automatically, time zone database, tz database, why my oven clock is wrong, daylight saving rules, set clocks back",
+  "round": {
+    "concepts": [
+      {
+        "id": "A",
+        "concept": "A phone and an oven clock on a dark kitchen counter: the phone's clock rolls back along a glowing thread to a shared rulebook, while the oven, with no thread, stays an hour wrong.",
+        "lever": "contrarian"
+      },
+      {
+        "id": "B",
+        "concept": "Two phones on one nightstand at 1:59: one jumps back an hour, one is a watch nobody told.",
+        "lever": "contrast"
+      },
+      {
+        "id": "C",
+        "concept": "A relay of servers passes the hour change hand to hand until it lands on the lock screen.",
+        "lever": "journey"
+      }
+    ],
+    "pick": "A",
+    "wins": {
+      "A": 2,
+      "B": 1,
+      "C": 0
+    },
+    "level": {
+      "A": "beside",
+      "B": "below",
+      "C": "below"
+    },
+    "weaker": {
+      "B": "two still phones carry no motion",
+      "C": "the servers are abstract boxes"
+    },
+    "hook": {},
+    "sheets": []
+  }
+}

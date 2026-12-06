@@ -1,0 +1,117 @@
+<section class="unit chapter" id="workflow" data-num="17" data-part="D" data-title="The workflow in Claude Code" data-sub="A project that remembers your rules, a command per step, and your plan's limits">
+<header class="ch-head">
+  <span class="num">Chapter 17</span>
+  <h1>The workflow in Claude Code</h1>
+  <p class="lede">Claude Code works best when the rules live in files and each step is its own short session. Every output should land on disk where the next step can read it. Set the project up once, and every reel after the first starts from your best decisions instead of the model's defaults.</p>
+</header>
+
+<h2>The project</h2>
+<pre>reels/
+  CLAUDE.md                  <span class="c"># your channel's rules: read by every session</span>
+  references.md              <span class="c"># study sheets (chapter 15)</span>
+  .claude/commands/          <span class="c"># one slash command per step (below)</span>
+  .claude/agents/judge.md    <span class="c"># a fresh-eyed judge (chapter 16)</span>
+  shared/
+    fonts/  styles.css       <span class="c"># the type system, colours, accent</span>
+    safe-zone.png            <span class="c"># overlay for previews (chapter 13)</span>
+    check-facts.mjs  commons-licence.mjs  make-srt.mjs  finish.sh
+  2026-10-24-copied-keys/    <span class="c"># one folder per reel</span>
+    facts.json  sheet.md  script.md  pictures.md  credits.json
+    stills/  material/  lines/line-01 ... line-09/
+    voice.wav  words.json  captions.srt  master.wav
+    reel.mp4  sheet.png  hook.png  retell.md  judge-1.md</pre>
+<p>Put the whole thing in git and commit after every step. When a later change breaks something, <code>git diff</code> shows exactly what moved, and Claude can put it back.</p>
+
+<h2>CLAUDE.md: the rules every session reads</h2>
+<p>Claude Code reads <code>CLAUDE.md</code> at the start of every session in the project. Keep it to about a page. Make it specific and use numbers. This is where the guide's rules become your defaults:</p>
+<pre># Reels for [CHANNEL]
+Audience: [who, in one line]. Panel: see panel.md.
+## Story
+- One viewer's question per reel; one idea; the mechanism shown in steps;
+  the payoff is something the viewer can do or check.
+- Every number, name and quote comes from facts.json with a verbatim span.
+  Run shared/check-facts.mjs after any change to the script.
+- Never write: "not X, it's Y", stacked fragments, "here's the catch",
+  "let that sink in", setup questions, calls to action, hype words.
+## Picture
+- 1080x1920, 30 fps. Key words inside x 65-1015, y 270-1250.
+- Faces: [DISPLAY] for key words, [TEXT] for captions. Never Inter,
+  Roboto, Montserrat, Poppins or any face not in shared/fonts.
+- Colours: [actor colours]; accent [HEX], under a tenth of the frame.
+- No stock people, no glowing tech cliches, no crossfades, no linear eases.
+- Material: CC0, CC BY or public domain only, checked per file, logged
+  in credits.json. Never BY-SA, NC, ND, stock-site licences or video sites.
+## Sound
+- -14 LUFS, true peak -1 dBTP; voice 6 dB over the music everywhere.
+## Process
+- One line = one composition = one clip. Render a line, check it, commit.
+- Never judge your own render; the judge agent does.</pre>
+
+<h2>A command per step</h2>
+<p>A file in <code>.claude/commands/</code> becomes a slash command. <code>.claude/commands/research.md</code> is <code>/research</code>. Whatever you type after the command arrives in the file as <code>$ARGUMENTS</code>. Put each prompt from this guide in its own command, with the reel's folder as the argument:</p>
+<pre><span class="c">&lt;!-- .claude/commands/research.md --&gt;</span>
+---
+description: Research the reel's question into facts.json and sheet.md
+---
+Reel folder: $ARGUMENTS. Read $ARGUMENTS/question.md.
+[the research prompt from chapter 3]
+Then run: node shared/check-facts.mjs $ARGUMENTS/facts.json
+and fix or remove every MISSING line before you stop.</pre>
+
+<h3>A judge that has never seen the work</h3>
+<p>A file in <code>.claude/agents/</code> defines a subagent. It runs in its own context, so it has not seen the build. You can also limit it to reading.</p>
+<pre><span class="c">&lt;!-- .claude/agents/judge.md --&gt;</span>
+---
+name: judge
+description: Judges a rendered reel from its contact sheet and hook strip. Use after every render.
+tools: Read, Glob
+---
+[the judge prompt from chapter 16]
+Write nothing but your judgement. You have not seen the script.</pre>
+
+<div class="avoid">
+<h2>One reel, step by step</h2>
+<table class="compact">
+  <tr><th style="width:6mm">#</th><th style="width:34mm">Step</th><th style="width:26mm">Command</th><th>Out</th><th style="width:12mm">Ch.</th></tr>
+  <tr><td>1</td><td>Gather and pick the question</td><td><code>/question</code></td><td>items, panel verdicts, question.md</td><td>2</td></tr>
+  <tr><td>2</td><td>Research</td><td><code>/research</code></td><td>facts.json (checked), sheet.md</td><td>3</td></tr>
+  <tr><td>3</td><td>Hooks</td><td><code>/hooks</code></td><td>8 hooks, 3 kept, one chosen by you</td><td>4</td></tr>
+  <tr><td>4</td><td>Script</td><td><code>/script</code></td><td>script.md, checked against facts</td><td>5</td></tr>
+  <tr><td>5</td><td>Picture plan, stills</td><td><code>/pictures</code></td><td>pictures.md, stills/, judged</td><td>6, 16</td></tr>
+  <tr><td>6</td><td>Material</td><td><code>/material</code></td><td>material/, credits.json</td><td>8</td></tr>
+  <tr><td>7</td><td>Voice</td><td>your mic, or a script</td><td>voice.wav, words.json, diffed</td><td>11</td></tr>
+  <tr><td>8</td><td>Build each line</td><td><code>/build line-03</code></td><td>lines/line-03/, its clip, a strip</td><td>7, 10</td></tr>
+  <tr><td>9</td><td>Music, effects, mix</td><td><code>/mix</code></td><td>beats.json, master.wav</td><td>12, 13</td></tr>
+  <tr><td>10</td><td>Finish</td><td><code>/finish</code></td><td>reel.mp4, sheet.png, hook.png</td><td>14</td></tr>
+  <tr><td>11</td><td>Retell and judge</td><td>the judge agent</td><td>retell.md, judge-1.md</td><td>16</td></tr>
+  <tr><td>12</td><td>Fix, at most twice</td><td><code>/fix</code></td><td>new clips, judge-2.md</td><td>16</td></tr>
+</table>
+</div>
+
+<h2>Spending your plan well</h2>
+<p>Every message in a session carries the whole conversation so far, so long sessions cost a lot. A reel made in one endless session can use up a plan's window long before it is finished.</p>
+<ul>
+  <li><b>One step, one session.</b> Start fresh (<code>/clear</code>) between steps. The files carry everything the next step needs. The chat history only adds cost.</li>
+  <li><b>Point at files instead of pasting them.</b> "Read script.md" costs a fraction of pasting it, and it stays current.</li>
+  <li><b>Show small pictures.</b> A 216-pixel-wide contact sheet tells a judge almost everything a full-resolution frame does, at a fraction of the cost.</li>
+  <li><b>Run long renders yourself</b> in your own terminal. A render watched from inside a session spends usage while it waits, and each retry spends more.</li>
+  <li><b>Use the strongest model where judgement matters</b> (the question, the hook, the script, the judge) and a lighter one for mechanical edits. <code>/model</code> switches models mid-project.</li>
+  <li><b>Plan before building.</b> Plan mode (Shift+Tab) has Claude lay out a line's build before it writes code. That costs less than undoing a wrong build.</li>
+  <li><b>Watch the meter.</b> <code>/usage</code> shows where you are in your plan's limits. Start a heavy build just after the window resets. Avoid starting one just before a reset.</li>
+</ul>
+
+<div class="ending">
+<div class="limits">
+  <span class="label">Where it breaks by hand</span>
+  <ul>
+    <li><b>You are the scheduler.</b> There are twelve steps, and each is a session you start, feed, read and approve. The tool does the typing. The reel still takes your whole attention for most of a day.</li>
+    <li><b>Using up the plan.</b> Long build sessions, render retries and second judge rounds add up. A limit that arrives mid-build leaves a half-made reel until it resets.</li>
+    <li><b>The setup decays.</b> Rules you added to CLAUDE.md after reel three are missing from the commands you wrote for reel one. The project drifts unless you maintain it like code.</li>
+  </ul>
+</div>
+<div class="cf">
+  <span class="label">How Content Factory handles this</span>
+  <p>One Claude Code session on your own plan directs each reel through all twelve steps, in its own process on your computer, with the factory's tools and library in hand. You set up your channel once (audience, voice, look) in a local studio app. There you choose whether it stops at checkpoints for you or runs on. When the plan's limit is reached, it waits for the reset and resumes the same session where it stopped. A limit more than six hours away stops the run, its work kept. Posting to Instagram stays off until you switch it on. In our last two runs a reel took about 9 to 9.5 hours of work and about two five-hour Claude plan windows. An outline board you approve first, when you ask for one, takes roughly 1.5 to 2 hours.</p>
+</div>
+</div>
+</section>

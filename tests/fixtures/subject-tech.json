@@ -1,0 +1,34 @@
+{
+ "about": "The subject this suite's fixtures are about (fixtures/article.json and fixtures/treatment.json): AI and the tech people use, as a fork would set it in config.js. tests/subject.test.js checks the director's skill names none of its words.",
+ "subject": {
+  "scope": "AI or the tech people use: their phone, their apps, ChatGPT and the AI tools they use, the internet, and their money, privacy, job or safety where tech touches it",
+  "nearMisses": "health, the body, the brain, general science, sport, celebrity",
+  "commonWords": [
+   "AI",
+   "code",
+   "codes",
+   "engineer",
+   "engineers",
+   "engineering",
+   "developer",
+   "developers"
+  ],
+  "viewerWorld": [
+   "your phone",
+   "your voice",
+   "your bill",
+   "the AI you use"
+  ],
+  "stakes": "your phone, your apps, your AI tools, or your money, privacy, job, home or safety",
+  "classes": {
+   "under-the-hood": "how the tech you touch works",
+   "your-ai": "what the AI you use actually does",
+   "myth": "what you believed about your tech",
+   "stakes": "your money, privacy, job or safety",
+   "hidden-cost": "what it really costs: power, water, your data",
+   "scale": "a number of tech landed on you",
+   "spectacle": "an AI or robot demo made legible",
+   "use-today": "a thing you can do with your tech today"
+  }
+ }
+}

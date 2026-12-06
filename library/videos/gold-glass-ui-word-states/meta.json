@@ -1,0 +1,25 @@
+{
+  "title": "Editing is dead (glass UI, a state change per word)",
+  "source": "instagram",
+  "url": "https://www.instagram.com/p/Deo7ayjiFVh/",
+  "author": "RENDER WITH ME (@render_with_me)",
+  "model": "unknown (claims Claude, from one typed line)",
+  "engine": "after-effects",
+  "formats": [
+    "reel"
+  ],
+  "tags": [
+    "ui",
+    "glass",
+    "sfx",
+    "grid"
+  ],
+  "score": 5,
+  "role": "bar",
+  "why": "Premium dark UI motion: glass panels over dim graded photos inside one locked grid, a light grotesk headline with only the stressed word in white; every spoken word changes an object's state, each with its own small sound, and near silence before the reveal.",
+  "video": "video.mp4",
+  "study": {
+    "by": "old",
+    "heard": true
+  }
+}

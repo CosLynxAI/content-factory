@@ -1,0 +1,27 @@
+{
+  "title": "One real edit filmed off a monitor (film-quote hook, flash glitch, handheld whip pans, serif end cards)",
+  "source": "x",
+  "url": "https://x.com/_adishj/status/1973432845436854418",
+  "author": "Adish Jain ☕️ (@_adishj)",
+  "model": "unknown",
+  "engine": "unknown",
+  "formats": [
+    "reel"
+  ],
+  "tags": [
+    "filmed-screen",
+    "whip-pan",
+    "film-quote-hook",
+    "flash-glitch",
+    "serif-end-card"
+  ],
+  "score": 5,
+  "role": "bar",
+  "why": "A borrowed film close-up holds a whole line of glowing yellow serif words, then burns out through a white flash and an inverted glitch into a brain scan, an eye and a desk. After that the real editor is filmed off a monitor doing one job from upload to export, with whip-scrolls and pushes carried across cuts on the music's grid, small UI clicks, and a filtered drop under black serif cards.",
+  "video": "video.mp4",
+  "sha256": "eb2ac8934b95e793236c7ac9190be736015381f8c696fbf05982606ac161f6e7",
+  "study": {
+    "by": "cli",
+    "heard": true
+  }
+}

@@ -1,0 +1,61 @@
+{
+ "note": "The clips the plates draw through, made on first need by lib/bench/plates.js clipRecipes into bench/plates/fetched/ (ignored by git): a licensed video file (its address, the sha1 of the very file whose licence was read, its licence and credit as its file page states them) cut to a stretch; then each `lift` argument list run through the lift gate (a clip matte, a track). Credited in THIRD_PARTY.md.",
+ "clips": {
+  "talk": {
+   "source": "https://commons.wikimedia.org/wiki/File:I_Am_CDC_-_Kimberly_Nguyen.webm",
+   "file": "https://upload.wikimedia.org/wikipedia/commons/3/34/I_Am_CDC_-_Kimberly_Nguyen.webm",
+   "sha1": "7929baa8ac764bdef7fa39b6ab27d901efdd57ab",
+   "licence": "Public domain (PD-USGov-HHS-CDC: a work of the US federal government)",
+   "credit": "\"I Am CDC - Kimberly Nguyen\" by the Centers for Disease Control and Prevention, Wikimedia Commons",
+   "from": 8,
+   "seconds": 2,
+   "vf": "fps=30,crop=810:1080:585:0",
+   "lift": [
+    []
+   ]
+  },
+  "laptop": {
+   "source": "https://commons.wikimedia.org/wiki/File:Lenovo_ThinkPad_X13_*360_degrees*.webm",
+   "file": "https://upload.wikimedia.org/wikipedia/commons/6/6a/Lenovo_ThinkPad_X13_%2A360_degrees%2A.webm",
+   "sha1": "6806fa555af5ce0890ff3f9def55414582db547e",
+   "licence": "CC BY 3.0 (https://creativecommons.org/licenses/by/3.0/)",
+   "credit": "\"Lenovo ThinkPad X13 *360 degrees*\" by LaptopMedia, Wikimedia Commons",
+   "from": 16.5,
+   "seconds": 2,
+   "vf": "fps=30,scale=720:540",
+   "lift": [
+    [],
+    [
+     "--track",
+     "59,137 382,47 393,214 98,287",
+     "--as",
+     "screen"
+    ],
+    [
+     "--follow",
+     "252,293,56,44",
+     "--as",
+     "key"
+    ],
+    [
+     "--flow"
+    ]
+   ]
+  },
+  "court": {
+   "source": "https://commons.wikimedia.org/wiki/File:Jerusalem_Old_City_-_Pan_and_Zoom_from_Tower_of_David_High_Points_4K.webm",
+   "file": "https://upload.wikimedia.org/wikipedia/commons/transcoded/f/f7/Jerusalem_Old_City_-_Pan_and_Zoom_from_Tower_of_David_High_Points_4K.webm/Jerusalem_Old_City_-_Pan_and_Zoom_from_Tower_of_David_High_Points_4K.webm.480p.vp9.webm",
+   "sha1": "f6176749ef3d84f5255217efa333171cf8b3fb24",
+   "licence": "CC BY 3.0 (https://creativecommons.org/licenses/by/3.0/)",
+   "credit": "\"Jerusalem Old City - Pan and Zoom from Tower of David High Points 4K\" by YeshuaAgapao, Wikimedia Commons (its 480p transcode)",
+   "from": 50,
+   "seconds": 3,
+   "vf": "fps=30",
+   "lift": [
+    [
+     "--camera"
+    ]
+   ]
+  }
+ }
+}

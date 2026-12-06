@@ -1,0 +1,98 @@
+{
+  "version": 1,
+  "os": [
+    "Windows 10 or 11",
+    "macOS (Apple Silicon, or an Intel Mac with a dedicated GPU; Metal's render speed is not yet measured on a Mac)",
+    "Linux (Debian or Ubuntu, Fedora or Arch, with the GPU's own driver)"
+  ],
+  "memoryGb": 16,
+  "gpu": "a dedicated GPU (NVIDIA, AMD or Intel Arc) or an Apple M-series chip; a laptop's integrated GPU renders several times slower, and software drawing takes hours",
+  "gpuPatterns": {
+    "dedicated": "nvidia|geforce|quadro|\\brtx\\b|radeon (rx|pro)|\\barc(\\(tm\\))? a\\d|apple m\\d",
+    "software": "microsoft basic|swiftshader|llvmpipe|virtualbox|vmware|parallels|hyper-v"
+  },
+  "diskFreeGb": 40,
+  "runFreeGb": 25,
+  "renderMinutes": 30,
+  "tools": {
+    "node": "22.12.0",
+    "installedBySetup": [
+      "bun",
+      "ffmpeg",
+      "Google Chrome",
+      "Claude Code",
+      "Node.js",
+      "Git",
+      "yt-dlp",
+      "the Visual C++ runtime (on Windows)"
+    ],
+    "optional": [
+      "Demucs (about 2 GB with PyTorch): the sound study and the sound judge hear stems"
+    ]
+  },
+  "plan": {
+    "name": "a Claude Pro, Max or Ultra plan",
+    "note": "on Max and Ultra the studio runs Claude Opus 5.5 at xhigh and high effort; on Pro one step lower, at high and medium, so a reel fits its limits; a plan's limit pauses a reel part-way and it goes on when the limit resets",
+    "measured": false
+  },
+  "reel": {
+    "hours": [
+      9,
+      9.5
+    ],
+    "windows": [
+      2,
+      2.1
+    ],
+    "usd": [
+      118,
+      141
+    ],
+    "measured": true,
+    "language": "English unless the channel file sets another (an ElevenLabs or OpenRouter key narrates in many languages; the free voice on your computer is English only)"
+  },
+  "use": "free and open source (MIT): make reels for your own brands or for clients",
+  "reference": "on a laptop RTX 4050 a 60 s reel renders in about 5 minutes; npm run doctor times your computer",
+  "rows": [
+    [
+      "System",
+      "Windows 10 or 11; macOS (Apple Silicon, or an Intel Mac with a dedicated GPU; Metal's render speed is not yet measured on a Mac); Linux (Debian or Ubuntu, Fedora or Arch, with the GPU's own driver)"
+    ],
+    [
+      "Memory",
+      "16 GB"
+    ],
+    [
+      "GPU",
+      "a dedicated GPU (NVIDIA, AMD or Intel Arc) or an Apple M-series chip; a laptop's integrated GPU renders several times slower, and software drawing takes hours"
+    ],
+    [
+      "Disk",
+      "40 GB free at install: a run needs 25 GB of it free, because a render spools up to 20 GB of frames"
+    ],
+    [
+      "Render speed",
+      "on a laptop RTX 4050 a 60 s reel renders in about 5 minutes; npm run doctor times your computer; a render may take 30 minutes, and a make that cannot finish one says so before it spends anything"
+    ],
+    [
+      "Tools",
+      "Node.js 22.12.0 or newer, bun, ffmpeg, Google Chrome, Claude Code, Git, yt-dlp, the Visual C++ runtime (on Windows): npm run setup installs each for you; optional: Demucs (about 2 GB with PyTorch): the sound study and the sound judge hear stems"
+    ],
+    [
+      "Claude",
+      "a Claude Pro, Max or Ultra plan; on Max and Ultra the studio runs Claude Opus 5.5 at xhigh and high effort; on Pro one step lower, at high and medium, so a reel fits its limits; a plan's limit pauses a reel part-way and it goes on when the limit resets"
+    ],
+    [
+      "Time and cost",
+      "about 9 to 9.5 hours of work and about 2 to 2.1 five-hour Claude plan windows a reel ($118 to $141 at API prices), measured on our last two reels; a smaller plan's window holds less. It runs unattended and pauses and resumes across plan windows by itself, so a reel can take longer than that from start to finish"
+    ],
+    [
+      "Language",
+      "English unless the channel file sets another (an ElevenLabs or OpenRouter key narrates in many languages; the free voice on your computer is English only)"
+    ],
+    [
+      "Use",
+      "free and open source (MIT): make reels for your own brands or for clients"
+    ]
+  ]
+}

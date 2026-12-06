@@ -1,0 +1,196 @@
+{
+  "kit": "props",
+  "cards": [
+    "props-disc",
+    "props-plates",
+    "props",
+    "ransom"
+  ],
+  "hash": "vd6sk4",
+  "parts": [
+    {
+      "part": "word-prop",
+      "move": "strike",
+      "takes": [
+        "photo",
+        "object",
+        "person",
+        "type"
+      ],
+      "job": "the viewer notices each key word become a real thing because the thing lands on its saying",
+      "fails": "Reads wrong on a diagram, a logo or a prop under 160 px; a plain cut to the real thing in use does better.",
+      "code": "engine/src/engine/graphics/props.ts propPrint | engine/src/engine/graphics/props.ts propReads | engine/src/engine/graphics/props.ts prop | engine/src/engine/graphics/statement.ts wordPair | engine/src/engine/graphics/props.ts wordBeats | engine/src/engine/graphics/props.ts beatAt | HF.arc | kit props --alpha",
+      "composes": [
+        "a lift cut-out of the line's own thing",
+        "the brand's logo or product as the prop",
+        "a tracked point in footage",
+        "the cut peeled or ripped as paper",
+        "a ransom or typed tile word as the key word"
+      ],
+      "covers": [
+        "word props"
+      ],
+      "carry": [
+        "A vintage television cut out of its photo pops in on an accent disc",
+        "\"content\" riding over its foot",
+        "\"consistent\" tucked under it",
+        "a tiny \"clear\"",
+        "the halftone alarm clock drops in and bounces over \"results\"",
+        "a tiny \"no\" tucked over its left shoulder",
+        "an engraved alarm clock printed in halftone, its face in the accent",
+        "a heavy \"plan\"",
+        "a tiny \"ignored\"",
+        "a man with a megaphone swings in from the top-left corner over \"strategy\"",
+        "\"but with\" tucked on it",
+        "a vintage television rising in the bottom-right corner"
+      ],
+      "look": "Heavy word high, halftone cut-out big under it on a flat band or disc, tiny modifier tucked on the word's corner; a new beat hard cut on each key word."
+    },
+    {
+      "part": "word-plates",
+      "move": "push",
+      "takes": [
+        "photo",
+        "object",
+        "footage",
+        "person"
+      ],
+      "job": "the viewer notices the line's rhythm as pictures because a new real picture cuts on each stressed word",
+      "fails": "Reads as noise when words come faster than 0.3 s or pictures merely illustrate; holding one real picture through the line does better.",
+      "code": "engine/src/engine/graphics/props.ts wordPlates | engine/src/engine/graphics/props.ts platePrint | engine/src/engine/graphics/props.ts drawWordPlate | engine/src/engine/graphics/props.ts plateRects | engine/src/engine/graphics/props.ts wordBeats | engine/src/engine/graphics/props.ts beatAt | kit props-plates --alpha",
+      "composes": [
+        "the line's own photos and cut-outs",
+        "frames of a moving clip as plates",
+        "one held anchor: a topic pill or a carried cut-out",
+        "a word prop as the cut-out plate"
+      ],
+      "covers": [
+        "word plates"
+      ],
+      "carry": [
+        "cash full bleed",
+        "a dollar framed on black",
+        "two trading floors stacked",
+        "a cut-out quarter on paper",
+        "a 2x2 of vault, card, servers and phone on \"everywhere\"",
+        "a phone full bleed",
+        "every photo under one grade",
+        "the pill naming the topic held over them all"
+      ],
+      "look": "Pill held top, the stressed word under it, then one picture per word switching full bleed, framed, stacked pair, cut-out on paper, 2x2 grid."
+    },
+    {
+      "part": "gobo-light",
+      "move": "hold",
+      "takes": [
+        "object",
+        "type",
+        "drawn",
+        "photo"
+      ],
+      "job": "the viewer notices cut-outs and words share one room because one window's light falls across them all",
+      "fails": "Reads wrong over footage that has its own light, or with shadows cast another way; the picture's own light held plain does better.",
+      "code": "engine/src/engine/graphics/props.ts goboGround | engine/src/engine/graphics/props.ts goboLight",
+      "composes": [
+        "any kit's cut-outs and words laid on a flat set",
+        "castShadow reading the same light",
+        "a torn print on paper"
+      ],
+      "covers": [],
+      "carry": [
+        "lit by soft blind bars",
+        "under leaf shadow",
+        "on a grey ground with one streak of light"
+      ],
+      "look": "Diagonal blind bars, a leaf spray or one streak drifting slowly across the whole frame, drawn over the props and words as well as under them."
+    },
+    {
+      "part": "ransom-note",
+      "move": "reveal",
+      "takes": [
+        "type",
+        "photo",
+        "footage"
+      ],
+      "job": "the viewer notices a threat or confession because each letter is cut from a different print",
+      "fails": "Reads as a gimmick on a line that is no threat, secret or demand, or past three short lines; plain heavy type does better.",
+      "code": "engine/src/engine/graphics/props.ts tiles | engine/src/engine/graphics/props.ts tilesWidth | kit ransom --alpha",
+      "composes": [
+        "letters cut from the story's own photos",
+        "a tracked point in footage",
+        "a path the tiles follow",
+        "a torn piece or any picture under it",
+        "the cut peeled or ripped as paper"
+      ],
+      "covers": [
+        "ransom note"
+      ],
+      "carry": [
+        "WE HAVE",
+        "YOUR",
+        "DATA",
+        "\"noteWord\":\"have\"",
+        "a condensed headline, a Didone, a fat serif, a typed slip",
+        "newsprint, yellow and black card, a red-inked page",
+        "each its own size, case, cut and tilt, landing letter by letter"
+      ],
+      "look": "Three short centred lines of mismatched letter tiles stacked high, landing letter by letter, the last line pasted over the top edge of a print below."
+    },
+    {
+      "part": "typed-label",
+      "move": "hold",
+      "takes": [
+        "type",
+        "photo",
+        "object",
+        "footage"
+      ],
+      "job": "the viewer notices what a picture is because a plain typed slip is stuck on it",
+      "fails": "Reads wrong when it says what the picture already shows or covers its subject; the picture held without a label does better.",
+      "code": "engine/src/engine/graphics/props.ts tiles",
+      "composes": [
+        "a torn print",
+        "any photo or clip",
+        "a word prop",
+        "a tracked point in footage"
+      ],
+      "covers": [
+        "typed tiles"
+      ],
+      "carry": [
+        "a plain typed label slip",
+        "\"labelWord\":\"nineteen\""
+      ],
+      "look": "Small white typed slips word by word, right-aligned across the lower part of the print, landing on their word."
+    },
+    {
+      "part": "torn-print",
+      "move": "hold",
+      "takes": [
+        "photo",
+        "screen",
+        "page",
+        "post",
+        "object"
+      ],
+      "job": "the viewer notices a picture as physical evidence because it is printed, torn and taped down by hand",
+      "fails": "Reads wrong on a live screen or a clean product shot that must look current; the picture cut in full frame does better.",
+      "code": "engine/src/engine/graphics/props.ts paperGround | engine/src/engine/graphics/props.ts print | engine/src/engine/graphics/props.ts tape | engine/src/engine/graphics/props.ts lay | engine/src/engine/graphics/props.ts boil",
+      "composes": [
+        "a ransom line pasted over it",
+        "a typed label",
+        "a screenshot or page capture as the print",
+        "a word prop beside it"
+      ],
+      "covers": [
+        "paper collage"
+      ],
+      "carry": [
+        "A ransom note pasted up on a kraft table",
+        "the photo of a Commodore PET printed as a halftone, torn and taped"
+      ],
+      "look": "One halftone print, tilted slightly with torn edges, dropped onto the table under the note, taped at opposite corners, boiling gently."
+    }
+  ],
+  "not_parts": []
+}

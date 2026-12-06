@@ -1,0 +1,167 @@
+{
+  "kit": "close-lockup",
+  "cards": [
+    "close-lockup"
+  ],
+  "hash": "11gq7x6",
+  "parts": [
+    {
+      "part": "close",
+      "move": "hold",
+      "takes": [
+        "object",
+        "photo",
+        "type"
+      ],
+      "job": "the viewer notices the product's line as the last word because it lands large on the final hit",
+      "fails": "Mid-film, or with no line the product says itself: the name alone reads as a logo card; hold the product's last shot instead.",
+      "code": "engine/src/engine/graphics/closeLockup.ts closeLockup | HF.closeLockup | kit close-lockup --alpha",
+      "composes": [
+        "the beat's own last footage, still running",
+        "a Stage",
+        "a map",
+        "the Board pulled out",
+        "the brand's symbol or wordmark picture"
+      ],
+      "covers": [
+        "closeLockup",
+        "on"
+      ],
+      "carry": [
+        "Lumen",
+        "Every clock in the house, right",
+        "lumen.example/app",
+        "Set it once",
+        "media/count-mark.png",
+        "media/prop-clock.png"
+      ],
+      "look": "Symbol and wordmark small at the safe area's left edge, the line large beneath, a rule, address left and verb right, the clock cropped by the frame's foot."
+    },
+    {
+      "part": "motif-land",
+      "move": "carry",
+      "takes": [
+        "object",
+        "photo",
+        "drawn"
+      ],
+      "job": "the viewer notices the film's recurring object return because it converges and settles cropped on the final hit",
+      "fails": "When the object never appeared earlier it reads as decoration; with no music hit to land on, a plain cut to the object holds",
+      "code": "engine/src/engine/graphics/closeLockup.ts closeLockup | engine/src/engine/media.ts loadImage",
+      "composes": [
+        "a cut-out object from the beat's material",
+        "a vault cut-out",
+        "the brand's symbol as a huge cropped mark",
+        "a photo of the film's recurring place"
+      ],
+      "covers": [
+        "closeLockup"
+      ],
+      "carry": [
+        "media/prop-clock.png",
+        "the film's clock converges and lands on the music's hit",
+        "cropped by the frame's foot"
+      ],
+      "look": "An engraved alarm clock filling the lower half, bleeding off the bottom and both sides, under the type block."
+    },
+    {
+      "part": "over-picture",
+      "move": "carry",
+      "takes": [
+        "footage",
+        "screen",
+        "photo"
+      ],
+      "job": "the viewer notices the film alive under the sign-off because its last picture keeps moving beneath the line",
+      "fails": "Over busy footage the small print drowns; when the picture fights the line, hold the footage alone and let the voice close.",
+      "code": "engine/src/engine/graphics/closeLockup.ts closeLockup | kit close-lockup --alpha",
+      "composes": [
+        "the hero footage still running",
+        "a Stage",
+        "a map",
+        "the Board pulled out",
+        "a platform's end screen on a wide film"
+      ],
+      "covers": [
+        "closeLockup",
+        "on",
+        "inset"
+      ],
+      "carry": [
+        "Lumen",
+        "Every clock in the house, right"
+      ],
+      "look": "The demo lays it on a plain paper sheet; over a wide film the block holds the left half and the motif the right, sides kept clear."
+    },
+    {
+      "part": "line-key",
+      "move": "reveal",
+      "takes": [
+        "type"
+      ],
+      "job": "the viewer notices the stressed word because it alone changes weight as the line rises word by word",
+      "fails": "With a long line or two stressed words it reads as a slide; a plain hold of the line set once reads faster.",
+      "code": "engine/src/engine/graphics/closeLockup.ts closeLockup | HF.reveal",
+      "composes": [
+        "the product's own line",
+        "a quoted claim from the beat's script",
+        "a ruled footer of address and verb"
+      ],
+      "covers": [
+        "closeLockup"
+      ],
+      "carry": [
+        "Every clock in the house, right",
+        "right",
+        "the line rises word by word large with its key word in the key face and the accent"
+      ],
+      "look": "Three wrapped lines set large left-aligned, the last word in a lighter serif, a thin rule drawing under them."
+    },
+    {
+      "part": "button",
+      "move": "strike",
+      "takes": [
+        "type"
+      ],
+      "job": "the viewer notices the sign-off end because one small mark pops after the line on its own sound",
+      "fails": "Without its sound or off the music's beat it reads as a stray dot; leave the line unpunctuated and cut on the beat.",
+      "code": "engine/src/engine/graphics/closeLockup.ts closeLockup | HF.cue",
+      "composes": [
+        "the end of any large line",
+        "a call to action's verb phrase",
+        "a sound cue on the music's beat"
+      ],
+      "covers": [
+        "closeLockup"
+      ],
+      "carry": [
+        "an accent full stop pops as the button",
+        "Set it once"
+      ],
+      "look": "A square full stop after the line's last word, popping last, after the footer."
+    },
+    {
+      "part": "seam",
+      "move": "transform",
+      "takes": [
+        "type",
+        "object"
+      ],
+      "job": "the viewer notices the reel restart because everything leaves in the last half second toward the opening frame",
+      "fails": "When the opening frame differs from where it leaves to, the jump reads as a glitch; hold the close and end on a cut.",
+      "code": "engine/src/engine/graphics/closeLockup.ts closeLockup | engine/src/engine/graphics/params.ts boolParam",
+      "composes": [
+        "any closing frame",
+        "the film's frame 0 picture"
+      ],
+      "covers": [
+        "closeLockup"
+      ],
+      "carry": [
+        "then it leaves in the last half second, back to the ground"
+      ],
+      "look": "Line, signature, footer and motif lift up and away together, leaving the bare paper sheet."
+    }
+  ],
+  "not_parts": []
+}

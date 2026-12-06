@@ -1,0 +1,244 @@
+{
+  "kit": "plotter",
+  "cards": [
+    "plotter"
+  ],
+  "hash": "oy98x1",
+  "parts": [
+    {
+      "part": "pen-plot",
+      "move": "reveal",
+      "takes": [
+        "drawn",
+        "object"
+      ],
+      "job": "the viewer notices each part inked as it is said because the pen reaches it on the word",
+      "fails": "When the subject has no real outline, boxes standing for steps read as a flowchart; hold on the real picture instead.",
+      "code": "engine/src/scenes/example-plotter.ts ExamplePlotter | engine/src/engine/graphics/ink.ts spark | engine/src/engine/graphics/ink.ts sparks | engine/src/engine/graphics/ink.ts smoothPts | engine/src/engine/graphics/ink.ts coilPts | engine/src/engine/graphics/ink.ts roundRect | engine/src/engine/graphics/ink.ts expandRows | engine/src/scenes/example-plotter.ts cog | HF.draw",
+      "composes": [
+        "the beat's own subject as gears, coils and smooth outlines",
+        "a spoken word per part",
+        "repeated cells, teeth or keys from one part",
+        "a cut-out's outline traced as a part"
+      ],
+      "covers": [
+        "ink"
+      ],
+      "carry": [
+        "A wind turbine plotted by a hot pen on a dark construction sheet",
+        "tower, nacelle, generator",
+        "three blades"
+      ],
+      "look": "The whole drawing laid faint first, then inked part by part back to front, centred under the head and running on past the caption band."
+    },
+    {
+      "part": "hero-section",
+      "move": "strike",
+      "takes": [
+        "drawn",
+        "object"
+      ],
+      "job": "the viewer notices the part the line turns on because only it is hatched, ringed and punched",
+      "fails": "When every part matters equally (a list, a lineup), one hatched part misleads; a plain hold on the whole reads truer.",
+      "code": "engine/src/scenes/example-plotter.ts hatchOf | engine/src/scenes/example-plotter.ts ring | engine/src/engine/util.ts pulse | engine/src/engine/graphics/ink.ts spark",
+      "composes": [
+        "any closed part of the beat's subject",
+        "a figure lettered off it",
+        "a dimension ruled across it",
+        "a gear or chip from another kit's drawing"
+      ],
+      "covers": [
+        "ink"
+      ],
+      "carry": [
+        "the hub (the hero, the compass round it)"
+      ],
+      "look": "A protractor swept round the hero, degrees figured every 30, a centre cross, section hatch at 45 degrees, a small zoom punch as it lands."
+    },
+    {
+      "part": "flow-ride",
+      "move": "carry",
+      "takes": [
+        "drawn",
+        "object"
+      ],
+      "job": "the viewer notices what the mechanism moves because the pen rides its path and pulses keep running",
+      "fails": "When nothing moves through the thing (a still object, a shape), a path with pulses invents motion; hold on the inked part.",
+      "code": "HF.flow | engine/src/engine/graphics/ink.ts spark | engine/src/engine/graphics/ink.ts sparks | engine/src/engine/util.ts ease",
+      "composes": [
+        "a drawn mechanism's parts",
+        "a wire, pipe or route in another kit's drawing",
+        "a spoken word that starts it",
+        "a name on a leader"
+      ],
+      "covers": [
+        "ink"
+      ],
+      "carry": [
+        "the power's path ridden by the pen from the wind through the hub and down the cable, pulses running on along it"
+      ],
+      "look": "Ridden after every part stands, an arrowhead at its end, three pulses looping on along it, its name lettered last; the pen never parks."
+    },
+    {
+      "part": "pen-lettering",
+      "move": "reveal",
+      "takes": [
+        "type"
+      ],
+      "job": "the viewer notices each word arrive stroke by stroke because the pen letters it and it cools behind",
+      "fails": "When the line is long or read fast, single-stroke capitals trail behind the voice; a plain cut to set type reads sooner.",
+      "code": "engine/src/engine/stroke.ts strokeText | engine/src/scenes/example-plotter.ts heatCss | engine/src/engine/graphics/ink.ts spark",
+      "composes": [
+        "a title of the beat's own words",
+        "a name on another kit's drawing",
+        "a figure underlined after it",
+        "stressed words held hot"
+      ],
+      "covers": [
+        "plotter type"
+      ],
+      "carry": [
+        "Wind into watts",
+        "the title lettered in technical capitals"
+      ],
+      "look": "Title across the top in one or two rows of capitals, as large as the width allows, its stressed word held in the accent."
+    },
+    {
+      "part": "leader-labels",
+      "move": "hold",
+      "takes": [
+        "drawn",
+        "object"
+      ],
+      "job": "the viewer notices which part is which because each name lands on a short leader off every line",
+      "fails": "When parts crowd past six, names drop or tangle; say them aloud over a plain hold, or cut close to one part.",
+      "code": "engine/src/engine/graphics/ink.ts inkLabels | engine/src/scenes/example-plotter.ts landOn | HF.labels",
+      "composes": [
+        "any drawn subject's outlines",
+        "a cut-out's edges as segments to avoid",
+        "the flow's path",
+        "a figure off the hero"
+      ],
+      "covers": [
+        "ink",
+        "plotter type"
+      ],
+      "carry": [
+        "each named on a leader"
+      ],
+      "look": "Capitals on bare paper either side of the drawing inside the words' area, at most six, the hero's first, none under the caption band."
+    },
+    {
+      "part": "code-listing",
+      "move": "carry",
+      "takes": [
+        "type",
+        "drawn"
+      ],
+      "job": "the viewer notices code becoming the drawing because each line lights as its shape is plotted",
+      "fails": "When the audience never reads code, a scrolling listing is noise beside the drawing; leave it out and hold the drawing.",
+      "code": "engine/src/scenes/example-plotter.ts ExamplePlotter | engine/src/engine/type.ts measure | engine/src/engine/palette.ts rgba | HF.type",
+      "composes": [
+        "a typed prompt line over it",
+        "each drawn part's own shape command",
+        "a title block's lettered cells"
+      ],
+      "covers": [
+        "plotter type"
+      ],
+      "carry": [
+        "the TikZ listing lighting up",
+        "Plot how a turbine makes power."
+      ],
+      "look": "Prompt typed over the title; four mono rows under it, the newest hot, left of a ruled title block of five cells."
+    },
+    {
+      "part": "figure-note",
+      "move": "strike",
+      "takes": [
+        "type"
+      ],
+      "job": "the viewer notices the figure because the pen letters it off the part it measures, then underlines it",
+      "fails": "When the figure is the whole point, a small note beside a drawing undersells it; cut to the number alone, large.",
+      "code": "engine/src/engine/stroke.ts strokeText | engine/src/engine/graphics/ink.ts inkLabels",
+      "composes": [
+        "the hero part of any drawing",
+        "a spoken figure's word",
+        "a ridden flow ending on it"
+      ],
+      "covers": [
+        "plotter type"
+      ],
+      "carry": [
+        "3 MW",
+        "'3 MW' lettered and underlined"
+      ],
+      "look": "One large figure on a leader off the hero, underlined by the pen once the flow is ridden."
+    },
+    {
+      "part": "dimension",
+      "move": "compare",
+      "takes": [
+        "drawn",
+        "object"
+      ],
+      "job": "the viewer notices a part's true size because a dimension is ruled across it, its value set beside",
+      "fails": "When the size means nothing to the viewer, a ruled value is clutter; leave it unsaid and hold the inked part.",
+      "code": "engine/src/scenes/example-plotter.ts ExamplePlotter | engine/src/engine/type.ts measure",
+      "composes": [
+        "any drawn part with a real measure",
+        "a tooth count on a gear",
+        "two parts set side by side"
+      ],
+      "covers": [
+        "ink"
+      ],
+      "carry": [],
+      "look": "Ruled above or under a wide part, right or left of a tall one, value in mono on clear paper, after the parts stand."
+    },
+    {
+      "part": "spark-ignition",
+      "move": "reveal",
+      "takes": [
+        "drawn"
+      ],
+      "job": "the viewer notices a precise drawing starting because axes and rays shoot out from one spark",
+      "fails": "When the beat must open on the real thing, axes igniting first delay it; cut straight to the picture.",
+      "code": "engine/src/engine/gl.ts FSPass | engine/src/engine/graphics/ink.ts spark | engine/src/engine/graphics/ink.ts sparks | engine/src/engine/util.ts pulse",
+      "composes": [
+        "any drawing set on the hero's centre",
+        "a chart's axes",
+        "another kit's drawn parts inked over it"
+      ],
+      "covers": [
+        "ink"
+      ],
+      "carry": [
+        "the axes shoot out of the spark"
+      ],
+      "look": "Origin at the hero's centre, axes across the field both ways numbered in tens, rays every 30 degrees, graph paper revealed outward, corner crop marks."
+    },
+    {
+      "part": "detail-inset",
+      "move": "push",
+      "takes": [
+        "drawn",
+        "object"
+      ],
+      "job": "the viewer notices how the key part works because it is drawn again enlarged, tied to its place",
+      "fails": "When the key part is a plain circle or stands alone, an enlarged box teaches nothing; push in on the drawing itself.",
+      "code": "engine/src/scenes/example-plotter.ts ExamplePlotter | engine/src/scenes/example-plotter.ts ring",
+      "composes": [
+        "the hero of any drawing with neighbours",
+        "a gear's hub",
+        "a valve or joint where parts meet"
+      ],
+      "covers": [
+        "ink"
+      ],
+      "carry": [],
+      "look": "A dashed circle round the hero, a leader down to a framed enlargement tucked under the drawing, below the caption band."
+    }
+  ],
+  "not_parts": []
+}

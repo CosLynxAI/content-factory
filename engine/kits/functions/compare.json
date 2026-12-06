@@ -1,0 +1,123 @@
+{
+  "kit": "compare",
+  "cards": [
+    "compare"
+  ],
+  "hash": "1i0xpmz",
+  "parts": [
+    {
+      "part": "divider-reveal",
+      "move": "reveal",
+      "takes": [
+        "photo",
+        "screen",
+        "page"
+      ],
+      "job": "the viewer notices what changed because the second state replaces the first inside one unmoving view",
+      "fails": "when the two pictures are not registered to one view: the edge exposes a mismatch; a plain cut between them does better.",
+      "code": "engine/src/engine/media.ts drawMedia | engine/src/engine/media.ts loadImage | engine/src/engine/util.ts keys | engine/src/engine/graphics/source.ts label | engine/src/engine/graphics/source.ts labelWidth",
+      "composes": [
+        "two captures of the same screen before and after an update",
+        "a page's old and new version",
+        "a short label for each state",
+        "a spoken word that triggers the sweep"
+      ],
+      "covers": [
+        "clipped media"
+      ],
+      "carry": [
+        "media/tower-day.jpg",
+        "media/tower-night-near.jpg",
+        "Day",
+        "Night",
+        "The tower by day and by night"
+      ],
+      "look": "Two same-view pictures stacked; a vertical rule sweeps from one edge to the other on its word, the second state uncovered behind it, a small label riding each side."
+    },
+    {
+      "part": "divider-seesaw",
+      "move": "compare",
+      "takes": [
+        "photo",
+        "screen",
+        "page"
+      ],
+      "job": "the viewer notices the difference between two states because the moving edge keeps both in view",
+      "fails": "when the difference is tiny or spread everywhere: the swaying edge distracts; holding the after alone under the voice does better.",
+      "code": "engine/src/engine/media.ts drawMedia | engine/src/engine/util.ts keys | engine/src/engine/motion.ts EASE | engine/src/engine/graphics/source.ts label",
+      "composes": [
+        "a product shot before and after an edit",
+        "a rival's screen against the subject's",
+        "labels naming each state",
+        "key words over both"
+      ],
+      "covers": [
+        "clipped media"
+      ],
+      "carry": [
+        "media/tower-day.jpg",
+        "media/tower-night-near.jpg",
+        "Day",
+        "Night"
+      ],
+      "look": "The rule rests at half, swings to 35% then 65% and back, 0.6 s each, both pictures always partly shown, labels shrinking as their side narrows."
+    },
+    {
+      "part": "flip-reveal",
+      "move": "transform",
+      "takes": [
+        "photo",
+        "screen",
+        "post",
+        "page"
+      ],
+      "job": "the viewer notices the answer because the guess is held first, then turns over into it",
+      "fails": "when the viewer has no reason to guess what is behind: the turn is a gimmick; a straight cut to the after does better.",
+      "code": "engine/src/engine/graphics/statement.ts flipCard | engine/src/engine/media.ts mediaCanvas | engine/src/engine/media.ts loadImage",
+      "composes": [
+        "a captured post turning to its outcome",
+        "a screen before and after",
+        "a question line held above it",
+        "the spoken word it turns on"
+      ],
+      "covers": [
+        "card flip"
+      ],
+      "carry": [
+        "media/tower-day.jpg",
+        "media/tower-night-near.jpg"
+      ],
+      "look": "One picture as a framed card centred under the key words, held, then turning over on its word to show the second picture."
+    },
+    {
+      "part": "said-line-over-pictures",
+      "move": "strike",
+      "takes": [
+        "type",
+        "photo",
+        "footage",
+        "screen"
+      ],
+      "job": "the viewer notices the claim because each word lands as it is spoken over the pictures",
+      "fails": "when the pictures carry the point alone or the line repeats the caption: words crowd them; holding the pictures with the voice does better.",
+      "code": "engine/src/engine/graphics/statement.ts drawStatement | engine/src/engine/graphics/statement.ts keyWordsSaid | engine/src/engine/graphics/statement.ts fitKeyWords | engine/src/engine/graphics/statement.ts statementBox | engine/src/engine/media.ts lumaUnder | engine/src/engine/legible.ts shadeFor",
+      "composes": [
+        "any picture or clip under it",
+        "a before-and-after sweep",
+        "an emphasised word the voice stresses"
+      ],
+      "covers": [],
+      "carry": [
+        "Lit after dark",
+        "dark"
+      ],
+      "look": "Up to six key words, two lines, in the upper third over a soft shade band, the emphasised word larger, each word landing as said."
+    }
+  ],
+  "not_parts": [
+    {
+      "call": "dot ground",
+      "why": "a dotted sheet behind the flipped card is decoration, not a move a beat uses; the film's look and HF.shot set what lies behind."
+    }
+  ]
+}

@@ -1,0 +1,119 @@
+{
+  "kit": "mograph",
+  "cards": [
+    "capability-mograph-cards",
+    "capability-mograph-pulse",
+    "capability-mograph"
+  ],
+  "hash": "35rj7p",
+  "parts": [
+    {
+      "part": "coverflow",
+      "move": "carry",
+      "takes": [
+        "photo",
+        "screen",
+        "page",
+        "post"
+      ],
+      "job": "the viewer notices which picture is meant because it turns square-on and sharp as named, others recede",
+      "fails": "With one picture that matters, or pictures unrelated to each other; a plain cut to that picture full-frame reads faster.",
+      "code": "engine/src/engine/mograph.ts coverflow | engine/src/engine/mograph.ts clone | engine/src/engine/stage.ts MediaPlane | engine/src/engine/stage.ts DepthOfField | kit capability-mograph-cards --alpha",
+      "composes": [
+        "the beat's own 3-9 captures, photos or pages",
+        "a kit's layer as each card's source (clone source)",
+        "a word timed to each step (HF.at)",
+        "a whoosh cue on each step (HF.cue)"
+      ],
+      "covers": [
+        "3D stage"
+      ],
+      "carry": [
+        "map",
+        "tower",
+        "coverflow",
+        "capability-mograph-cards"
+      ],
+      "look": "A row of cards in depth, the one in focus centred square-on and large, the rest turned 45 degrees away either side, smaller and soft; focus steps along the row."
+    },
+    {
+      "part": "field-build",
+      "move": "reveal",
+      "takes": [
+        "object",
+        "drawn",
+        "photo",
+        "person"
+      ],
+      "job": "the viewer notices a scale of many because copies rise outward from a single one, nearest first",
+      "fails": "When the figure itself matters or each item needs its own name; a hold on the real number counting (HF.count) does better.",
+      "code": "engine/src/engine/mograph.ts InstancedField | engine/src/engine/mograph.ts clone | engine/src/engine/stage.ts World | engine/src/engine/mograph.ts orbitShots | engine/src/engine/shots.ts Shots | kit capability-mograph --alpha",
+      "composes": [
+        "the beat's own object or logo as the copy (clone source)",
+        "cards or avatars from one texture (atlas)",
+        "a count riding over it (HF.count)",
+        "a camera orbiting down over the set (orbitShots)"
+      ],
+      "covers": [
+        "lit set",
+        "3D stage"
+      ],
+      "carry": [
+        "node",
+        "rounded cubes in the accent and its paper",
+        "concentric squares",
+        "wire floor with node dots"
+      ],
+      "look": "Concentric square rings of cubes on a grid floor, two tones alternating ring by ring, rising from the centre outward while the camera orbits down from high above."
+    },
+    {
+      "part": "field-wave",
+      "move": "carry",
+      "takes": [
+        "object",
+        "drawn",
+        "photo"
+      ],
+      "job": "the viewer notices a spread through the whole because each copy lifts as the wave reaches it",
+      "fails": "When nothing in the story spreads it reads as decoration; a still hold of the many, or a plain cut, does better.",
+      "code": "engine/src/engine/mograph.ts fields | engine/src/engine/mograph.ts Clones | engine/src/engine/mograph.ts InstancedField | kit capability-mograph-pulse --alpha",
+      "composes": [
+        "any field of copies or stack of cards (Clones.effect)",
+        "the spoken word it starts on (HF.at)",
+        "an impact cue as it leaves (HF.cue)"
+      ],
+      "covers": [
+        "lit set"
+      ],
+      "carry": [
+        "pulse",
+        "one pulse leaving the centre lifts and lights each cube it passes"
+      ],
+      "look": "One ring travelling outward from the field's centre, raising, turning and brightening each cube it crosses, then letting it settle back."
+    },
+    {
+      "part": "split-pair",
+      "move": "compare",
+      "takes": [
+        "photo",
+        "screen",
+        "page",
+        "post"
+      ],
+      "job": "the viewer notices the difference between two because they arrive one after the other, each named",
+      "fails": "When their difference is a detail too small at half width; a full-frame wipe from one to the other (HF.wipe) does better.",
+      "code": "engine/src/engine/mograph.ts splitTilt | engine/src/engine/mograph.ts clone | engine/src/engine/stage.ts MediaPlane | engine/src/engine/gl.ts Layer2D | kit capability-mograph --alpha",
+      "composes": [
+        "the beat's own two captures or photos",
+        "a name with each from the beat's words",
+        "a marker on a real page's words once it lands (HF.mark)"
+      ],
+      "covers": [
+        "3D stage"
+      ],
+      "carry": [],
+      "look": "Two cards landing from the wings left then right in a book-open tilt, a name over each, then floating in opposite phase."
+    }
+  ],
+  "not_parts": []
+}

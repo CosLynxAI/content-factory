@@ -1,0 +1,7 @@
+How your phone knows the clocks go back this Sunday, while your oven stays an hour wrong
+
+Phones follow a shared list of the world's time zones and daylight saving rules, and a new edition goes out whenever those rules change. Ovens, microwaves and car clocks have no such list, so they wait for you.
+
+Which clock in your home will be wrong on Sunday: the oven or the car?
+
+Source: news.example.org

@@ -1,0 +1,197 @@
+{
+  "kit": "flows",
+  "cards": [
+    "flows-pour",
+    "flows"
+  ],
+  "hash": "6msu9a",
+  "parts": [
+    {
+      "part": "sankey",
+      "move": "compare",
+      "takes": [
+        "drawn",
+        "type"
+      ],
+      "job": "the viewer notices which share eats the whole because each ribbon is as wide as its value",
+      "fails": "With two or three shares, or near-equal ones, it reads as clutter; one figure or a plain bar held still says it plainer.",
+      "code": "engine/src/engine/graphics/flows.ts Sankey | engine/src/engine/graphics/flows.ts sankeyTones | kit flows --alpha",
+      "composes": [
+        "the beat's own figures as nodes and links",
+        "a title said word by word",
+        "a real figure counting over its source",
+        "another kit's frame, laid over as an alpha layer"
+      ],
+      "covers": [
+        "flows"
+      ],
+      "carry": [
+        "every ribbon as wide as its megawatts",
+        "data centre's 100 MW"
+      ],
+      "look": "Title top left; one source bar across the top, a middle column, loads along the foot; values and names on their own ribbons; the losses lane down the right edge."
+    },
+    {
+      "part": "pour",
+      "move": "reveal",
+      "takes": [
+        "drawn"
+      ],
+      "job": "the viewer notices the whole dividing because a front runs down each channel, filling bar after bar",
+      "fails": "When the split is already known or the voice has moved on, the fill only delays; cut to the filled flow held still.",
+      "code": "engine/src/engine/graphics/flows.ts Sankey | kit flows --alpha",
+      "composes": [
+        "a spoken word that starts the run",
+        "a sound cue as each bar fills",
+        "a slow camera creep"
+      ],
+      "covers": [
+        "flows"
+      ],
+      "carry": [
+        "pouring top to bottom behind a hot front"
+      ],
+      "look": "Empty channels stand as hairlines; the front runs from the top bar downward, each bar filling as its ribbons land, the foot last."
+    },
+    {
+      "part": "split",
+      "move": "reveal",
+      "takes": [
+        "drawn"
+      ],
+      "job": "the viewer notices one part breaking down further because its outflow holds until the voice names it",
+      "fails": "With one level only, or a voice that never names the inner split, the wait reads as a stall; pour everything at once.",
+      "code": "engine/src/engine/graphics/flows.ts Sankey",
+      "composes": [
+        "a spoken word naming the part",
+        "a figure on the waiting bar",
+        "a sound cue on its release"
+      ],
+      "covers": [
+        "flows"
+      ],
+      "carry": [],
+      "look": "The middle bar fills and holds; its ribbons fan out to the foot columns only on their word."
+    },
+    {
+      "part": "hero",
+      "move": "strike",
+      "takes": [
+        "drawn"
+      ],
+      "job": "the viewer notices one route through the whole because it alone lights while the rest gives way",
+      "fails": "When the point is the whole split rather than one route, dimming the rest hides it; hold the full flow unlit.",
+      "code": "engine/src/engine/graphics/flows.ts Sankey",
+      "composes": [
+        "a word the voice stresses",
+        "the route's own value as a label",
+        "an impact cue"
+      ],
+      "covers": [
+        "flows"
+      ],
+      "carry": [
+        "cooling lit as the hero in the accent"
+      ],
+      "look": "One ribbon from the source bar to a side bar lights with its label; every other ribbon and label dims together."
+    },
+    {
+      "part": "rider",
+      "move": "carry",
+      "takes": [
+        "object",
+        "photo",
+        "person",
+        "type"
+      ],
+      "job": "the viewer notices what actually travels because a real thing rides the liquid down its own ribbon",
+      "fails": "A rider on a thin ribbon, or several at once, reads as noise; name the ribbon with a label and hold instead.",
+      "code": "engine/src/engine/graphics/flows.ts Sankey | HF.follow",
+      "composes": [
+        "a lifted cut-out",
+        "a coin or token",
+        "a label or figure",
+        "a small cut-out of a person"
+      ],
+      "covers": [
+        "flow.point"
+      ],
+      "carry": [],
+      "look": "A small thing placed at a fraction along a ribbon and across it, moving down with the fill."
+    },
+    {
+      "part": "arrives",
+      "move": "strike",
+      "takes": [
+        "drawn",
+        "type"
+      ],
+      "job": "the viewer notices each share land because its sound or word hits the moment its bar fills",
+      "fails": "Cueing every node becomes a rattle; with many nodes cue only the one that matters, or none, and let the voice lead.",
+      "code": "engine/src/engine/graphics/flows.ts Sankey | HF.cue",
+      "composes": [
+        "an impact or tick cue",
+        "a figure counting up on the bar",
+        "a word timed to the fill"
+      ],
+      "covers": [
+        "flow.arrives"
+      ],
+      "carry": [],
+      "look": "No picture of its own: a time per node, when its bar is full."
+    },
+    {
+      "part": "anchor",
+      "move": "push",
+      "takes": [
+        "footage",
+        "photo",
+        "object",
+        "screen"
+      ],
+      "job": "the viewer notices a share become the real thing because the camera dives into its bar",
+      "fails": "A dive into a share with no real material behind it ends on a flat band; cut straight to that material instead.",
+      "code": "engine/src/engine/graphics/flows.ts Sankey | engine/src/engine/graphics/cam2d.ts Cam2D | HF.pullBack",
+      "composes": [
+        "footage of what the share is",
+        "a photo or cut-out matched to a bar's spot, size and direction",
+        "another kit's picture as the next shot"
+      ],
+      "covers": [
+        "flow.anchor"
+      ],
+      "carry": [],
+      "look": "A bar's or ribbon end's spot, size and direction under the camera: the camera closes on it, the next shot matched there."
+    },
+    {
+      "part": "sheen",
+      "move": "hold",
+      "takes": [
+        "drawn"
+      ],
+      "job": "the viewer notices the flow still running because a sheen keeps drifting down the filled ribbons",
+      "fails": "Under a voice reading exact figures the drift pulls the eye off them; set live false and hold a still flow.",
+      "code": "engine/src/engine/graphics/flows.ts Sankey",
+      "composes": [
+        "a held frame under the voice",
+        "a slow camera creep",
+        "a rider on a ribbon"
+      ],
+      "covers": [
+        "flows"
+      ],
+      "carry": [],
+      "look": "Light bands drifting top to bottom along every filled ribbon while the frame holds."
+    }
+  ],
+  "not_parts": [
+    {
+      "call": "title, titleWord, emphasis",
+      "why": "the statement over the flow is the film's own type, set by a type kit; the flow's labels keepOut any title"
+    },
+    {
+      "call": "ground",
+      "why": "the ground is the film's look, not a move of this kit"
+    }
+  ]
+}

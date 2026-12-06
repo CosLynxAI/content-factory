@@ -1,0 +1,31 @@
+{
+  "verdict": "make",
+  "why": "a clear mechanism with a use",
+  "takeaway": "Your phone changes the hour from a rulebook it downloaded, not from the network's clock.",
+  "facts": [
+    {
+      "say": "In the UK the clocks go back one hour at 2am on Sunday 25 October.",
+      "tier": "story",
+      "source": "Clocks in the UK go back one hour at 2am on Sunday 25 October",
+      "ref": ""
+    },
+    {
+      "say": "Many oven, microwave and car clocks must be changed by hand.",
+      "tier": "story",
+      "source": "Many oven, microwave and car clocks do not, and will need to be changed by hand",
+      "ref": ""
+    },
+    {
+      "say": "The world's time zones and daylight saving rules are kept in one shared database, made for computer programs and operating systems.",
+      "tier": "known",
+      "source": "a collaborative compilation of information about the world's time zones and rules for observing daylight saving time, primarily intended for use with computer programs and operating systems",
+      "ref": "Tz database"
+    },
+    {
+      "say": "New editions of that database come out whenever the rules change, usually several times a year.",
+      "tier": "known",
+      "source": "New editions of the database and code are published as changes warrant, usually several times per year",
+      "ref": "Tz database"
+    }
+  ]
+}

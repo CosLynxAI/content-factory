@@ -1,0 +1,175 @@
+{
+  "kit": "physics",
+  "cards": [
+    "capability-physics-bubbles",
+    "capability-physics-stack",
+    "capability-physics-strings",
+    "capability-physics"
+  ],
+  "hash": "1r5phyf",
+  "parts": [
+    {
+      "part": "pour",
+      "move": "push",
+      "takes": [
+        "photo",
+        "screen",
+        "post",
+        "drawn",
+        "object"
+      ],
+      "job": "the viewer notices how many there are because each one falls, lands and adds to one growing heap",
+      "fails": "Under about forty, or when any item must be read: the tumble blurs them all; a held grid or a counted figure does better.",
+      "code": "engine/src/engine/physics.ts physicsBake | engine/src/engine/physics.ts Cards | engine/src/engine/physics.ts cardAtlas | engine/src/engine/stage.ts World | engine/src/engine/stage.ts Stage | kit capability-physics --alpha",
+      "composes": [
+        "the beat's own photos, screenshots or posts as the cards",
+        "a kit's layer.canvas as the cards (cardAtlas)",
+        "the bake handed to mograph clones (Clones.use)",
+        "a counted figure riding over the heap"
+      ],
+      "covers": [
+        "3D stage",
+        "lit set"
+      ],
+      "carry": [
+        "Three hundred and twenty real pictures as phone-sized cards",
+        "pouring from above onto the floor",
+        "each a lit card that tumbles, lands and slides under rigid-body physics",
+        "piling into one heap as the camera rises over it",
+        "\"show\":\"pour\""
+      ],
+      "look": "Cards rain from above across the whole frame, then settle into one heap spread over the floor seen from high above, the camera slowly rising as it grows."
+    },
+    {
+      "part": "topple",
+      "move": "carry",
+      "takes": [
+        "photo",
+        "screen",
+        "post",
+        "drawn",
+        "object"
+      ],
+      "job": "the viewer notices one cause reaching every item because each falls onto the next in turn",
+      "fails": "When the items have no order or consequence it reads as a toy; a plain cut from cause to result does better.",
+      "code": "engine/src/engine/physics.ts physicsBake | engine/src/engine/physics.ts BodySpec | engine/src/engine/physics.ts Cards | engine/src/engine/physics.ts cardAtlas | engine/src/engine/stage.ts World | engine/src/engine/stage.ts Stage",
+      "composes": [
+        "a spoken word timing the first hit (hitWord)",
+        "the beat's own photos, screens or posts as the blocks",
+        "any striker body: a ball, a block, a cut-out object",
+        "a camera travelling along the line"
+      ],
+      "covers": [
+        "3D stage",
+        "lit set"
+      ],
+      "carry": [
+        "Real photo cards stood on edge along an S",
+        "a steel ball rolls into the first",
+        "each card falls on the next down the line",
+        "\"show\":\"stack\""
+      ],
+      "look": "Upright cards in a low three-quarter view curving away into depth; a chrome ball strikes the nearest and the fall runs to the far end."
+    },
+    {
+      "part": "hung-word",
+      "move": "reveal",
+      "takes": [
+        "type"
+      ],
+      "job": "the viewer notices a word's weight because each letter swings on its string, the swing travelling along",
+      "fails": "On a long line or a word read at once, the letters sway apart; a plain set word on the cut does better.",
+      "code": "engine/src/engine/physics.ts verletBake | engine/src/engine/physics.ts rope | engine/src/engine/physics.ts drawDotted | engine/src/engine/gl.ts SUBFRAME | engine/src/engine/type.ts layout",
+      "composes": [
+        "a spoken word timing the tilt (tugWord)",
+        "the beat's own key word, up to 24 characters",
+        "a figure or a name hung letter by letter",
+        "a still photo or footage behind it"
+      ],
+      "covers": [],
+      "carry": [
+        "A word's letters hung on dotted strings from a bar that drops in from above",
+        "the letters swinging in",
+        "the bar tilts and the swing runs along the word",
+        "Trillion"
+      ],
+      "look": "A bar with ring knots drops from above, letters on dotted strings in a row across the width below; then the bar tilts and the letters lean."
+    },
+    {
+      "part": "tether",
+      "move": "carry",
+      "takes": [
+        "footage",
+        "person",
+        "object",
+        "drawn",
+        "type"
+      ],
+      "job": "the viewer notices what trails a moving thing because a rope or sheet hangs from it and lags",
+      "fails": "When the anchor barely moves the rope just hangs; when the track jitters it twitches; a still hold with a label does better.",
+      "code": "engine/src/engine/physics.ts rope | engine/src/engine/physics.ts cloth | engine/src/engine/physics.ts verletBake | engine/src/engine/physics.ts drawDotted",
+      "composes": [
+        "a point tracked through the beat's footage (trackAnchor)",
+        "a rig's bone (boneAnchor)",
+        "a tag, label or word hanging at the rope's end",
+        "a soft blob riding a moving part (blob)"
+      ],
+      "covers": [],
+      "carry": [],
+      "look": "No plate: a rope or sheet drawn from an anchor point that moves with the picture, hanging below it."
+    },
+    {
+      "part": "drape",
+      "move": "reveal",
+      "takes": [
+        "type",
+        "photo",
+        "screen",
+        "object"
+      ],
+      "job": "the viewer notices what was hidden because the sheet over it drops pin by pin",
+      "fails": "When the thing under it is already known or must read at once: the fall delays it; a cut straight to it does better.",
+      "code": "engine/src/engine/physics.ts cloth | engine/src/engine/physics.ts verletBake | engine/src/engine/stage.ts World | engine/src/engine/stage.ts Stage | engine/src/engine/gl.ts Layer2D",
+      "composes": [
+        "a spoken word timing the first pin's release (dropWord)",
+        "the beat's own claim, number or product shot under it",
+        "a raking key light so the folds read"
+      ],
+      "covers": [
+        "lit set"
+      ],
+      "carry": [],
+      "look": "No plate: a lit sheet pinned at four points along its top over a centred word, peeling from one corner, hanging from the other, then falling away below."
+    },
+    {
+      "part": "cluster",
+      "move": "compare",
+      "takes": [
+        "photo",
+        "person",
+        "post",
+        "screen",
+        "footage"
+      ],
+      "job": "the viewer notices the one among many because the rest rush in and pack round it, shoving apart",
+      "fails": "Under a dozen, or when small crops must be recognised, they read as confetti; one held picture or a grid does better.",
+      "code": "engine/src/engine/physics.ts packBake | engine/src/engine/gl.ts Layer2D | engine/src/engine/media.ts mediaCanvas | engine/src/engine/util.ts mulberry32",
+      "composes": [
+        "the beat's own photos, people or posts as the crops",
+        "a hero item pinned at the centre",
+        "a kit's layer.canvas cut into the crops",
+        "a counted figure or label beside the hero"
+      ],
+      "covers": [],
+      "carry": [
+        "Round crops of real photos rushing in from round the frame",
+        "packing into one cluster",
+        "each pushed off its neighbours",
+        "the largest in the middle",
+        "\"show\":\"bubbles\""
+      ],
+      "look": "One large round crop centred first, then dozens of smaller ones fly in from past the frame's corners and pack tight around it into one round mass, rimmed in white."
+    }
+  ],
+  "not_parts": []
+}

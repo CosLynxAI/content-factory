@@ -1,0 +1,28 @@
+{
+  "title": "Spoken categories rolled into a picker box (slot-list roll, motion blur, wipe-ins, match-cut drop)",
+  "source": "x",
+  "url": "https://x.com/QuiverAI/status/2100295136261349802",
+  "author": "QuiverAI (@QuiverAI)",
+  "model": "unknown",
+  "engine": "unknown",
+  "formats": [
+    "reel"
+  ],
+  "tags": [
+    "kinetic-type",
+    "category-picker",
+    "slot-list-roll",
+    "match-cut-flurry",
+    "vector-line-art",
+    "music-drop"
+  ],
+  "score": 5,
+  "role": "bar",
+  "why": "A vector model's launch shows what it makes by category. A picker box rolls a blurred word list to each spoken category while example drawings wipe in around it. Line art fills with colour beside typing code. Then the voice stops for a hard drum drop, where a running dog logo holds still while eight product mockups cut under it every 0.16 s.",
+  "video": "video.mp4",
+  "sha256": "a6c7c2f78d0217e43c5b0d497f534280610d49480db96dd259e0b44687a9cd0e",
+  "study": {
+    "by": "cli",
+    "heard": true
+  }
+}

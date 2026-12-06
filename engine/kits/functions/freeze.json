@@ -1,0 +1,192 @@
+{
+  "kit": "freeze",
+  "cards": [
+    "freeze-drawn",
+    "freeze"
+  ],
+  "hash": "1aikgci",
+  "parts": [
+    {
+      "part": "freeze-mark",
+      "move": "hold",
+      "takes": [
+        "footage",
+        "photo",
+        "drawn",
+        "screen"
+      ],
+      "job": "the viewer notices the named moment because everything moving stops on the word and a hand marks it",
+      "fails": "With no motion before the word the stop reads as nothing; a plain hold on the still with one mark does better.",
+      "code": "kit freeze --alpha | engine/src/engine/motion.ts freezeTime",
+      "composes": [
+        "the subject's own clip",
+        "stills of the subject",
+        "the subject drawn flat",
+        "a spoken word to stop on",
+        "a figure or tag per step"
+      ],
+      "covers": [
+        "time freeze",
+        "annotated source",
+        "ink",
+        "clipped media"
+      ],
+      "carry": [
+        "From the line to your socket",
+        "transformer",
+        "400 kV drops to 11 kV",
+        "How the tower stands",
+        "legs",
+        "Four legs carry it",
+        "media/walk",
+        "Tokyo Tower",
+        "cobalt marker"
+      ],
+      "look": "Cards flow sideways, stop dead with one centred and lifted, the rest drained; ring, arrow, note and underline drawn; then the next card slides in, the pinned one kept aside."
+    },
+    {
+      "part": "dead-stop",
+      "move": "strike",
+      "takes": [
+        "footage",
+        "screen",
+        "post",
+        "photo",
+        "drawn"
+      ],
+      "job": "the viewer notices the spoken word's instant because the moving picture halts on it with a flash",
+      "fails": "Landed on a minor word mid-sentence it reads as a glitch; a plain cut to the held frame does better.",
+      "code": "engine/src/engine/motion.ts freezeTime | engine/src/engine/util.ts smootherstep | engine/src/engine/graphics/source.ts rampAt",
+      "composes": [
+        "a scrolling feed of posts",
+        "a playing clip",
+        "a pan across a drawing",
+        "a running counter",
+        "the beat's own captured screen"
+      ],
+      "covers": [
+        "time freeze"
+      ],
+      "carry": [
+        "transformer",
+        "legs"
+      ],
+      "look": "Fast blurred flow, a hard stop on the word with a brief white flash, a held stretch, then one smooth catch-up of a single step."
+    },
+    {
+      "part": "marker-ink",
+      "move": "reveal",
+      "takes": [
+        "footage",
+        "screen",
+        "post",
+        "page",
+        "photo",
+        "object",
+        "drawn"
+      ],
+      "job": "the viewer notices the one part that proves the point because a hand rings it and writes why",
+      "fails": "When the part is already obvious or the note repeats the card's words it is noise; a plain hold does better.",
+      "code": "engine/src/engine/graphics/source.ts circle | engine/src/engine/graphics/source.ts arrow | engine/src/engine/graphics/ink.ts inkWrite | engine/src/engine/graphics/ink.ts inkWidth | engine/src/engine/graphics/source.ts underline | engine/src/engine/graphics/source.ts commentPin",
+      "composes": [
+        "a held frame of footage",
+        "a captured page or post",
+        "a screen capture",
+        "a flat drawing's named part",
+        "another kit's held picture"
+      ],
+      "covers": [
+        "ink"
+      ],
+      "carry": [
+        "cobalt marker",
+        "400 kV drops to 11 kV",
+        "Four legs carry it",
+        "the transformer ringed in cobalt marker"
+      ],
+      "look": "One-stroke ellipse round the part, a short bowed arrow off it, a 2-5 word note handwritten beside it, then underlined; a numbered pin on the corner."
+    },
+    {
+      "part": "spotlight-push",
+      "move": "push",
+      "takes": [
+        "footage",
+        "screen",
+        "photo",
+        "page",
+        "post"
+      ],
+      "job": "the viewer notices one real detail because the picture closes on it while the rest sinks",
+      "fails": "On a small or busy source the push-in turns to mush and the dim hides context; a plain hold reads better.",
+      "code": "HF.callout | engine/src/engine/media.ts drawMedia | engine/src/engine/media.ts toScreen | engine/src/engine/graphics/source.ts busiestBox",
+      "composes": [
+        "a held still",
+        "a frozen clip frame",
+        "a screen capture",
+        "the marker's ring",
+        "a named part of a drawing"
+      ],
+      "covers": [
+        "annotated source"
+      ],
+      "carry": [
+        "[430,60,170,260]",
+        "transformer",
+        "base card"
+      ],
+      "look": "Held picture pushes in up to 1.3x on the spot; everything outside a soft-edged stadium darkens and desaturates as the ring draws; released as the hold ends."
+    },
+    {
+      "part": "clip-rail",
+      "move": "carry",
+      "takes": [
+        "footage",
+        "photo",
+        "drawn"
+      ],
+      "job": "the viewer notices the steps in order because each passes as its own moment of real footage",
+      "fails": "With fewer than three real steps, or footage of something else, it reads as filler; a plain cut between stills does better.",
+      "code": "engine/src/engine/media.ts Footage | engine/src/engine/media.ts drawMedia | engine/src/engine/graphics/source.ts busiestBox | engine/src/engine/graphics/objects.ts FlatScene",
+      "composes": [
+        "the subject's own footage",
+        "stills of the subject",
+        "flat drawings of its parts",
+        "a title, a line and one figure per step"
+      ],
+      "covers": [
+        "clipped media"
+      ],
+      "carry": [
+        "media/walk",
+        "review rail",
+        "street card",
+        "pole card",
+        "review cards"
+      ],
+      "look": "3-5 cards side by side, each title, line and figure over its picture; the clip shown in each at its own moment, bars and burnt-in words cut off, looping past."
+    },
+    {
+      "part": "replay-hud",
+      "move": "hold",
+      "takes": [
+        "footage",
+        "screen"
+      ],
+      "job": "the viewer notices a replay paused because the running timecode stops and reads paused",
+      "fails": "Outside a story about a replay the chrome reads as fake broadcast; the dead stop and flash alone do better.",
+      "code": "engine/src/engine/graphics/source.ts liveChip | engine/src/engine/graphics/source.ts timecode | engine/src/engine/graphics/source.ts heldFrame",
+      "composes": [
+        "any dead stop",
+        "sports or game footage",
+        "a screen recording",
+        "the marker's ring"
+      ],
+      "covers": [
+        "time freeze"
+      ],
+      "carry": [],
+      "look": "A live chip and timecode top left that turns PAUSED and stops; four corner brackets spring in round the frame for the hold."
+    }
+  ],
+  "not_parts": []
+}

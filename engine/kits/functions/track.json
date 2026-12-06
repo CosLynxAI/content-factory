@@ -1,0 +1,115 @@
+{
+  "kit": "track",
+  "cards": [
+    "track"
+  ],
+  "hash": "qsdcbh",
+  "parts": [
+    {
+      "part": "surface-words",
+      "move": "carry",
+      "takes": [
+        "footage",
+        "type"
+      ],
+      "job": "the viewer notices the line belongs to the thing because the words keep its perspective as it moves",
+      "fails": "On a surface too small or too oblique the words become specks; hold the plain shot and set the line as type beside it.",
+      "code": "engine/src/engine/graphics/plane.ts loadTrack | engine/src/engine/graphics/plane.ts trackAt | engine/src/engine/graphics/plane.ts planeLayer | engine/src/engine/graphics/plane.ts drawPlane | engine/src/engine/graphics/plane.ts drawOnPlane | engine/src/engine/media.ts toScreen | engine/src/engine/type.ts fitSize | engine/src/engine/motion.ts EASE | HF.plane",
+      "composes": [
+        "a tracked sign, page, wall or box side in the beat's own clip",
+        "another kit's render cut into frames",
+        "HF.type or HF.decode on the sheet",
+        "a figure from HF.count on the sheet"
+      ],
+      "covers": [
+        "type on a surface",
+        "surface track"
+      ],
+      "carry": [
+        "Ships\\ntoday",
+        "ships",
+        "SHIPS TODAY types onto its dark screen and glows there",
+        "media/laptop.screen"
+      ],
+      "look": "The words pop onto the sheet at the spoken word, each line typed on in turn, then ride the turning surface to the end."
+    },
+    {
+      "part": "surface-swap",
+      "move": "transform",
+      "takes": [
+        "footage",
+        "screen",
+        "post",
+        "page",
+        "photo",
+        "drawn"
+      ],
+      "job": "the viewer notices the named thing is real because it fills a surface the camera moves round",
+      "fails": "When the inserted picture must be read in detail, perspective shrinks it; cut to the capture itself, full and square.",
+      "code": "engine/src/engine/graphics/plane.ts drawOnPlane | engine/src/engine/graphics/plane.ts trackAt | engine/src/engine/graphics/plane.ts loadTrack | engine/src/engine/graphics/plane.ts planeLayer | HF.plane | kit track --alpha",
+      "composes": [
+        "a capture of the subject's app",
+        "a chart or code window layer",
+        "a whole kit scene's texture",
+        "a sticker or label card in normal mode"
+      ],
+      "covers": [
+        "surface track"
+      ],
+      "carry": [
+        "A laptop turning on a turntable",
+        "the screen's reflections kept",
+        "media/laptop"
+      ],
+      "look": "The surface's sheet takes the surface's proportions and stays on its four tracked corners every frame, inked by screen, multiply or normal."
+    },
+    {
+      "part": "front-cover",
+      "move": "reveal",
+      "takes": [
+        "footage",
+        "person",
+        "object"
+      ],
+      "job": "the viewer notices the words sit inside the shot because a hand passes in front of them",
+      "fails": "A rough matte edge flickers round the passer and gives the insert away; keep the surface clear of passers or cut before one crosses.",
+      "code": "engine/src/engine/media.ts Matte | engine/src/engine/media.ts drawMedia | HF.cutout",
+      "composes": [
+        "the beat's own clip with its lift matte",
+        "words or any layer on a tracked surface",
+        "a person of footage over a kit's layers"
+      ],
+      "covers": [
+        "moving cut-out"
+      ],
+      "carry": [
+        "media/laptop.screen"
+      ],
+      "look": "The masked second copy of the clip is drawn last, over whatever rides the surface."
+    },
+    {
+      "part": "whole-shot",
+      "move": "hold",
+      "takes": [
+        "footage"
+      ],
+      "job": "the viewer notices the whole action because the wide shot stays uncropped inside a soft copy of itself",
+      "fails": "When one detail of the shot matters, the contained shot is small; crop to it with focus and zoom, or cut closer.",
+      "code": "engine/src/engine/media.ts Footage | engine/src/engine/media.ts drawMedia | engine/src/engine/media.ts bandViews",
+      "composes": [
+        "any wide clip in a tall frame",
+        "a surface insert riding the kept shot",
+        "type set in the soft band round it"
+      ],
+      "covers": [
+        "clipped media"
+      ],
+      "carry": [
+        "A laptop turning on a turntable",
+        "media/laptop"
+      ],
+      "look": "The wide clip sits whole across the middle, the same clip soft and darkened filling above and below."
+    }
+  ],
+  "not_parts": []
+}

@@ -1,0 +1,136 @@
+{
+  "kit": "footage",
+  "cards": [
+    "footage-cam",
+    "footage-vault",
+    "footage"
+  ],
+  "hash": "zk0qyl",
+  "parts": [
+    {
+      "part": "band",
+      "move": "hold",
+      "takes": [
+        "footage"
+      ],
+      "job": "the viewer notices a wide shot whole and sharp because its own softened copy fills the rest",
+      "fails": "Reads as a letterbox when the clip is portrait or enlarged past 1.5x; a cover fill of a portrait clip does better.",
+      "code": "engine/src/engine/media.ts band | engine/src/engine/media.ts bandViews | engine/src/engine/media.ts Footage | engine/src/engine/media.ts Grade",
+      "composes": [
+        "key words landing on their word",
+        "a grade and looping real overlays",
+        "any kit over the clip through targetMedia",
+        "a mark riding a tracked point",
+        "its clock bent by rampTime or freezeTime"
+      ],
+      "covers": [
+        "footage band"
+      ],
+      "carry": [
+        "media/walk",
+        "Real footage of the walk to Tokyo Tower in a band over its blurred copy"
+      ],
+      "look": "Landscape clip in a full-width sharp strip across the upper middle, its blurred enlarged copy filling above and below, a slow push settling over 1.5 s."
+    },
+    {
+      "part": "lut-grade",
+      "move": "carry",
+      "takes": [
+        "footage",
+        "photo"
+      ],
+      "job": "the viewer notices separate shots as one film because the same look sits over each",
+      "fails": "Reads as a filter when it recolours the subject's own colours or darkens frame 0; the clip's own plain grade does better.",
+      "code": "engine/src/engine/media.ts loadLut | engine/src/engine/media.ts Lut | engine/src/engine/media.ts drawMedia | engine/src/engine/media.ts Grade",
+      "composes": [
+        "any footage fill or band",
+        "a 2D camera move",
+        "another kit's real picture through targetMedia",
+        "real looping overlays"
+      ],
+      "covers": [
+        "lut grade"
+      ],
+      "carry": [
+        "media/vault-teal.cube",
+        "teal shadows, warm highlights"
+      ],
+      "look": "A .cube look applied after the base grade over the whole clip, mixed by lutMix, under any overlays and words."
+    },
+    {
+      "part": "film-texture",
+      "move": "carry",
+      "takes": [
+        "footage",
+        "photo"
+      ],
+      "job": "the viewer notices the picture as shot on film because real leak and grain loop over it",
+      "fails": "Reads as stock decoration when a leak flares across the subject or the words; the clean clip held plain does better.",
+      "code": "engine/src/engine/media.ts Footage | engine/src/engine/media.ts drawMedia | engine/src/engine/graphics/sticker.ts View",
+      "composes": [
+        "any footage fill or band",
+        "a graded clip",
+        "a still photo laid as media",
+        "key words drawn above it"
+      ],
+      "covers": [],
+      "carry": [
+        "media/vault-leak",
+        "media/vault-grain",
+        "a light leak shot on black screened over it and film grain on white multiplied, both looping"
+      ],
+      "look": "Two looping real clips over the picture: a leak screened at 0.85 opacity, grain multiplied, both under the key words and their shade."
+    },
+    {
+      "part": "key-words",
+      "move": "strike",
+      "takes": [
+        "footage",
+        "type"
+      ],
+      "job": "the viewer notices the line's key words because they land on the spoken word over the moving shot",
+      "fails": "Reads as a slide when over six words or repeating the narration; a clean hold of the footage with captions only does better.",
+      "code": "engine/src/engine/graphics/statement.ts keyWords | engine/src/engine/graphics/statement.ts keyWordsSaid | engine/src/engine/graphics/statement.ts fitKeyWords | engine/src/engine/graphics/statement.ts drawStatement | engine/src/engine/graphics/statement.ts statementBox | engine/src/engine/media.ts lumaUnder | engine/src/engine/legible.ts shadeFor | HF.lit",
+      "composes": [
+        "any footage, band or graded clip",
+        "a kit's layer as the window onto the clip (clip mask)",
+        "a 2D camera move under them",
+        "a photo or captured screen"
+      ],
+      "covers": [],
+      "carry": [
+        "Ships today",
+        "SHIPS TODAY",
+        "Under the red legs",
+        "333 metres of steel",
+        "the word that matters larger and in the accent"
+      ],
+      "look": "Two lines at most in the upper third, the emphasis word much larger on the second line, a soft shade gradient behind them easing in 0.3 s before the word."
+    },
+    {
+      "part": "camera",
+      "move": "push",
+      "takes": [
+        "footage",
+        "photo",
+        "screen"
+      ],
+      "job": "the viewer notices the detail that matters because the camera pushes and rolls into it, then eases back",
+      "fails": "Reads as wobble when it roams with nothing to find; a locked hold or a plain cut to the close-up does better.",
+      "code": "engine/src/engine/graphics/cam2d.ts Cam2D | engine/src/engine/media.ts drawMedia | engine/src/engine/motion.ts EASE | HF.push",
+      "composes": [
+        "any cover-fit clip or still",
+        "marks landed on the moving picture through toScreen",
+        "key words held level over the move",
+        "a grade and overlays"
+      ],
+      "covers": [],
+      "carry": [
+        "media/laptop",
+        "a laptop turning on its turntable, pushed in toward its keyboard with a roll and eased back out by Cam2D keys (cam.place)"
+      ],
+      "look": "Keys at 0, 1.2 and 1.9 s: push to 1.6x with a slight roll toward the lower right, easing back to 1.25x, words fixed above."
+    }
+  ],
+  "not_parts": []
+}

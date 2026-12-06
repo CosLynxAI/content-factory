@@ -1,0 +1,258 @@
+{
+  "kit": "cel",
+  "cards": [
+    "cel-figure",
+    "cel-impact",
+    "cel-key",
+    "cel-sakuga",
+    "cel"
+  ],
+  "hash": "1kgrdjm",
+  "parts": [
+    {
+      "part": "sakuga-hit",
+      "move": "strike",
+      "takes": [
+        "drawn",
+        "object",
+        "photo"
+      ],
+      "job": "the viewer notices the story's one action land because everything before it waits and stills for it",
+      "fails": "A second one in the film, or on a moment that isn't the turn: it cheapens; a plain cut on the word does better.",
+      "code": "kit cel-sakuga --alpha | engine/src/engine/graphics/cel.ts impactFrame | engine/src/engine/graphics/cel.ts motionSmear | engine/src/engine/graphics/cel.ts celParts",
+      "composes": [
+        "a real thing's cut-out as what is struck",
+        "the narration's own verb as the hit",
+        "a Flare burning at the struck point",
+        "a smear carried into the next beat"
+      ],
+      "covers": [
+        "cel"
+      ],
+      "carry": [
+        "1 request",
+        "VAULT OPEN",
+        "strikes",
+        "the request flying into the vault door",
+        "cracks of light across the door",
+        "in the eclipse script"
+      ],
+      "look": "Round mechanism centred on a lit arch; projectile flies in from lower left on twos, white arc slash across, short polarity flip, back to colour with cracks and debris."
+    },
+    {
+      "part": "impact-frames",
+      "move": "strike",
+      "takes": [
+        "drawn",
+        "object",
+        "photo",
+        "footage"
+      ],
+      "job": "the viewer notices the instant of contact because the picture flips polarity for a few frames, then returns",
+      "fails": "Used as a join between beats, or with no contact under it, it reads as a glitch; a straight cut does better.",
+      "code": "engine/src/engine/graphics/cel.ts impactAt | engine/src/engine/graphics/cel.ts impactFrame | engine/src/engine/graphics/cel.ts IMPACT",
+      "composes": [
+        "any kit's struck object",
+        "a counted figure landing its last value",
+        "a sound cue's impact",
+        "the beat's own footage of a contact"
+      ],
+      "covers": [
+        "cel"
+      ],
+      "carry": [
+        "impact frames drawn from the staged hall flickering negative and positive",
+        "a colour frame in bloom",
+        "a second of two-tone impact frames on threes"
+      ],
+      "look": "Full-frame flat silhouette of the staged scene in two values with a hole at the hit, a few frames, then bloom back to the coloured frame."
+    },
+    {
+      "part": "place-hold",
+      "move": "hold",
+      "takes": [
+        "drawn",
+        "object"
+      ],
+      "job": "the viewer notices where the action will happen because the place holds, breathing, before anything moves",
+      "fails": "Held past what the words need, or with nothing coming after, it is wallpaper; a hold on the real thing does better.",
+      "code": "kit cel --alpha | engine/src/engine/graphics/cel.ts celStage | engine/src/engine/graphics/cel.ts holdPush | engine/src/engine/graphics/cam2d.ts Cam2D | HF.depth | HF.push",
+      "composes": [
+        "any kit's drawing standing in the middle plane",
+        "a cut-out of the subject's own thing",
+        "a part idling on twos",
+        "falling weather"
+      ],
+      "covers": [
+        "cel",
+        "hold"
+      ],
+      "carry": [
+        "the bank's vault door staged in its server hall at night",
+        "the lit doorway behind it",
+        "the racks running back in perspective",
+        "near-black rack ends framing it",
+        "its wheel turning on twos"
+      ],
+      "look": "Hero centred on a lit doorway, receding planes behind, dark framing edges, its reflection on the floor below, a slow push in."
+    },
+    {
+      "part": "figure-action",
+      "move": "strike",
+      "takes": [
+        "drawn"
+      ],
+      "job": "the viewer notices the effort of a deed because the body winds back before it swings through",
+      "fails": "Standing in for a real person the story names, the drawn body reads as clip art; a hold on their footage does better.",
+      "code": "kit cel-figure --alpha | engine/src/engine/graphics/celFigure.ts figureAction | engine/src/engine/graphics/celFigure.ts poseAt | engine/src/engine/graphics/celFigure.ts celFigure | engine/src/engine/graphics/celFigure.ts smearing | HF.keys",
+      "composes": [
+        "a prop the subject really uses",
+        "a thing tossed and caught on the word",
+        "a run on the spot under a panning place",
+        "another kit's object as what it acts on"
+      ],
+      "covers": [
+        "cel"
+      ],
+      "carry": [
+        "A cook in an apron and a chef's hat at a kitchen stove",
+        "flip once",
+        "AT THE BUBBLES",
+        "flips",
+        "the pancake tossed up off the pan"
+      ],
+      "look": "Figure three-quarter on the left reaching across to the right, prop held out at a lit window, key words top left."
+    },
+    {
+      "part": "smear-travel",
+      "move": "carry",
+      "takes": [
+        "drawn",
+        "object"
+      ],
+      "job": "the viewer notices speed because the moving thing jumps between drawings, its own path smeared behind it",
+      "fails": "On a slow or gentle movement the smear reads as a fault; a plain eased move or a hold does better.",
+      "code": "engine/src/engine/graphics/cel.ts motionSmear | engine/src/engine/graphics/cel.ts speedLines | HF.arc",
+      "composes": [
+        "any drawn part thrown or dropped",
+        "a cut-out flying in from off frame",
+        "lines converging on where it lands"
+      ],
+      "covers": [
+        "cel"
+      ],
+      "carry": [
+        "the flip on twos smeared",
+        "on twos smeared along its own path"
+      ],
+      "look": "A projectile streaking in from the lower left corner with a long tapering trail, parallel lines along its travel."
+    },
+    {
+      "part": "aftermath-hold",
+      "move": "transform",
+      "takes": [
+        "drawn",
+        "object"
+      ],
+      "job": "the viewer notices what the blow did because the broken pieces hang, still turning, after it",
+      "fails": "Under 3.6 s, or when nothing broke, the hanging pieces read as noise; a hold on the whole thing does better.",
+      "code": "kit cel-key --alpha | engine/src/engine/graphics/cel.ts shards | engine/src/engine/graphics/cel.ts crackWeb | engine/src/engine/graphics/cel.ts strikeArc | engine/src/engine/graphics/cel.ts arcSmear | engine/src/engine/graphics/cel.ts scriptAt",
+      "composes": [
+        "the subject's own part split open",
+        "a turn of the place's light on the break",
+        "a closing line landing after it"
+      ],
+      "covers": [
+        "cel"
+      ],
+      "carry": [
+        "a nutcracker at a kitchen counter in the window light",
+        "its upper arm swinging down onto the walnut",
+        "the shell cracking along its seam",
+        "its shell shards hanging pale in the air round the kernel",
+        "TEN TIMES",
+        "THE GRIP",
+        "cracks",
+        "upper arm"
+      ],
+      "look": "Cut in close and rolled on the struck part, shards scattered around it, a curved slash of light at the end of the swing, reflection below."
+    },
+    {
+      "part": "drawings-cadence",
+      "move": "hold",
+      "takes": [
+        "drawn",
+        "photo",
+        "object",
+        "screen",
+        "type"
+      ],
+      "job": "the viewer notices deliberate, hand-made motion because each drawing is held whole frames and few are spent",
+      "fails": "Spending more than three drawings in a calm shot turns it twitchy; one held drawing with a slow push does better.",
+      "code": "engine/src/engine/graphics/cel.ts Drawings | engine/src/engine/graphics/cel.ts DRAWING_BUDGET",
+      "composes": [
+        "stills of the subject swapped on a word",
+        "any kit's poses",
+        "sound cues landing on each swap"
+      ],
+      "covers": [
+        "Drawings",
+        "hold",
+        "DRAWING_BUDGET"
+      ],
+      "carry": [],
+      "look": "No picture of its own: which of a few drawings is up at a time, each held two frames or more, swapped on frame boundaries."
+    },
+    {
+      "part": "seam-dip",
+      "move": "carry",
+      "takes": [
+        "footage",
+        "photo",
+        "drawn",
+        "screen",
+        "post",
+        "page",
+        "object",
+        "person",
+        "type"
+      ],
+      "job": "the viewer notices a breath before the action because the shot before sinks away first",
+      "fails": "Into a beat that isn't the action, or on every join, it drags; a hard cut does better.",
+      "code": "engine/src/engine/seams.ts seamInto | engine/src/engine/seams.ts dip",
+      "composes": [
+        "any beat before it",
+        "a sound's drop before the hit"
+      ],
+      "covers": [
+        "seam"
+      ],
+      "carry": [],
+      "look": "The outgoing shot dims to the incoming shot's darkest tone, then the next shot comes up from it."
+    },
+    {
+      "part": "cel-object",
+      "move": "transform",
+      "takes": [
+        "photo",
+        "object",
+        "drawn"
+      ],
+      "job": "the viewer notices the real thing belongs in the story's world because it is drawn by one hand",
+      "fails": "When the real thing's own look is the point (its screen, its brand), redrawing hides it; the photo held plain does better.",
+      "code": "engine/src/engine/graphics/cel.ts celObject | engine/src/engine/graphics/cel.ts celStage | engine/src/engine/graphics/cel.ts celParts",
+      "composes": [
+        "a lift cut-out of the subject",
+        "the brand's logo",
+        "another kit's chart, rig or sticker",
+        "the objects kit's everyday things"
+      ],
+      "covers": [
+        "cel"
+      ],
+      "carry": [],
+      "look": "A single object flattened to flat tones and outline, standing in the middle plane under the place's light, its shadow and reflection under it."
+    }
+  ],
+  "not_parts": []
+}

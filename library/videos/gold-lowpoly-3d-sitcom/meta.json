@@ -1,0 +1,26 @@
+{
+  "title": "Claude built a website about us (low-poly 3D sitcom)",
+  "source": "instagram",
+  "url": "https://www.instagram.com/p/DekBhg6y3x1/",
+  "author": "Poly (@agentpoly)",
+  "model": "unknown (AI-written procedural 3D, per the creator)",
+  "engine": "3d",
+  "formats": [
+    "reel"
+  ],
+  "tags": [
+    "3d",
+    "characters",
+    "mascot",
+    "dark",
+    "product-ui"
+  ],
+  "score": 5,
+  "role": "bar",
+  "why": "Cinematic low-poly 3D: flat-shaded matte facets, glossy eyes only, one warm key and a cool screen glow, 70% of the frame dark, shallow depth of field, toy-scale characters on a real laptop showing a legible real website.",
+  "video": "video.mp4",
+  "study": {
+    "by": "old",
+    "heard": true
+  }
+}

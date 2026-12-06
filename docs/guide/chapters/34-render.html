@@ -1,0 +1,100 @@
+<section class="unit chapter" id="render" data-num="14" data-part="C" data-title="Rendering with ffmpeg" data-sub="Join, caption, encode for upload, and fix the crashes everyone hits">
+<header class="ch-head">
+  <span class="num">Chapter 14</span>
+  <h1>Rendering with ffmpeg</h1>
+  <p class="lede">Your engine renders each line. ffmpeg turns the lines, the mix and the captions into one file the platforms accept without mangling it. It is free and runs on any computer, and Claude knows its flags better than most people do.</p>
+</header>
+
+<h2>The pipeline</h2>
+<figure class="fig">
+<svg viewBox="0 0 600 92" role="img" aria-label="Line clips are joined, captions burned in, the mastered mix laid under, and the file encoded for upload">
+  <g font-family="Mono" font-size="9" fill="#FAFAFA">
+    <rect x="0" y="22" width="104" height="44" rx="5" fill="#2E1065"/><text x="12" y="41">line-01.mp4</text><text x="12" y="55">... line-09</text>
+    <rect x="124" y="22" width="104" height="44" rx="5" fill="#3B0F8C"/><text x="136" y="41">concat</text><text x="136" y="55">film.mp4</text>
+    <rect x="248" y="22" width="104" height="44" rx="5" fill="#4C1D95"/><text x="260" y="41">captions</text><text x="260" y="55">+ master.wav</text>
+    <rect x="372" y="22" width="104" height="44" rx="5" fill="#6D28D9"/><text x="384" y="41">encode</text><text x="384" y="55">reel.mp4</text>
+    <rect x="496" y="22" width="104" height="44" rx="5" fill="#7C3AED"/><text x="508" y="41">check</text><text x="508" y="55">probe, sheets</text>
+  </g>
+  <g stroke="#A855F7" stroke-width="2"><line x1="104" y1="44" x2="124" y2="44"/><line x1="228" y1="44" x2="248" y2="44"/><line x1="352" y1="44" x2="372" y2="44"/><line x1="476" y1="44" x2="496" y2="44"/></g>
+  <text x="0" y="86" font-family="Text" font-size="9.5" fill="#737373">Keep every step's output on disk. When one step fails, you re-run that step, never the whole reel.</text>
+</svg>
+</figure>
+
+<h2>1 · Make every clip alike</h2>
+<p>Clips join cleanly only when they share size, frame rate, pixel format and codec. Normalise any clip you did not render yourself. Do the same for real footage, which often has a variable frame rate:</p>
+<pre>ffmpeg -i in.mp4 -vf "scale=1080:1920:force_original_aspect_ratio=increase,crop=1080:1920,fps=30,format=yuv420p" \
+  -c:v libx264 -crf 16 -preset slow -an clip.mp4</pre>
+
+<h2>2 · Join the lines</h2>
+<pre><span class="c"># list.txt, one line per clip:   file 'line-01.mp4'</span>
+ffmpeg -f concat -safe 0 -i list.txt -c copy film.mp4</pre>
+<p>If the join stutters or the clips differ in any way, drop <code>-c copy</code> and let it re-encode. It is slower but always clean.</p>
+
+<h2>3 · Captions, sound, and the upload file</h2>
+<pre>STYLE="FontName=Atkinson Hyperlegible,FontSize=8,MarginV=100,BorderStyle=3,OutlineColour=&amp;H66000000,Outline=2,Shadow=0"
+ffmpeg -i film.mp4 -i master.wav -vf "subtitles=captions.srt:fontsdir=fonts:force_style='$STYLE'" \
+  -map 0:v -map 1:a -t 46.2 -r 30 -c:v libx264 -profile:v high -preset slow -crf 18 -pix_fmt yuv420p \
+  -c:a aac -b:a 192k -ar 48000 -movflags +faststart reel.mp4</pre>
+<ul>
+  <li><b>Caption sizes are in the subtitle's own units.</b> For an SRT file, libass works on a 288-line canvas scaled to your 1920. So <code>FontSize=8</code> is about 53 px, and <code>MarginV=100</code> is about 670 px from the bottom, the edge of the safe zone.</li>
+  <li><b>fontsdir</b> points at your project's font files, so the render never falls back to a system face. <code>FontName</code> is the family name stored inside the font file. It can differ from the file name.</li>
+  <li><b>-t</b> ends the reel about a second and a half after the last word (here at 46.2 s).</li>
+  <li><b>+faststart</b> moves the index to the front so the file starts playing at once. Every phone decodes <b>yuv420p</b> and the <b>high</b> profile.</li>
+  <li>On Windows, a full path inside <code>subtitles=</code> needs its drive colon escaped (<code>C\:/reels/captions.srt</code>). A relative path avoids this.</li>
+</ul>
+
+<h2>4 · Check the file</h2>
+<pre>ffprobe -v error -show_entries stream=codec_name,width,height,r_frame_rate,pix_fmt,sample_rate \
+  -show_entries format=duration -of compact reel.mp4
+ffmpeg -i reel.mp4 -af ebur128=peak=true -f null -          <span class="c"># loudness, true peak</span></pre>
+<p>You should see h264 at 1080 by 1920, 30/1, yuv420p, and aac at 48000. The duration should be the one you meant. Loudness should be about -14 LUFS with a peak under -1 dBTP.</p>
+
+<h3>The two pictures you will review with</h3>
+<pre><span class="c"># the whole reel at two frames a second, as one contact sheet</span>
+ffmpeg -i reel.mp4 -vf "fps=2,scale=216:-1,tile=10x10" -frames:v 1 sheet.png
+<span class="c"># the hook strip: frames at 0, 0.5, 1, 2 and 3 seconds</span>
+ffmpeg -i reel.mp4 -vf "select='eq(n\,0)+eq(n\,15)+eq(n\,30)+eq(n\,60)+eq(n\,90)',scale=216:-1,tile=5x1" \
+  -frames:v 1 hook.png</pre>
+<p>Chapter 16 uses both. They are also the cheapest way to show Claude a film, as two small images instead of a video.</p>
+
+<h2>Crashes everyone hits</h2>
+<table class="compact">
+  <tr><th style="width:52mm">You see</th><th>The cause, and the fix</th></tr>
+  <tr><td>Frame 0 in the wrong font, or missing a picture</td><td>The frame was captured before fonts and images loaded. Await <code>document.fonts.ready</code> and every image's <code>decode()</code> before the first frame.</td></tr>
+  <tr><td>Two renders of the same line differ</td><td>Something reads the real clock or an unseeded random. Compute everything from the frame number and seed any randomness.</td></tr>
+  <tr><td>Video inside a composition stutters or freezes</td><td>Variable frame rate or sparse keyframes in the source. Normalise it first (step 1), and let the engine seek it rather than play it.</td></tr>
+  <tr><td>3D renders black in the headless browser</td><td>WebGL is off in that browser. Use your engine's GL setting (Remotion has a <code>--gl</code> option, for example) or a software renderer.</td></tr>
+  <tr><td>Chrome dies, or the render runs out of memory</td><td>The composition is too long or too heavy. Render one line at a time, lower the engine's concurrency and close other apps.</td></tr>
+  <tr><td>"height not divisible by 2"</td><td>yuv420p needs even dimensions. Scale to exactly 1080 by 1920.</td></tr>
+  <tr><td>A glitch at every join</td><td>The clips differ in timebase or codec. Re-encode the join instead of <code>-c copy</code>.</td></tr>
+  <tr><td>Sound drifts out of sync</td><td>Mixed sample rates. Use 48000 Hz everywhere, from the voice onwards.</td></tr>
+  <tr><td>The upload looks softer than the file</td><td>The platform re-encodes. Upload the 1080 by 1920 master at a high quality (CRF 18). Avoid fine full-frame textures (film grain, tiny dots), which compress badly.</td></tr>
+</table>
+
+<div class="prompt">
+  <span class="label">Paste into Claude Code · the finish</span>
+<pre>Write finish.sh for this reel. It should: normalise any clip in material/
+that is not 1080x1920 30 fps yuv420p; join line-*.mp4 in order into
+film.mp4; burn captions.srt with the caption face in fonts/ inside the
+safe zone; lay master.wav under it; end 1.5 s after the last word in
+words.json; encode h264 high, CRF 18, yuv420p, aac 192k 48 kHz,
++faststart; then run ffprobe and ebur128 on the result and print a
+pass/fail line for size, fps, duration, loudness and true peak. Make it
+stop at the first failing step and say which one.</pre>
+</div>
+
+<div class="ending">
+<div class="limits">
+  <span class="label">Where it breaks by hand</span>
+  <ul>
+    <li><b>Render crashes cost evenings.</b> Each crash means finding the line, guessing the cause, re-rendering and checking every frame again. The same five causes come back on every reel.</li>
+    <li><b>Retries use up the Claude plan.</b> A long session spent debugging renders uses as much of your plan as writing the reel did. A limit can stop you halfway through.</li>
+    <li><b>Checks get skipped.</b> When the file finally renders, nobody wants to probe it. The reel goes up a second too long or a few decibels too quiet.</li>
+  </ul>
+</div>
+<div class="cf">
+  <span class="label">How Content Factory handles this</span>
+  <p>It renders on your own computer. Before it starts, it checks that the machine can finish (the engine, Chrome, the fonts, the disk) and times this computer's render speed. When even the simplest looks could not render in time, it says how long a reel this computer can make. So a run does not spend plan usage only to fail at the render. When a Claude plan limit hits mid-run, it waits for the reset (up to six hours) and carries on where it stopped. A run lives in its own process, so closing the app never stops it.</p>
+</div>
+</div>
+</section>

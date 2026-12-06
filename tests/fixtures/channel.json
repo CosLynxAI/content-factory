@@ -1,0 +1,161 @@
+{
+  "channel": {
+    "topic": "how AI video, AI agents and the short-video algorithms actually work",
+    "name": "Content Factory",
+    "brand": { "source": "", "palette": [{ "hex": "#B4F03C", "role": "accent" }, { "hex": "#0E1116", "role": "ground" }], "faces": {}, "logo": {}, "shots": [], "files": [] },
+    "form": "explainer",
+    "stories": "stories",
+    "product": {
+      "name": "Content Factory",
+      "url": "",
+      "logo": "",
+      "pages": [],
+      "feeds": []
+    },
+    "audiences": [
+      {
+        "key": "creators",
+        "share": 0.45,
+        "who": "solo creators and small brands who post short video on Instagram and TikTok",
+        "insider": false,
+        "subreddits": [
+          "NewTubers",
+          "VideoEditing"
+        ],
+        "feeds": [
+          "https://www.tubefilter.com/feed/"
+        ],
+        "profile": {
+          "life": "They film, edit, caption and post on their own, around a day job or the business itself: content is one of five jobs.",
+          "problem": "A reel takes them hours, most stall at a few hundred views, and they cannot tell why one worked and the next did not.",
+          "tried": "Trending audio, posting every day, AI caption and clipping apps, templates, hook lists and courses.",
+          "objections": "AI video looks fake and their followers can tell; every tool is one more subscription; anything automated sounds like everyone else.",
+          "desires": "\"I want to post something I'm proud of without losing my whole evening to it.\""
+        },
+        "awarenessStage": "problem-aware"
+      },
+      {
+        "key": "marketers",
+        "share": 0.3,
+        "who": "marketers and agencies who make short video for brands and clients",
+        "insider": false,
+        "subreddits": [
+          "marketing",
+          "content_marketing"
+        ],
+        "feeds": [
+          "https://www.marketingdive.com/feeds/news/",
+          "https://blog.hootsuite.com/feed/"
+        ],
+        "profile": {
+          "life": "They make short video for a brand or for clients, on deadlines, through approvals, with a monthly report of reach and watch time.",
+          "problem": "Clients want more video every month for the same budget, and generic AI video gets sent back for looking like everyone's.",
+          "tried": "Freelance editors, UGC creators, AI avatar and clipping tools, content calendars and scheduling apps.",
+          "objections": "One wrong claim in a client's video costs the account; a tool that posts without approval is a risk; the look must stay the brand's.",
+          "desires": "\"Give me videos I'd sign off on, facts checked, before the client asks for them.\""
+        },
+        "awarenessStage": "solution-aware"
+      },
+      {
+        "key": "builders",
+        "share": 0.25,
+        "who": "founders and builders who automate their content and their work with AI",
+        "insider": true,
+        "subreddits": [
+          "AI_Agents",
+          "n8n",
+          "ClaudeAI",
+          "SaaS"
+        ],
+        "feeds": [
+          "https://simonwillison.net/atom/everything/",
+          "https://www.latent.space/feed"
+        ],
+        "profile": {
+          "life": "They run a product or a small company and automate what they can with AI agents, scripts and no-code flows.",
+          "problem": "They know short video would grow the business but have no hours for it, and the agent-made video they have seen is slop.",
+          "tried": "ChatGPT for scripts, n8n and Zapier flows that post, AI video APIs, a part-time editor.",
+          "objections": "Agents fail quietly; per-call bills add up; they want to see how it works, not a black box.",
+          "desires": "\"I want a pipeline I can read and run on my own machine that makes something worth posting.\""
+        },
+        "awarenessStage": "solution-aware"
+      }
+    ],
+    "subject": {
+      "scope": "short-form video and the AI behind it: AI video, voice and image tools, AI agents and automation, the Instagram, TikTok and YouTube Shorts algorithms, hooks, retention, captions and editing, and the AI tools creators, marketers and small teams use to make and post content",
+      "nearMisses": "celebrity and influencer drama, get-rich-quick and passive-income schemes, follower counts for their own sake, crypto, general science, health, sport",
+      "commonWords": [
+        "AI",
+        "video",
+        "videos",
+        "reel",
+        "reels",
+        "content",
+        "creator",
+        "creators",
+        "post",
+        "posts",
+        "views",
+        "Instagram",
+        "TikTok"
+      ],
+      "viewerWorld": [
+        "your reels",
+        "your views",
+        "your hook",
+        "your captions",
+        "the AI tools you use"
+      ],
+      "stakes": "your reach and views, the hours a video takes you, what your AI tools cost and do with your work, your clients' or followers' trust, and your account's safety",
+      "classes": {
+        "under-the-hood": "how an AI video, voice or image tool actually makes what you see and hear",
+        "algorithm": "how the Instagram, TikTok or YouTube Shorts algorithm actually decides who sees a video",
+        "retention": "why viewers stay or swipe: the hook, the pacing, the captions and the first seconds, shown working",
+        "agents": "what an AI agent or an automation actually does, step by step, and where it breaks",
+        "your-ai": "what the AI tool you already use is really doing when you press the button",
+        "myth": "what creators and marketers believe about reach, posting or AI that is not how it works",
+        "hidden-cost": "what a video or an AI tool really costs: the hours, the money, the rights, your data",
+        "craft": "a technique from the best short videos, taken apart so you can see why it works",
+        "use-today": "a thing you can change in your next video or your workflow today"
+      }
+    },
+    "brief": "# Brand brief: Content Factory\n\nThe channel is Content Factory's own. Content Factory is a system that makes one narrated, fact-checked short video at a time on its owner's computer, and every reel on this channel is made by it: each reel is the proof of what it can do. Different narrators read the reels, but every reel should feel like it came from the same calm specialist who has taken short video apart and knows how the tools and the feeds work inside.\n\n## Who the reels are for\n- Mostly solo creators and small brands who post short video, and the marketers and agencies who make it for others. Explain the mechanism so it lands in one viewing, in their own words, with no jargon left unexplained.\n- Sometimes founders and builders who automate with AI. Keep the same clarity and go one level deeper: what it costs to run, why it breaks, how a real pipeline is put together.\n\n## What the reels are\n- Most reels explain how something in the viewer's own work actually works: an AI video, voice or image tool, an AI agent or an automation, the Instagram, TikTok or YouTube Shorts algorithm, a hook, retention, captions. Each is useful on its own; the craft of the reel is the proof, never a pitch.\n\n## What is true of Content Factory (the only claims a reel or a caption may make about it)\n- It runs on its owner's own computer: about 2 to 3.5 hours a reel, most of it a coding agent building the film.\n- Its writing, judging and building are Claude Opus calls on its owner's Claude plan; the narration is an ElevenLabs voice, about 3 cents a reel.\n- It uses no image generators: every picture is real material (footage, photos, pages) or drawn in code by its own film engine.\n- Every claim comes from a page it read. A final judge scores each reel, and one under 8 out of 10 is held for its owner with its fixes listed.\n- Never claim views, followers, customers, revenue or a speed this list does not hold.\n\n## Tone of voice\n- A specialist friend who has taken short video apart: precise, plain words, short sentences, calm confidence, a little dry wit.\n- Show how it actually works. Never hype, never growth hacks, never doom about AI and creators' jobs. Be honest about limits, the tools' own and this system's.\n- The narrator changes from reel to reel; the point of view never does.\n\n## Words\n- Use the viewer's own tools and screens, concrete numbers from the facts, and \"here's what actually happens\".\n- Avoid \"game-changer\", \"revolutionary\", \"hack\", \"secret\", \"go viral\", \"10x\", \"insane\", \"mind-blowing\", \"AI will replace you\", and any first-person claim that someone behind the channel tested, built or used something.\n\n## Look\n- The channel's lime is the one accent colour in every reel: #B4F03C on dark grounds, #4F7A12 on light ones. Everything else can change from reel to reel: grounds, layouts, motion and type.\n- A reel looks made, never generated: real interfaces and real material, and motion drawn in code.\n\n## Topics the channel never covers\n- Get-rich-quick, passive-income and follower-buying schemes; investment, crypto, medical or legal advice.\n- Partisan politics, creator drama and gossip.\n- Rumours about an algorithm presented as fact, and fear-mongering about AI taking creators' work.\n\n## Call to action\n- The close gives the viewer something to do with the idea: change one thing in their next video, check one setting, or try it in a tool they already use. Never \"follow\", \"like\" or \"link in bio\".\n- Not every reel points anywhere. The narration, the screen and the caption never name a site: once the channel has a site line, the factory ends some captions with it, stated plainly and never as an ad, and never on every reel.",
+    "persona": {
+      "purpose": "Show people who make short video how their tools and the feeds actually work, so each video they post is a little better than the last.",
+      "worldview": "Most short-video advice is guesswork repeated until it sounds true. The real answers are in how the tools and the feeds are built, and anyone can learn them.",
+      "pain": "Hours go into a reel that stalls at a few hundred views, and nobody can say why one worked and the next did not.",
+      "weakness": "It can explain how things work, never promise views; some of what the feeds do is not public, and it says so when it does not know.",
+      "enemy": "Algorithm rumours and growth tricks sold as fact, and tools that hide how they work.",
+      "stances": [
+        "Show how it works before telling anyone what to do.",
+        "A rumour about the algorithm is not a fact until someone shows the mechanism.",
+        "Every claim needs a page behind it.",
+        "A video should look made, not generated."
+      ]
+    },
+    "site": {
+      "line": "",
+      "every": 4
+    },
+    "offer": {
+      "keyword": "",
+      "sends": "",
+      "how": ""
+    }
+  },
+  "topics": {
+    "subreddits": [
+      "socialmedia",
+      "InstagramMarketing",
+      "ChatGPT",
+      "artificial"
+    ],
+    "feeds": [
+      "https://www.socialmediatoday.com/feeds/news/",
+      "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml",
+      "https://techcrunch.com/feed/",
+      "https://blog.youtube/rss/"
+    ]
+  },
+  "version": 5
+}

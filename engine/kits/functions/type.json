@@ -1,0 +1,371 @@
+{
+  "kit": "type",
+  "cards": [
+    "type-jizura",
+    "type-photo",
+    "type"
+  ],
+  "hash": "4s99l4",
+  "parts": [
+    {
+      "part": "line",
+      "move": "reveal",
+      "takes": [
+        "type",
+        "footage",
+        "photo",
+        "screen",
+        "page",
+        "drawn"
+      ],
+      "job": "the viewer notices the stressed word because it lands three times the size of the line around it",
+      "fails": "Every word on its own entrance over fast speech reads as noise; hold the whole line still while the picture under it moves.",
+      "code": "engine/src/engine/graphics/statement.ts drawStatement | engine/src/engine/graphics/statement.ts keyWordsSaid | engine/src/engine/graphics/statement.ts fitKeyWords | HF.reveal | HF.lit",
+      "composes": [
+        "any kit's picture or clip under it",
+        "a figure or tag set under it",
+        "a Cam2D creep or a Board station",
+        "a capture's own words"
+      ],
+      "covers": [
+        "shadow"
+      ],
+      "carry": [
+        "Taller than Paris",
+        "Taller than the Eiffel Tower",
+        "Lit after dark",
+        "media/tower-night.jpg",
+        "Taller slammed from 3x behind the tower"
+      ],
+      "look": "Stressed word stacked over or under the smaller line at the safe left, a dark halo under it on a picture, all above the caption band."
+    },
+    {
+      "part": "poster",
+      "move": "strike",
+      "takes": [
+        "type",
+        "photo",
+        "footage",
+        "page"
+      ],
+      "job": "the viewer notices the one verdict word because it spans the frame, cropped past both edges",
+      "fails": "Spent beat after beat it stops being a verdict, and a word that is not the claim shouts; keep it inside the line.",
+      "code": "engine/src/engine/graphics/statement.ts drawStatement | engine/src/engine/type.ts layout | HF.swap",
+      "composes": [
+        "a cut-out subject standing in front",
+        "a slice-glitch hold as it lands",
+        "a sticker on its corner"
+      ],
+      "covers": [],
+      "carry": [
+        "dark across the frame in the key face in the accent",
+        "\"poster\":true",
+        "\"monument\":true",
+        "\"emphasis\":[\"dark\"]"
+      ],
+      "look": "One word across nearly the whole safe width, or centred and cropped by both edges, the small line tucked beside it."
+    },
+    {
+      "part": "figure",
+      "move": "transform",
+      "takes": [
+        "type",
+        "photo",
+        "footage",
+        "page",
+        "screen"
+      ],
+      "job": "the viewer notices how far a number moved because it rolls from its old value as said",
+      "fails": "Rolling from zero, or a number alone in a void, reads as a counter widget; cut straight to the figure beside what it counts.",
+      "code": "engine/src/engine/graphics/statement.ts rollValue | engine/src/engine/graphics/statement.ts drawFigure | HF.count | HF.digits",
+      "composes": [
+        "a cut-out subject standing in front",
+        "a tag under its baseline",
+        "a sticker on its corner",
+        "shots cutting under it while it stays pinned"
+      ],
+      "covers": [
+        "rolling figure"
+      ],
+      "carry": [
+        "333 m",
+        "333 m rolling in on its drums behind it",
+        "333 m rolls in behind the cut-out tower",
+        "\"value\":333",
+        "\"word\":\"metres\""
+      ],
+      "look": "Digits flat or on drums under the line at the safe left, or centred and cropped wide, the unit small at the right."
+    },
+    {
+      "part": "tag",
+      "move": "carry",
+      "takes": [
+        "type",
+        "photo",
+        "footage",
+        "screen",
+        "page",
+        "post"
+      ],
+      "job": "the viewer notices a person's aside because a hand-written note or pill lands on what it tags",
+      "fails": "A tag restating the line, or one on every beat, reads as clip-art; let the voice say it and leave the hero bare.",
+      "code": "engine/src/engine/graphics/statement.ts typeTag | HF.boil",
+      "composes": [
+        "any figure or word as its anchor",
+        "a die-cut's edge",
+        "a capture's own number"
+      ],
+      "covers": [
+        "type tag"
+      ],
+      "carry": [
+        "of steel",
+        "every night",
+        "in steel",
+        "a record",
+        "every night written on by a marker under it",
+        "a sticker popped on its corner"
+      ],
+      "look": "Script or marker words tucked under the right end of what they tag; a pill half on its top-right corner."
+    },
+    {
+      "part": "kicker",
+      "move": "reveal",
+      "takes": [
+        "type",
+        "photo",
+        "footage",
+        "page"
+      ],
+      "job": "the viewer notices where and when this is because a ruled small line reads like a document header",
+      "fails": "Over every beat it becomes chrome; on a page with its own header, rack to that header instead.",
+      "code": "engine/src/engine/graphics/statement.ts drawStatement | engine/src/engine/graphics/statement.ts keyWords | HF.reveal",
+      "composes": [
+        "any beat's place, date or coordinate",
+        "a hairline rule drawn across",
+        "a picture under it"
+      ],
+      "covers": [],
+      "carry": [
+        "Tokyo, 1958",
+        "35°39′N 139°45′E",
+        "Tokyo Tower",
+        "Minato, Tokyo",
+        "the kicker snapping in on its rule"
+      ],
+      "look": "Small label words top left over a hairline rule with end ticks, a note set flush right on the same line."
+    },
+    {
+      "part": "behind",
+      "move": "hold",
+      "takes": [
+        "photo",
+        "footage",
+        "person",
+        "object"
+      ],
+      "job": "the viewer notices the words stand inside the place because the subject crosses in front of them",
+      "fails": "When the subject hides the word's middle letters it misreads; with no cut-out, hold the plain picture or use its emptiest band.",
+      "code": "engine/src/scenes/example-type.ts coverRows | engine/src/scenes/example-type.ts bestBand | HF.depth",
+      "composes": [
+        "a lift gate cut-out",
+        "a clip's Matte subject",
+        "a rolling figure or the stressed word",
+        "a slow camera creep"
+      ],
+      "covers": [],
+      "carry": [
+        "behind the cut-out tower",
+        "from 3x behind the tower",
+        "media/tower-night.jpg"
+      ],
+      "look": "Word or figure in the band the subject crosses about a seventh of, subject's own pixels redrawn over it, slightly dimmed."
+    },
+    {
+      "part": "diecut",
+      "move": "strike",
+      "takes": [
+        "photo",
+        "object",
+        "person"
+      ],
+      "job": "the viewer notices the real thing because it drops onto the page, rimmed, casting its own shadow",
+      "fails": "A ragged cut or a subject too small to name reads as a cheap sticker; hold its own photo instead.",
+      "code": "engine/src/scenes/example-type.ts dieCut | engine/src/engine/graphics/shadow.ts shadowStyle | HF.arc",
+      "composes": [
+        "any lift gate cut-out",
+        "a figure standing behind it",
+        "a tag at its edge"
+      ],
+      "covers": [],
+      "carry": [
+        "the tower lifted off its night photo dropping onto the page as a die-cut",
+        "\"subjectWord\":\"Tokyo\""
+      ],
+      "look": "Paper-rimmed cut-out standing at the right edge, foot on the floor line, tip under the line's foot, landing tilted then flat."
+    },
+    {
+      "part": "rival",
+      "move": "compare",
+      "takes": [
+        "photo",
+        "object",
+        "drawn"
+      ],
+      "job": "the viewer notices the small margin because two outlines stand on one line, a bracket between tips",
+      "fails": "A ratio near one drawn small reads as two equal shapes; when the gap is the point, say the number or cut to both.",
+      "code": "engine/src/scenes/example-type.ts outlineOf | HF.draw",
+      "composes": [
+        "any two lifted subjects",
+        "a figure saying the difference",
+        "crop corners round the drawing"
+      ],
+      "covers": [],
+      "carry": [
+        "\"compare\":{\"ratio\":0.991}",
+        "the tower drafted against its rival under the captions"
+      ],
+      "look": "Two outlines side by side on one base line, dashed level lines off each tip, a bracket at the right, crop corners round it."
+    },
+    {
+      "part": "exit",
+      "move": "transform",
+      "takes": [
+        "type",
+        "photo",
+        "footage",
+        "page"
+      ],
+      "job": "the viewer notices the proof replace the claim because the line breaks apart as the number arrives",
+      "fails": "Breaking a line the viewer has not finished reading loses it; hold the line and cut to the figure on the word.",
+      "code": "engine/src/engine/graphics/statement.ts drawStatement | engine/src/engine/graphics/statement.ts Exit | HF.unwrite",
+      "composes": [
+        "a rolling figure taking its band",
+        "any said word as its trigger"
+      ],
+      "covers": [],
+      "carry": [
+        "\"exit\":{\"how\":\"scatter\",\"word\":\"three\"}",
+        "the line is thrown apart letter by letter"
+      ],
+      "look": "The line's letters thrown apart, sliced or ghosted in place while the figure fills the same band."
+    },
+    {
+      "part": "treated",
+      "move": "hold",
+      "takes": [
+        "drawn",
+        "type",
+        "object",
+        "page"
+      ],
+      "job": "the viewer notices a logo or figure belongs with the words because it wears their print",
+      "fails": "Burn over a real picture reads as clip-art and texture on every word muddies; leave the drawing clean.",
+      "code": "engine/src/engine/graphics/statement.ts treated | engine/src/engine/graphics/statement.ts GlyphSurface | HF.halftone | HF.slice",
+      "composes": [
+        "any kit's drawing or logo",
+        "a rolling figure",
+        "the stressed word",
+        "a slice-glitch on the landing word"
+      ],
+      "covers": [
+        "treated"
+      ],
+      "carry": [
+        "\"surface\":{\"halftone\":0.035,\"outline\":0.04,\"shadow\":0.05,\"burn\":1,\"seed\":3}",
+        "\"glitch\":true",
+        "its chromatic ghosts closing in"
+      ],
+      "look": "Halftone dots inside, a heavy outline and hard offset shadow round the shape, burn only on a sheet."
+    },
+    {
+      "part": "sparks",
+      "move": "reveal",
+      "takes": [
+        "type"
+      ],
+      "job": "the viewer notices the word being cut in because sparks fly from its moving wipe edge",
+      "fails": "Sparks on a calm line read as a gimmick; a plain wipe or a cut-in word does better.",
+      "code": "engine/src/engine/graphics/statement.ts wipeEdge | HF.reveal",
+      "composes": [
+        "a particle kit's sparks",
+        "a light sweep",
+        "any wiped word"
+      ],
+      "covers": [
+        "wipeEdge"
+      ],
+      "carry": [],
+      "look": "No plate draws it: the arriving word's wipe edge as a point to emit from."
+    },
+    {
+      "part": "flight",
+      "move": "transform",
+      "takes": [
+        "type",
+        "screen",
+        "post"
+      ],
+      "job": "the viewer notices one text becomes another because shared letters fly to their new places",
+      "fails": "Two texts sharing few letters scatter into noise; a plain cut between them reads cleaner.",
+      "code": "engine/src/engine/graphics/statement.ts matchGlyphs | HF.handoff",
+      "composes": [
+        "a name into its acronym",
+        "a capture's word into the film's type",
+        "any two lines said one after the other"
+      ],
+      "covers": [
+        "matchGlyphs"
+      ],
+      "carry": [],
+      "look": "No plate draws it: identical letters paired first, the rest after, each glyph flying to its partner."
+    },
+    {
+      "part": "box",
+      "move": "reveal",
+      "takes": [
+        "type",
+        "drawn",
+        "object",
+        "photo"
+      ],
+      "job": "the viewer notices the line fill its place because a ring or cut-out was laid to its measure",
+      "fails": "A box laid round words never said reads as an empty slide; cut to the words alone.",
+      "code": "engine/src/engine/graphics/statement.ts statementBox | HF.highlight | HF.select",
+      "composes": [
+        "a stat ring",
+        "a cut-out framing the words",
+        "a figure set to the line's width"
+      ],
+      "covers": [
+        "statementBox"
+      ],
+      "carry": [],
+      "look": "No plate draws it: the line's full block measured before it is said, something laid round it first."
+    },
+    {
+      "part": "ride",
+      "move": "carry",
+      "takes": [
+        "footage",
+        "person",
+        "object",
+        "screen"
+      ],
+      "job": "the viewer notices the words live in the shot because they move with a tracked point",
+      "fails": "A jittery track or a fast pan makes the words unreadable; pin them still while the picture moves.",
+      "code": "engine/src/engine/media.ts ride | engine/src/engine/graphics/statement.ts drawStatement | HF.follow | HF.plane",
+      "composes": [
+        "a followed point in a clip",
+        "a tracked surface's quad",
+        "a clip's Matte subject in front"
+      ],
+      "covers": [
+        "ride"
+      ],
+      "carry": [],
+      "look": "No plate draws it: the line drawn in a followed point's frame, or set into a tracked plane."
+    }
+  ],
+  "not_parts": []
+}

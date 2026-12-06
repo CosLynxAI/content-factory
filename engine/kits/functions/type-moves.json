@@ -1,0 +1,823 @@
+{
+  "kit": "type-moves",
+  "cards": [
+    "hyperframes-boil",
+    "hyperframes-contour",
+    "hyperframes-digits",
+    "hyperframes-echo",
+    "hyperframes-halftone",
+    "hyperframes-handoff",
+    "hyperframes-lit",
+    "hyperframes-outline",
+    "hyperframes-resolve",
+    "hyperframes-roll",
+    "hyperframes-roulette",
+    "hyperframes-select",
+    "hyperframes-slice",
+    "hyperframes-strike",
+    "hyperframes-swap",
+    "hyperframes-track",
+    "hyperframes-type",
+    "hyperframes-typed-cut",
+    "hyperframes-unwrite"
+  ],
+  "hash": "chn14e",
+  "parts": [
+    {
+      "part": "boil",
+      "move": "reveal",
+      "takes": [
+        "type",
+        "photo",
+        "footage"
+      ],
+      "job": "the viewer notices the words are drawn, not set, because each stroke redraws itself while the word grows",
+      "fails": "On a clean geometric letter it reads as a broken render, over 15 drawings a second it swims: hold the drawn word plain instead.",
+      "code": "HF.boil",
+      "composes": [
+        "a still photo of the made thing under it",
+        "footage held under the words",
+        "a drawn kit's own strokes",
+        "HF.cue pen on each throw"
+      ],
+      "covers": [
+        "HF.boil"
+      ],
+      "carry": [
+        "'by hand' in Permanent Marker",
+        "17% of the short side",
+        "a dim night photo",
+        "white with a soft dark shadow",
+        "the second word orange",
+        "HF.boil('#w', { at: 0.3, each: 0.25, push: 1.1, hold: 1.6 })"
+      ],
+      "look": "Two words mid-frame over a dark night photo, the second in the accent, thrown up from flat lines in turn, then boiling while the words and the photo push slowly."
+    },
+    {
+      "part": "push",
+      "move": "push",
+      "takes": [
+        "photo",
+        "footage",
+        "type",
+        "drawn",
+        "screen",
+        "object"
+      ],
+      "job": "the viewer notices the picture is alive because it creeps closer for the whole beat, never settling",
+      "fails": "Past about 1.15 over a short beat it reads as a zoom; for a verdict that must sit still, a locked hold does better.",
+      "code": "HF.push",
+      "composes": [
+        "a photo or footage plate",
+        "any line of type",
+        "a drawn subject",
+        "a captured screen"
+      ],
+      "covers": [
+        "HF.push"
+      ],
+      "carry": [
+        "HF.push('#ph', { from: 1.0, to: 1.08 })",
+        "HF.push('.ring', { from: 0.7, to: 1.15 })",
+        "HF.push('#w', { from: 1.08, to: 1 })",
+        "a 1.5 px ring growing"
+      ],
+      "look": "No plate of its own: it rides under others, the night photo creeping in, a thin ring growing behind a word, a word easing back from slightly large."
+    },
+    {
+      "part": "contour-ants",
+      "move": "hold",
+      "takes": [
+        "type",
+        "footage"
+      ],
+      "job": "the viewer notices one word marked as live because its own outline crawls round every letter",
+      "fails": "Dashes under 6 px turn to noise on a phone; on every word it is texture: hold the word plain.",
+      "code": "HF.contour",
+      "composes": [
+        "a heavy hero word",
+        "footage under the word",
+        "a word revealed by HF.reveal",
+        "HF.lit hero words"
+      ],
+      "covers": [
+        "HF.contour"
+      ],
+      "carry": [
+        "'fast' in Unbounded 500",
+        "22% of the short side",
+        "filled violet",
+        "white selection ants",
+        "HF.contour('#w', { at: 0.3, color: '#FFFFFF' })",
+        "#FFFFFF"
+      ],
+      "look": "One lowercase word centred on near-black, filled, white crawling dashes round every glyph and counter, the word easing back from slightly large."
+    },
+    {
+      "part": "contour-outline",
+      "move": "transform",
+      "takes": [
+        "type",
+        "footage"
+      ],
+      "job": "the viewer notices the word hollowed out because its fill leaves while its own contour stays",
+      "fails": "A fill leaving slower than 10 frames reads as a fade-out; a contour under 2 px vanishes: cut straight to the outlined word.",
+      "code": "HF.contour",
+      "composes": [
+        "footage seen through the hollow word",
+        "a word handed on by HF.handoff",
+        "HF.track settling the line"
+      ],
+      "covers": [
+        "HF.contour"
+      ],
+      "carry": [
+        "'yours' in Hanken Grotesk 500",
+        "tracked wide (+0.06 em)",
+        "a 3 px solid contour",
+        "HF.contour('#w', { at: 0.6, dash: false, width: 3, outline: 1.0 })"
+      ],
+      "look": "One widely tracked lowercase word centred on near-black; a solid contour fades up round it, then the fill leaves, a hairline outline left alone."
+    },
+    {
+      "part": "contour-fill",
+      "move": "transform",
+      "takes": [
+        "type",
+        "footage"
+      ],
+      "job": "the viewer notices the word become solid because only its contour stood until the fill lands at once",
+      "fails": "Taken with the outline option too it undoes itself; under 2 px the contour is lost on a phone: cut from outline to solid.",
+      "code": "HF.contour",
+      "composes": [
+        "a wordmark at the close",
+        "HF.cue impact on the fill",
+        "footage under the word"
+      ],
+      "covers": [
+        "HF.contour"
+      ],
+      "carry": [],
+      "look": "No plate of its own: the outline plate reversed, the contour standing first, the fill landing in one frame with a short bloom."
+    },
+    {
+      "part": "digits-build",
+      "move": "reveal",
+      "takes": [
+        "type"
+      ],
+      "job": "the viewer notices the figure being written because its digits arrive in turn, the number lengthening",
+      "fails": "More than six digits built one by one outstays the read: show the figure whole and build only its last digits.",
+      "code": "HF.digits",
+      "composes": [
+        "a unit span after the digits",
+        "HF.cue tick on each digit",
+        "HF.halftone on the built figure",
+        "a year or count from the line"
+      ],
+      "covers": [
+        "HF.digits"
+      ],
+      "carry": [
+        "a figure in Pixelify Sans 500 at 30% of the short side",
+        "red with a hard dark red extrusion on bone",
+        "built 2, 20, 200 a digit at a time",
+        "PERCENT sits under it",
+        "HF.digits('#n', { at: 0.3, each: 0.18, open: 'pop', hop: { at: 1.5, index: 1, to: 3 } })"
+      ],
+      "look": "A three-digit pixel figure centred on bone with a dark extrusion, digits popping in left to right, a small condensed caps unit word appearing under it."
+    },
+    {
+      "part": "digits-hop",
+      "move": "transform",
+      "takes": [
+        "type"
+      ],
+      "job": "the viewer notices what changed because one digit hops up, turns into its new value and drops back",
+      "fails": "A hop on a digit that is not the change reads as a bug: hop the changed one, or cut to the new figure.",
+      "code": "HF.digits",
+      "composes": [
+        "a corrected or updated figure",
+        "HF.cue tick on the hop",
+        "a value label in a chart"
+      ],
+      "covers": [
+        "HF.digits"
+      ],
+      "carry": [
+        "the middle 0 hops up, turns into 3 at the top and drops back: 230",
+        "hop: { at: 1.5, index: 1, to: 3 }"
+      ],
+      "look": "After the build the middle digit hops up, changes at the top and drops back on a spring; the unit word stays under it."
+    },
+    {
+      "part": "echo",
+      "move": "hold",
+      "takes": [
+        "type",
+        "footage"
+      ],
+      "job": "the viewer notices the word resonate because small copies of it drift out round it and fade",
+      "fails": "More than five copies, or copies over a third its size, or ones that never fade, compete with the word: hold it alone.",
+      "code": "HF.echo",
+      "composes": [
+        "a word over footage",
+        "a lit hero word",
+        "a sound's tail under the word"
+      ],
+      "covers": [
+        "HF.echo"
+      ],
+      "carry": [
+        "'one tap' in Geologica 600",
+        "16% of the short side",
+        "a violet radial field with a 1.5 px ring growing",
+        "HF.echo('#w', { at: 0.3, dur: 1.6, n: 3 })"
+      ],
+      "look": "Two words centred in a radial glow with a thin ring growing round them; three small copies drift off toward the corners and fade."
+    },
+    {
+      "part": "halftone",
+      "move": "transform",
+      "takes": [
+        "type",
+        "footage"
+      ],
+      "job": "the viewer notices the figure become print because its strokes break into a screen of dots",
+      "fails": "A heavy weight fills the dots and reads solid; dots under 0.4 of the cell read as noise: hold the solid figure.",
+      "code": "HF.halftone",
+      "composes": [
+        "a figure set by HF.counter",
+        "a screen's own dot display",
+        "footage under the figure"
+      ],
+      "covers": [
+        "HF.halftone"
+      ],
+      "carry": [
+        "62,000+ in Jost 500",
+        "22% of the short side over USERS",
+        "white on black",
+        "the figure comes back as an LED sign's dots",
+        "HF.halftone('#w', { at: 0.4, dur: 0.5 })",
+        "HF.halftone('#u', { at: 0.55, dur: 0.5 })"
+      ],
+      "look": "A figure over a caps unit word, centred, white on black; the figure then the word turn from solid to dots a beat apart."
+    },
+    {
+      "part": "halftone-part",
+      "move": "compare",
+      "takes": [
+        "type"
+      ],
+      "job": "the viewer notices two states in one word because part is screened while the rest stays solid",
+      "fails": "A cell over 0.12 em breaks a lowercase letter apart, and a split off a meaningful seam reads as damage: set the word whole.",
+      "code": "HF.halftone",
+      "composes": [
+        "a word with a meaningful seam",
+        "a brand name's two halves",
+        "footage under the word"
+      ],
+      "covers": [
+        "HF.halftone"
+      ],
+      "carry": [],
+      "look": "No plate of its own: one word, some of its glyphs in dots, the rest solid."
+    },
+    {
+      "part": "handoff",
+      "move": "carry",
+      "takes": [
+        "type"
+      ],
+      "job": "the viewer notices two words as one thought because their shared letter travels and grows the next",
+      "fails": "Words with no letter in common have no handoff, and a letter travelling over 0.8 s reads as a logo animation: cut between them.",
+      "code": "HF.handoff",
+      "composes": [
+        "a chapter word and its answer",
+        "a name built from the last scene's letter",
+        "a word kept across a hard cut"
+      ],
+      "covers": [
+        "HF.handoff"
+      ],
+      "carry": [
+        "KNOWS in STIX Two Text 700 caps",
+        "black on white at 14% of the short side",
+        "the W of WORK, set in Anton at 30% of the short side",
+        "HF.handoff('#a', '#b', { at: 0.5, dur: 0.5, keep: 3, into: 0 })"
+      ],
+      "look": "A small serif caps word above centre on white greys out; its kept letter flies, blurred, down and grows into a big condensed word whose letters slide out of it."
+    },
+    {
+      "part": "lit",
+      "move": "hold",
+      "takes": [
+        "type",
+        "footage"
+      ],
+      "job": "the viewer notices the hero words lifted above the rest because they carry their own light and shadow",
+      "fails": "On every word of a film it is sameness; on a light ground under weight 700 the ramp is lost: set the words plain.",
+      "code": "HF.lit",
+      "composes": [
+        "footage under it with the shade option",
+        "HF.rack's lifted words",
+        "a turn's one word"
+      ],
+      "covers": [
+        "HF.lit"
+      ],
+      "carry": [
+        "'sorted' in Host Grotesk 800",
+        "30% of the short side",
+        "settling from 104% as it lands",
+        "HF.lit('#w')"
+      ],
+      "look": "One heavy lowercase word centred on near-black, a vertical glow ramp in its own tint with a soft drop, settling from slightly large."
+    },
+    {
+      "part": "mark",
+      "move": "strike",
+      "takes": [
+        "page",
+        "post"
+      ],
+      "job": "the viewer notices which of the page's words matter because a marker wipes under them as said",
+      "fails": "On the film's own type it is refused; marked twice a beat or off the spoken words it nags: rack to the words unmarked.",
+      "code": "HF.mark",
+      "composes": [
+        "HF.rack's lifted words",
+        "a captured post or page",
+        "an element marked data-page",
+        "lit words, which it sets flat"
+      ],
+      "covers": [
+        "HF.mark"
+      ],
+      "carry": [],
+      "look": "No plate of its own: a pale wipe under a racked page's lifted phrase while the voice says it, once a beat."
+    },
+    {
+      "part": "reveal-rise",
+      "move": "reveal",
+      "takes": [
+        "type",
+        "footage"
+      ],
+      "job": "the viewer notices the line arrive as said because its glyphs rise from inside it, streaked by speed",
+      "fails": "On every line of a film it becomes the house tic; a line with no time to hold reads better cut in plain.",
+      "code": "HF.reveal",
+      "composes": [
+        "HF.lit hero words",
+        "footage under the line",
+        "HF.cue whoosh on its exit",
+        "a light sweep on the landed line"
+      ],
+      "covers": [
+        "HF.reveal"
+      ],
+      "carry": [
+        "'less than half' rises glyph by glyph out of its own mask",
+        "a light sweeping it once",
+        "HF.reveal('#l1', { at: 1.9, sheen: 3.0, out: 3.85 })",
+        "HF.reveal('#l2', { at: 2.15, dur: 0.8 })",
+        "HyperFrames type moves on a paper ground"
+      ],
+      "look": "On paper under a big figure: two lines rising glyph by glyph out of their masks, one after the other, the second in the accent, a light sweeping the first."
+    },
+    {
+      "part": "reveal-whip",
+      "move": "reveal",
+      "takes": [
+        "type",
+        "footage"
+      ],
+      "job": "the viewer notices the word arrive at speed because its glyphs whip in smeared and land sharp",
+      "fails": "Travel under a quarter of the frame reads as a nudge, and a vertical blur on it reads as soft focus: hard cut instead.",
+      "code": "HF.reveal",
+      "composes": [
+        "a camera whip in footage",
+        "HF.cue whoosh",
+        "a word landing on a cut"
+      ],
+      "covers": [
+        "HF.reveal"
+      ],
+      "carry": [
+        "'smart' in Funnel Display 500",
+        "22% of the short side",
+        "half the frame's width, a 0.012 s stagger",
+        "HF.reveal('#w', { at: 0.3, from: 'left' })"
+      ],
+      "look": "One lowercase word centred on near-black whipping in from the left, streaked sideways until it sharpens where it lands."
+    },
+    {
+      "part": "counter",
+      "move": "reveal",
+      "takes": [
+        "type"
+      ],
+      "job": "the viewer notices the figure's weight because it steps up on twos and nearly misses before landing",
+      "fails": "A small figure, or a count with nothing growing behind it, gains nothing from steps: cut in at its value and hold.",
+      "code": "HF.counter",
+      "composes": [
+        "a unit span after the figure",
+        "HF.cue tick on each step",
+        "a chart's value label",
+        "the measured thing beside it"
+      ],
+      "covers": [
+        "HF.counter"
+      ],
+      "carry": [
+        "4,000 tonnes",
+        "the near miss 3,999 for two frames",
+        "an accent plate wipes over the figure's slot",
+        "HF.counter('#n', 4000, { at: 0.45, dur: 1.1 })"
+      ],
+      "look": "Top of a paper card: a small label, then a big figure stepping up from under a wiping accent plate, its unit small after it."
+    },
+    {
+      "part": "axis",
+      "move": "transform",
+      "takes": [
+        "type"
+      ],
+      "job": "the viewer notices the word do what it says because its glyphs squeeze or grow heavy as said",
+      "fails": "On a face without those variable axes nothing moves, and a move unrelated to the word's meaning is decoration: hold the word.",
+      "code": "HF.axis",
+      "composes": [
+        "a variable face from the cast",
+        "HF.track on the same line",
+        "a word over footage"
+      ],
+      "covers": [
+        "HF.axis"
+      ],
+      "carry": [
+        "'the Eiffel's.' rises and loses weight and width on its variable axes as it is said",
+        "HF.axis('#l2', { at: 2.45, dur: 0.9, from: { wght: 900, wdth: 112 }, to: { wght: 250, wdth: 88 } })"
+      ],
+      "look": "The last of three stacked lines on paper, in the accent, losing weight and width glyph by glyph after it rises."
+    },
+    {
+      "part": "ghost",
+      "move": "reveal",
+      "takes": [
+        "type",
+        "person",
+        "footage"
+      ],
+      "job": "the viewer notices each word as it is spoken because it sharpens in from a blurred ghost",
+      "fails": "Off the voice's timing it reads as captions arriving late; for a single hero word, a hard cut lands harder.",
+      "code": "HF.ghost",
+      "composes": [
+        "words strewn round a speaker in footage",
+        "a person's talk clip",
+        "a lead line over any hero word"
+      ],
+      "covers": [
+        "HF.ghost"
+      ],
+      "carry": [
+        "a small grey 'how do you'",
+        "a small grey running line",
+        "PERCENT sits under it",
+        "HF.ghost('#q', { at: 0.05, each: 0.06 })",
+        "HF.ghost('#lead', { at: 0.1, each: 0.06 })",
+        "HF.ghost('#a', { at: 0.2 })"
+      ],
+      "look": "No plate of its own: small grey lead lines sharpening in word by word above or under a hero word, before the hero's own move."
+    },
+    {
+      "part": "roll",
+      "move": "transform",
+      "takes": [
+        "type"
+      ],
+      "job": "the viewer notices how much one claim covers because one fixed lead ticks through many endings",
+      "fails": "Steps over 0.4 s read as a list read out; a queue in another look reads as a menu: cut to the last word.",
+      "code": "HF.roll",
+      "composes": [
+        "HF.cue tick on each step",
+        "a product's real feature names",
+        "a screen's own list"
+      ],
+      "covers": [
+        "HF.roll"
+      ],
+      "carry": [
+        "'can do' in Hanken Grotesk 500",
+        "6.5% of the short side",
+        "sign in, messaging, company, internal tools, payments, video play, documents, spreadsheets",
+        "the next three words waiting under it at 14% of the ink",
+        "HF.roll('#slot', ['sign in', 'messaging', 'company', 'internal tools', 'payments', 'video play', 'documents', 'spreadsheets'], { at: 0.4, each: 0.2 })"
+      ],
+      "look": "A small lead phrase just left of centre on charcoal with the slot after it; three dim queued words stacked under the slot, ticking up on twos."
+    },
+    {
+      "part": "roulette",
+      "move": "transform",
+      "takes": [
+        "type"
+      ],
+      "job": "the viewer notices many makers behind one word because it changes its look every two frames, then settles",
+      "fails": "One family at several weights reads as flicker, and four frames a look as a slideshow: cut straight to the settled word.",
+      "code": "HF.roulette",
+      "composes": [
+        "the cast's own faces",
+        "the beat's own classes",
+        "a word over footage",
+        "a word restyling mid-hold"
+      ],
+      "covers": [
+        "HF.roulette"
+      ],
+      "carry": [
+        "'a human' at 13% of the short side",
+        "pale grey",
+        "a brush marker in Caveat, a typed Special Elite, a heavy condensed caps Anton, a light Bodoni italic, a light tracked grotesk",
+        "settling in Anton caps",
+        "HF.roulette('#w', { at: 0.3, dur: 0.8, looks: ['.r-hand', '.r-type', '.r-didone', '.r-thin', { textTransform: 'uppercase' }] })"
+      ],
+      "look": "A small grey lead line over the word, both left-aligned near centre on pale grey; the word flickers through five faces and settles in condensed caps."
+    },
+    {
+      "part": "select",
+      "move": "hold",
+      "takes": [
+        "type",
+        "screen"
+      ],
+      "job": "the viewer notices the words are an editable layer because a selection box with handles grows round them",
+      "fails": "On a subject not about making or editing it is a tool's chrome over the story; handles under 10 px vanish: hold the words.",
+      "code": "HF.select",
+      "composes": [
+        "a captured design screen",
+        "HF.type filling the box",
+        "a drawn layout being made"
+      ],
+      "covers": [
+        "HF.select"
+      ],
+      "carry": [
+        "'make art?' in Rubik 800 lowercase",
+        "13% of the short side on off-white",
+        "eight square handles",
+        "#D0021B",
+        "HF.select('#w', { at: 0.5, color: '#D0021B', dash: true, handles: 8, guides: true })"
+      ],
+      "look": "A small grey lead over a heavy lowercase phrase centred on off-white; red guides run to the edges, then a dashed box with eight handles grows."
+    },
+    {
+      "part": "slice-part",
+      "move": "reveal",
+      "takes": [
+        "type",
+        "photo"
+      ],
+      "job": "the viewer notices what the word held because it splits on a rule and parts round it",
+      "fails": "On a word not about cutting or breaking it is a gimmick; a gap over 0.6 em loses the word: cut to its answer.",
+      "code": "HF.slice",
+      "composes": [
+        "a wordmark between the bands",
+        "the answer word",
+        "a photo between the bands",
+        "a sideways tear"
+      ],
+      "covers": [
+        "HF.slice"
+      ],
+      "carry": [
+        "EDIT in Jost 800 caps at 34% of the short side",
+        "black on white",
+        "'cut.' in a red Bodoni italic grows in the gap",
+        "HF.slice('#w', { at: 0.3, guides: '#D0021B', between: '#c', gap: 0.62 })",
+        "#D0021B"
+      ],
+      "look": "One heavy caps word centred on white; a red rule crosses its middle, the halves part up and down, a small red italic word grows in the gap."
+    },
+    {
+      "part": "slice-rebuild",
+      "move": "reveal",
+      "takes": [
+        "type"
+      ],
+      "job": "the viewer notices the word assembled because its bands arrive apart and snap together past their place",
+      "fails": "On a word not about building or mending it is a gimmick; with line-height far from 1 the bands miss: cut the word in.",
+      "code": "HF.slice",
+      "composes": [
+        "a mended thing in footage",
+        "HF.cue impact on the snap",
+        "a name built at the close"
+      ],
+      "covers": [
+        "HF.slice"
+      ],
+      "carry": [],
+      "look": "No plate of its own: bands arrive apart and snap together on a spring, the guides fading after."
+    },
+    {
+      "part": "strike",
+      "move": "strike",
+      "takes": [
+        "type"
+      ],
+      "job": "the viewer notices the named thing cancelled because a bar crosses it as said and it recedes",
+      "fails": "Struck off its spoken word it reads as a typo, and a bar under 0.06 em vanishes on a phone: cut the word out.",
+      "code": "HF.strike",
+      "composes": [
+        "a price or year as its label",
+        "a spoken list struck in turn",
+        "a word over footage"
+      ],
+      "covers": [
+        "HF.strike"
+      ],
+      "carry": [
+        "'privacy' in STIX Two Text 500",
+        "12% of the short side on cream paper",
+        "with 'sold' riding its end",
+        "45% of its ink",
+        "#E2581B",
+        "HF.strike('#s', { at: 0.5, color: '#E2581B', label: 'sold', labelSize: 0.3, swell: '#big' })"
+      ],
+      "look": "A serif word above centre on cream struck by an orange bar with a tiny label at its end, the word dimming."
+    },
+    {
+      "part": "strike-swell",
+      "move": "compare",
+      "takes": [
+        "type"
+      ],
+      "job": "the viewer notices what replaces the old word because it swells up only once the bar crosses it",
+      "fails": "A replacement that is not the struck word's answer reads as two ideas: then a hard cut to it is cleaner.",
+      "code": "HF.strike",
+      "composes": [
+        "the replacement word from the line",
+        "HF.lit on the replacement",
+        "HF.cue impact on the swell"
+      ],
+      "covers": [
+        "HF.strike"
+      ],
+      "carry": [
+        "FREEDOM in Anton swells under it from a third of its size on a spring to 22% of the short side, in the same orange",
+        "swell: '#big'"
+      ],
+      "look": "Under the struck word, a big condensed caps word in the same orange swells up from a third of its size on a spring."
+    },
+    {
+      "part": "swap",
+      "move": "strike",
+      "takes": [
+        "type",
+        "footage"
+      ],
+      "job": "the viewer notices the word hit because its weight jumps, the picture inverts and it punches in",
+      "fails": "An inversion over 4 frames is a strobe and a photosensitivity risk; twice a beat it is a glitch: a hard cut does better.",
+      "code": "HF.swap",
+      "composes": [
+        "HF.cue impact on the hit",
+        "a word over footage",
+        "the turn of a beat"
+      ],
+      "covers": [
+        "HF.swap"
+      ],
+      "carry": [
+        "'more' in Rethink Sans 400",
+        "24% of the short side",
+        "at 0.9 s it swaps to 800 with +0.05 em tracking",
+        "HF.swap('#w', { at: 0.9, weight: 800, tracking: 0.05, punch: 1.4 })"
+      ],
+      "look": "One lowercase word centred on near-black; it jumps to heavy, the whole frame inverts for two frames, and it punches in from large."
+    },
+    {
+      "part": "track",
+      "move": "transform",
+      "takes": [
+        "type",
+        "footage"
+      ],
+      "job": "the viewer notices the line settle because its letters close up as it shrinks, never reflowing",
+      "fails": "Under 0.5 s it reads as a glitch, over 1.5 s as drift, and tracking under -0.05 em fuses glyphs: hold the line.",
+      "code": "HF.track",
+      "composes": [
+        "a line over footage",
+        "HF.lit on the settled line",
+        "a variable face from the cast"
+      ],
+      "covers": [
+        "HF.track"
+      ],
+      "carry": [
+        "'chats that do' in Onest 500",
+        "11% of the short side",
+        "darkens into indigo",
+        "#3B1F9E",
+        "HF.track('#w', { at: 0.3, dur: 1.1, from: 0.08, to: -0.03, scale: [1.15, 0.6], dim: '#3B1F9E' })"
+      ],
+      "look": "One line centred on near-black, its letters closing in toward the middle while it shrinks and darkens, motion-blurred."
+    },
+    {
+      "part": "type-typed",
+      "move": "reveal",
+      "takes": [
+        "type",
+        "screen"
+      ],
+      "job": "the viewer notices a line being entered because its characters land behind a caret on an uneven rhythm",
+      "fails": "Typed under about 3% of the short side it is unreadable on a phone; a long line typed outstays the read: show it whole.",
+      "code": "HF.type",
+      "composes": [
+        "a captured app's input field",
+        "a [word] chip from the product",
+        "HF.unwrite clearing the field first"
+      ],
+      "covers": [
+        "HF.type"
+      ],
+      "carry": [
+        "'say it with a tap.' typed small (Hanken Grotesk 400, 3.8% of the short side)",
+        "HF.type('#t', 'say it with a tap.', { at: 0.2, dur: 1.0, then: '#big' })"
+      ],
+      "look": "A small line typed centred on near-black behind a solid caret on an irregular rhythm, the caret held after the last key."
+    },
+    {
+      "part": "typed-cut",
+      "move": "strike",
+      "takes": [
+        "type"
+      ],
+      "job": "the viewer notices the typed setup pay off because a hard cut lands its one big word",
+      "fails": "A crossfade into the big word loses the hit, and a setup over 6% of the short side stops being one: cut to it.",
+      "code": "HF.type",
+      "composes": [
+        "a big word from the cast",
+        "HF.cue impact on the cut",
+        "a captured search field as the setup"
+      ],
+      "covers": [
+        "HF.type"
+      ],
+      "carry": [
+        "'TAP.' in Big Shoulders Display 800 at 44% of the short side",
+        "settling from 1.15 to its size over 0.67 s",
+        "then: '#big'"
+      ],
+      "look": "After the typed line, a hard cut to one huge condensed caps word centred, settling from slightly large."
+    },
+    {
+      "part": "unwrite-delete",
+      "move": "transform",
+      "takes": [
+        "type",
+        "screen"
+      ],
+      "job": "the viewer notices the line being edited away because its glyphs go one by one behind a caret",
+      "fails": "A delete with no caret reads as a glitch; when nothing new is typed in its place, a plain cut away does better.",
+      "code": "HF.unwrite",
+      "composes": [
+        "HF.type writing the new line",
+        "a captured caption or field",
+        "an agent's edit on a screen"
+      ],
+      "covers": [
+        "HF.unwrite"
+      ],
+      "carry": [
+        "'we built a tool' in Rubik 800 lowercase",
+        "9% of the short side on blue-black",
+        "a green caret",
+        "HF.unwrite('#a', { at: 0.5, per: 0.07 })"
+      ],
+      "look": "A heavy lowercase line above centre on blue-black deleted from the left behind a green caret, the rest closing up."
+    },
+    {
+      "part": "unwrite-dissolve",
+      "move": "transform",
+      "takes": [
+        "type",
+        "footage"
+      ],
+      "job": "the viewer notices the words being forgotten because each glyph breaks into grain and drifts off",
+      "fails": "Faster than 0.3 s a glyph it reads as a cut, and on words not yet read it loses them: hold them first.",
+      "code": "HF.unwrite",
+      "composes": [
+        "the scene's own grain",
+        "footage under the words",
+        "a line about memory or noise"
+      ],
+      "covers": [
+        "HF.unwrite"
+      ],
+      "carry": [
+        "'it forgot' in Hanken Grotesk 600 grey",
+        "HF.unwrite('#b', { at: 0.55, how: 'dissolve', per: 0.12 })"
+      ],
+      "look": "A grey line under the deleted one breaking into grain glyph by glyph in a seeded order, drifting up as it fades."
+    }
+  ],
+  "not_parts": []
+}

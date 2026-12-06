@@ -1,0 +1,231 @@
+{
+  "kit": "homing",
+  "cards": [
+    "homing-apart",
+    "homing-chart",
+    "homing-stream",
+    "homing"
+  ],
+  "hash": "1p624cf",
+  "parts": [
+    {
+      "part": "stream",
+      "move": "carry",
+      "takes": [
+        "screen",
+        "post",
+        "page",
+        "drawn"
+      ],
+      "job": "the viewer notices the whole built from its parts because each flies home, the key piece last",
+      "fails": "On a photo, or a picture with few pieces, it reads as scatter; hold the picture still and mark its key part instead.",
+      "code": "engine/src/engine/graphics/homing.ts Homing | kit homing-stream --alpha",
+      "composes": [
+        "a capture or post",
+        "the brand's logo",
+        "a clip frame by frame",
+        "a kit's render as its picture",
+        "a Cam2D push over it",
+        "a tracked screen plane"
+      ],
+      "covers": [
+        "homing"
+      ],
+      "carry": [
+        "media/fees.png",
+        "+$25.85 in fees",
+        "Four fees, one total",
+        "A real checkout built from its own pieces",
+        "the total landing last in its place, underlined and tagged with the fees it hides"
+      ],
+      "look": "Kicker words over a phone capture centred on paper; pieces launch from below the frame and arc home turning, the total last, underlined, a tag beside it."
+    },
+    {
+      "part": "arrive",
+      "move": "reveal",
+      "takes": [
+        "screen",
+        "post",
+        "page"
+      ],
+      "job": "the viewer notices the real order things happened because each piece pops in reading order, one slot waiting",
+      "fails": "When the order means nothing, the fill-in is busywork; cut straight to the whole picture held, its key part marked.",
+      "code": "engine/src/engine/graphics/homing.ts Homing | kit homing --alpha",
+      "composes": [
+        "a chat or feed capture",
+        "a list on a page",
+        "a tracked screen plane",
+        "the pieces' cast shadows",
+        "a seam into the next shot by the picture's region"
+      ],
+      "covers": [
+        "homing"
+      ],
+      "carry": [
+        "media/thread.png",
+        "the link that steals",
+        "The text came in this order",
+        "A real text thread replaying in its own order",
+        "the scam link arriving last on its word"
+      ],
+      "look": "Two-line kicker, large last word; the capture below on paper, bubbles sliding up with a pop, the hero's slot empty until its word, then underlined and tagged."
+    },
+    {
+      "part": "apart",
+      "move": "transform",
+      "takes": [
+        "page",
+        "screen",
+        "post"
+      ],
+      "job": "the viewer notices which one line of a block matters because the block parts and it pulls furthest",
+      "fails": "On a short block or a single line it barely parts; hold the page and underline the one line instead.",
+      "code": "engine/src/engine/graphics/homing.ts Homing | kit homing-apart --alpha",
+      "composes": [
+        "a document's paragraph",
+        "a stack of rows",
+        "a page crop of one block",
+        "a Cam2D push",
+        "a mask seam into the next shot"
+      ],
+      "covers": [
+        "homing"
+      ],
+      "carry": [
+        "media/fed-fomc.jpg",
+        "a quarter point",
+        "A real statement's paragraph parting into its lines",
+        "it closes on 'lower'"
+      ],
+      "look": "A tall paragraph filling the width, lines parting with paper between, one pulled further, closing on its word, underlined, the page opening under it for a pill tag."
+    },
+    {
+      "part": "grow",
+      "move": "reveal",
+      "takes": [
+        "drawn",
+        "screen",
+        "page"
+      ],
+      "job": "the viewer notices where the trend ends because real bars rise in a wave, the key one last",
+      "fails": "A chart that does not state the claim, or a photo; hold the finished chart with its one figure set large.",
+      "code": "engine/src/engine/graphics/homing.ts Homing | engine/src/engine/graphics/homing.ts inkBounds | kit homing-chart --alpha",
+      "composes": [
+        "a real bar chart",
+        "a stacked chart's segments",
+        "a rolling figure",
+        "a Cam2D push",
+        "a report page's chart crop"
+      ],
+      "covers": [
+        "homing"
+      ],
+      "carry": [
+        "media/chart.png",
+        "Built up near the water",
+        "146",
+        "the last bar landing in the accent as the figure above counts to 146",
+        "2023."
+      ],
+      "look": "Kicker words top left, figure top right, the chart below trimmed to its ink; bars rise from the baseline in a wave, labels riding, the last landing stressed."
+    },
+    {
+      "part": "front",
+      "move": "reveal",
+      "takes": [
+        "drawn",
+        "screen"
+      ],
+      "job": "the viewer notices how the line got there because it plays forward behind a moving front",
+      "fails": "Given under 2.8 s the front rushes and reads as a wipe; hold the whole chart and read its last point.",
+      "code": "engine/src/engine/graphics/homing.ts Homing | engine/src/engine/graphics/statement.ts drawFigure | kit homing-chart --alpha",
+      "composes": [
+        "a real line or area chart",
+        "its own tick labels as tags",
+        "a reading rolling with the front",
+        "a push into the plot"
+      ],
+      "covers": [
+        "homing",
+        "rolling figure"
+      ],
+      "carry": [],
+      "look": "A wide chart edge to edge under the words, its plot pushed in following the front, bare gridlines ahead, a mark where front meets data, settling back to whole."
+    },
+    {
+      "part": "rolling-figure",
+      "move": "push",
+      "takes": [
+        "type",
+        "drawn"
+      ],
+      "job": "the viewer notices the takeaway number because it counts up with what the bars on screen show",
+      "fails": "When the number alone is the point and nothing grows with it, set it still and large on a cut.",
+      "code": "engine/src/engine/graphics/statement.ts drawFigure | HF.count",
+      "composes": [
+        "a real chart's bars",
+        "a line chart's front",
+        "a tally on a capture",
+        "any kit's growing thing"
+      ],
+      "covers": [
+        "rolling figure"
+      ],
+      "carry": [
+        "146"
+      ],
+      "look": "A large figure beside or under the kicker words, counting bar by bar on the chart's one scale and standing on the hero's value."
+    },
+    {
+      "part": "hero-tag",
+      "move": "strike",
+      "takes": [
+        "screen",
+        "post",
+        "page",
+        "drawn"
+      ],
+      "job": "the viewer notices what the words leave unsaid because a short tag lands beside the underlined key piece",
+      "fails": "A tag repeating the hero's words, or more than one; cut to the line underlined alone, with no tag.",
+      "code": "engine/src/engine/graphics/homing.ts Homing | HF.mark",
+      "composes": [
+        "any capture's key line",
+        "a page's figure",
+        "a price or a link on a screen",
+        "a tracked screen plane"
+      ],
+      "covers": [
+        "homing"
+      ],
+      "carry": [
+        "a quarter point",
+        "+$25.85 in fees",
+        "the link that steals"
+      ],
+      "look": "An underline drawn under the landed hero, a small pill tag set at its end or the page parting under it for the tag."
+    },
+    {
+      "part": "lift-out",
+      "move": "push",
+      "takes": [
+        "page",
+        "screen",
+        "post"
+      ],
+      "job": "the viewer notices the key words large because they lift out of the page, their slot left outlined",
+      "fails": "A long hero or a tall picture leaves no room; keep it in its slot, underlined, and hold.",
+      "code": "engine/src/engine/graphics/homing.ts Homing | HF.rack",
+      "composes": [
+        "a wide web page",
+        "an article's one line",
+        "the page's own photo or diagram lifted with it"
+      ],
+      "covers": [
+        "homing"
+      ],
+      "carry": [],
+      "look": "On a wide page the landed hero lifts into the room above as a large strip, its slot outlined, the page's own picture set large at lower right."
+    }
+  ],
+  "not_parts": []
+}

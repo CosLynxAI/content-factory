@@ -1,0 +1,167 @@
+{
+  "kit": "engrave",
+  "cards": [
+    "engrave-drawn",
+    "engrave"
+  ],
+  "hash": "ltf7vi",
+  "parts": [
+    {
+      "part": "engraved-subject",
+      "move": "transform",
+      "takes": [
+        "photo",
+        "footage",
+        "object"
+      ],
+      "job": "the viewer notices the thing's form because its lines bend over its surface and nothing else is drawn",
+      "fails": "On a face, a screenshot or words the lines melt them; a speck-sized subject vanishes. A plain hold on the photo reads better.",
+      "code": "engine/src/engine/engrave.ts engraveMedia | engine/src/scenes/example-engrave.ts subjectMask | engine/src/scenes/example-engrave.ts upright",
+      "composes": [
+        "a lifted still with its depth map",
+        "a clip's clearest still",
+        "another kit's render as Media",
+        "a slow push and a swinging light"
+      ],
+      "covers": [
+        "engraving"
+      ],
+      "carry": [
+        "media/cheetah.jpg",
+        "A running cheetah's photo",
+        "the cat set whole inside the oval",
+        "its lines bent over its body and lit from the upper left"
+      ],
+      "look": "One subject cut whole inside an oval medallion, centred low under the caption strip, its silhouette one clean line, its surroundings an even field of fine lines."
+    },
+    {
+      "part": "burin-cut",
+      "move": "reveal",
+      "takes": [
+        "photo",
+        "drawn",
+        "object",
+        "footage"
+      ],
+      "job": "the viewer notices the picture arrive on the word because a hot burin cuts it line by line",
+      "fails": "Over a picture the viewer already saw, or a cut slower than the line, it stalls; a cut onto the finished plate reads better.",
+      "code": "engine/src/engine/engrave.ts engraveMedia | engine/src/engine/graphics/ink.ts sparks | engine/src/engine/graphics/ink.ts spark",
+      "composes": [
+        "any engraved still or clip",
+        "a word in the narration to time it",
+        "a lit band passing after the cut"
+      ],
+      "covers": [
+        "engraving"
+      ],
+      "carry": [
+        "sprint",
+        "opens",
+        "a white-hot burin cutting it on across the lines with sparks flying off its head",
+        "the lit band passing down the cat"
+      ],
+      "look": "A diagonal wipe crosses the medallion over its faint ghost, a bright head with sparks riding the front, then a lit band sweeps down repeatedly."
+    },
+    {
+      "part": "die-relief",
+      "move": "transform",
+      "takes": [
+        "drawn",
+        "object"
+      ],
+      "job": "the viewer notices which part holds which because each nested part stands a step higher, lit",
+      "fails": "With a usable photo of the thing, the die reads as a diagram; with few parts it reads empty. Hold the real photo instead.",
+      "code": "engine/src/scenes/example-engrave.ts reliefOf | engine/src/engine/graphics/ink.ts inkPrim | engine/src/engine/graphics/ink.ts expandRows | engine/src/engine/engrave.ts engraveMedia",
+      "composes": [
+        "the subject's 6-16 parts as primitives",
+        "a hero part lit brightest",
+        "the burin cut",
+        "part rings"
+      ],
+      "covers": [
+        "engraving"
+      ],
+      "carry": [
+        "The poppet valve, 6 bar",
+        "the valve's parts raised out of the plate",
+        "the poppet first",
+        "the stem a rib"
+      ],
+      "look": "A tall mechanism of stacked closed outlines, coil inside, rib through it, raised and lit from upper left inside the oval, a burin streak crossing its foot."
+    },
+    {
+      "part": "part-rings",
+      "move": "reveal",
+      "takes": [
+        "photo",
+        "drawn",
+        "object",
+        "screen"
+      ],
+      "job": "the viewer notices each named part because a hairline ring and keyed chip land on it",
+      "fails": "More than three parts, or parts the voice never names, clutter the subject; a plain push to the one part reads better.",
+      "code": "engine/src/engine/media.ts toScreen | HF.callout",
+      "composes": [
+        "any still or drawing under a push",
+        "the narration's own part names",
+        "a figure number as the key"
+      ],
+      "covers": [],
+      "carry": [
+        "spine",
+        "tail",
+        "the spine and tail ringed on keyed chips"
+      ],
+      "look": "Up to three thin accent circles on the subject, staggered 0.4 s apart after the cut, each beside a small ruled name chip, chips kept apart."
+    },
+    {
+      "part": "engraved-field",
+      "move": "hold",
+      "takes": [
+        "photo",
+        "footage",
+        "drawn"
+      ],
+      "job": "the viewer notices the whole frame is one engraving because the plates around repeat the picture's own light",
+      "fails": "Behind a screenshot, a face or busy type it fights for the eye; a plain dark hold carries the subject more cleanly.",
+      "code": "engine/src/engine/engrave.ts engraveGround",
+      "composes": [
+        "any picture's broad light",
+        "a held plate drifting against a push",
+        "another kit's element over it"
+      ],
+      "covers": [
+        "engraving"
+      ],
+      "carry": [
+        "field of engraved plates",
+        "P(doom)'s scratchboard engraving"
+      ],
+      "look": "The full frame tiled with irregular hatched stone-like plates, lit upper left, drifting slowly opposite the push."
+    },
+    {
+      "part": "treatise-caption",
+      "move": "reveal",
+      "takes": [
+        "type"
+      ],
+      "job": "the viewer notices the figure's name and number first because it is set as a treatise plate's caption",
+      "fails": "Over a picture with its own words, or a label longer than six words, it competes; the factory's plain caption reads better.",
+      "code": "engine/src/engine/graphics/statement.ts drawStatement | engine/src/engine/graphics/statement.ts keyWords | engine/src/engine/graphics/statement.ts fitKeyWords | engine/src/engine/graphics/source.ts label",
+      "composes": [
+        "a place, name or date",
+        "a stressed figure in the accent",
+        "a plate number over it"
+      ],
+      "covers": [],
+      "carry": [
+        "The cheetah, 112 km/h",
+        "112",
+        "The poppet valve, 6 bar",
+        "6"
+      ],
+      "look": "Two lines of wide heavy type on a dark strip wiping across the top, a thin accent rule under it, the stressed figure in the accent."
+    }
+  ],
+  "not_parts": []
+}

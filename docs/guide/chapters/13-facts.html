@@ -1,0 +1,134 @@
+<section class="unit chapter" id="facts" data-num="3" data-part="A" data-title="Facts with sources" data-sub="Primary sources, exact words, and a script that checks them">
+<header class="ch-head">
+  <span class="num">Chapter 03</span>
+  <h1>Facts with sources</h1>
+  <p class="lede">Every claim in a reel comes from a page you read, and you can point at the exact words. A viewer who doubts one number stops believing the rest, and says so in the comments.</p>
+</header>
+
+<h2>Read the source, not the write-up</h2>
+<p>Start from the item that raised the question and read the pages it links to. Put a <b>primary source</b> first whenever there is one. That means the paper itself, a standards body, a government agency, a court or regulator, or the maker's own documentation. When a page cites a primary source, follow the citation and read that too. A write-up of a study is somebody's summary of it. The study itself holds the fact.</p>
+<p>Then find one to three <b>reference pages</b> for the mechanism, such as the encyclopedia article, the standard or the maker's manual. Read the lead and the sections that match your question. These pages hold the settled knowledge of how the thing works, and that is most of what an explainer explains.</p>
+
+<h2>Two kinds of fact</h2>
+<div class="grid2">
+  <div class="tile">
+    <span class="label">Story fact</span>
+    <h3>What happened</h3>
+    <p>It comes from the story's own source, with the exact words it rests on. That is three words at least and a sentence or two at most.</p>
+    <p class="small" style="margin:0">"The update changes how the clock handles daylight saving" is a story fact if the maker's release notes say so, in those words or nearly.</p>
+  </div>
+  <div class="tile">
+    <span class="label">Known fact</span>
+    <h3>How it works</h3>
+    <p>This is settled knowledge from a reference page, again with its exact words. It is never a dose, a cure, a forecast, or a figure that changes every year.</p>
+    <p class="small" style="margin:0">"A pin tumbler lock opens when every pin stack is lifted to the shear line" is a known fact. Any reference on locks says it.</p>
+  </div>
+</div>
+
+<h3>Is it settled?</h3>
+<p>Keep a known fact only if it is true now by the field's consensus, or by a product's or a rule's own documentation. Drop anything credible sources dispute.</p>
+<p>Sometimes a fact says more than its words hold ("always", "exactly", one case told as a rule). Narrow it to what the words do hold. Then check that your payoff still stands on what is left. If it does not, the reel is not ready.</p>
+
+<h2>The fact table</h2>
+<p>Keep every fact in one file, one row each. This is the most useful habit in the guide, because it makes every later step checkable.</p>
+<table>
+  <tr><th style="width:24mm">Field</th><th>What goes in it</th></tr>
+  <tr><td>claim</td><td>What the reel will say or show, in your words.</td></tr>
+  <tr><td>span</td><td>The exact words on the source page that hold it. Copy them and never retype them.</td></tr>
+  <tr><td>url</td><td>The page. For a PDF, the page number too.</td></tr>
+  <tr><td>kind</td><td>Story or known.</td></tr>
+  <tr><td>step</td><td>Which step of the mechanism it backs, or "hook", "turn", "payoff".</td></tr>
+</table>
+
+<div class="prompt">
+  <span class="label">Paste into Claude Code · research</span>
+<pre>Question for the reel: [QUESTION]
+Research it. Read the primary sources first (the paper, the agency, the
+maker's documentation), then 1-3 reference pages on the mechanism.
+Write facts.json: an array of { claim, span, url, kind, step }.
+- span is copied verbatim from the page, 3 words to 2 sentences. Never
+  paraphrase inside span. If you cannot find exact words, leave it out.
+- kind is "story" (what happened) or "known" (settled how-it-works).
+- step names the step of the mechanism it backs, or hook/turn/payoff.
+Then list what the reel still needs that no fact holds. Do not fill gaps
+from memory.</pre>
+</div>
+
+<h3>Check the spans with a script, not by eye</h3>
+<p>Models paraphrase, even inside quotation marks, and errors hide in a paraphrase. This short script fetches each page and confirms that every span is really on it. Run it after every research pass and after every rewrite.</p>
+<pre><span class="c">// check-facts.mjs  ·  node check-facts.mjs facts.json   (Node 22+)</span>
+import { readFile } from "node:fs/promises";
+const facts = JSON.parse(await readFile(process.argv[2], "utf8"));
+const norm = (s) => s
+  .replace(/&lt;(script|style)[\s\S]*?&lt;\/\1&gt;/gi, " ").replace(/&lt;[^&gt;]+&gt;/g, " ")
+  .replace(/&amp;nbsp;/g, " ").replace(/&amp;#(\d+);/g, (_, n) => String.fromCodePoint(n))
+  .replace(/&amp;amp;/g, "&amp;")
+  .replace(/[‘’]/g, "'").replace(/[“”]/g, '"')
+  .replace(/[–—]/g, "-").replace(/\s+/g, " ").toLowerCase();
+const pages = {};
+for (const f of facts) {
+  <span class="c">// a page that needs JavaScript: save it as text and put the file path in url</span>
+  pages[f.url] ??= norm(f.url.startsWith("http")
+    ? await (await fetch(f.url)).text() : await readFile(f.url, "utf8"));
+  console.log(pages[f.url].includes(norm(f.span)) ? "ok     " : "MISSING", f.claim);
+}</pre>
+<p>A MISSING line means the claim goes, or you fix the span by copying the real words. Never "fix" it by editing the span until it matches something the page did not say.</p>
+
+<h2>Numbers</h2>
+<ul>
+  <li><b>Every number has its span.</b> If you say it, show it or write it in the caption, it is in the table with its unit.</li>
+  <li><b>Keep the source's units and currency,</b> written the way the source writes them. Numbers go wrong when you convert them.</li>
+  <li><b>Four numbers at most in the whole reel,</b> one at most in the hook. Seven numbers read as a slide deck.</li>
+  <li><b>Pick numbers that make good pictures.</b> A share you can fill, a distance you can draw, a count you can line up (chapter 6).</li>
+  <li><b>Listen for them.</b> If a narrator reads "50" as "fifteen", record a new take. You cannot fix it in the edit (chapter 11).</li>
+</ul>
+
+<h3>Quotes and sources</h3>
+<ul>
+  <li>Words in quotation marks are a quote, word for word from the source. A line someone might say goes without quotation marks.</li>
+  <li>Quote only when the quote itself is the news. Name the source in a few plain words ("the maker says"). Never write "experts say".</li>
+  <li>When a fact needs its scope, give it a short clause before the payoff, such as "in one city, so far".</li>
+  <li>Put the sources in the post caption or a pinned comment. People who check are often the ones who share.</li>
+</ul>
+
+<h2>The fact sheet</h2>
+<p>Before anyone writes a line, write one page that says what the reel teaches. It takes twenty minutes and saves hours of rewriting.</p>
+<table>
+  <tr><th style="width:32mm">Field</th><th>What goes in it</th></tr>
+  <tr><td>The question</td><td>The one the hook opens, in the viewer's words.</td></tr>
+  <tr><td>The answer</td><td>In a sentence a stranger could repeat.</td></tr>
+  <tr><td>Why now</td><td>The peg, if there is one. Evergreen questions may have none.</td></tr>
+  <tr><td>The mechanism</td><td>Two to four steps, each backed by a row of the fact table.</td></tr>
+  <tr><td>The stakes</td><td>What it means for the viewer's own things, money, time or body.</td></tr>
+  <tr><td>The surprise</td><td>The one thing most people get wrong about it.</td></tr>
+  <tr><td>The use</td><td>What the viewer can do, check or decide after it, concrete enough to do this week.</td></tr>
+  <tr><td>Already made</td><td>The two or three best-known videos on this and the angle each took, so yours takes another.</td></tr>
+</table>
+
+<div class="tile purple">
+  <span class="label">When to drop the story</span>
+  <p>A sheet is <b>thin</b> when it has any of these:</p>
+  <ul>
+    <li>fewer than two solid facts;</li>
+    <li>no use;</li>
+    <li>a step of the mechanism no fact backs;</li>
+    <li>a payoff resting on a fact that did not survive the check.</li>
+  </ul>
+  <p style="margin:0">Do not pad a thin sheet with what you half-remember. Take the next question from the slate.</p>
+</div>
+
+<div class="ending">
+<div class="limits">
+  <span class="label">Where it breaks by hand</span>
+  <ul>
+    <li><b>Facts slip through.</b> The span checks out on Monday; on Wednesday the script is rewritten, a number is rounded, a "some" becomes "most", and nobody checks again. Most errors in published reels are made after the research.</li>
+    <li><b>The picture says more than the words.</b> Think of a chart drawn with the wrong scale, a map with the wrong border, or a label added in the edit. None of them are in the fact table, and all of them are claims.</li>
+    <li><b>Pages fight scripts.</b> Paywalls, JavaScript-only pages and PDFs make the span check fail for the wrong reason, and you are tempted to skip it.</li>
+  </ul>
+</div>
+<div class="cf">
+  <span class="label">How Content Factory handles this</span>
+  <p>Every fact it means to say is checked in code against the exact words of a page it read, every number against its own span. A fact that does not hold is dropped and named, and nothing is padded in from memory. The script and the words on screen are written from the facts that held.</p>
+</div>
+</div>
+</section>

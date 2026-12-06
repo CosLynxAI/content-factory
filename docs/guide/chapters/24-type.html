@@ -1,0 +1,85 @@
+<section class="unit chapter" id="type" data-num="9" data-part="B" data-title="Type" data-sub="Licensed faces, the generic look to avoid, sizes that read on a phone">
+<header class="ch-head">
+  <span class="num">Chapter 09</span>
+  <h1>Type</h1>
+  <p class="lede">In a reel, type is a picture. The key words are often the biggest thing on screen, and the face they are set in says as much about the reel as the colour does. Choose it for the subject, set it big, and never let a model choose it for you.</p>
+</header>
+
+<h2>Two roles, two faces</h2>
+<div class="grid2">
+  <div class="tile">
+    <span class="label">Key words</span>
+    <p style="margin:0">The display face sets the claim, the number and the word that turns. Make it big, heavy or distinctive, and choose it for the subject's world. It can carry personality because it is on screen for a second or two at a time.</p>
+  </div>
+  <div class="tile">
+    <span class="label">Captions</span>
+    <p style="margin:0">The text face sets the narration as sentence captions, low in the frame. It should be plain, sturdy and easy to read at small sizes on a moving picture. Its job is to disappear.</p>
+  </div>
+</div>
+<p>Use two faces in the whole reel, three at most (a monospace for code or data). Keeping the same faces, sizes and placements in every medium is half of the thread that holds a many-look reel together.</p>
+
+<h2>Where to find licensed faces</h2>
+<table>
+  <tr><th style="width:40mm">Source</th><th>Licence, and what to know</th></tr>
+  <tr><td>Google Fonts</td><td>Each family's page names its licence. Most are the SIL Open Font License (OFL), some Apache-2.0. The <code>@fontsource</code> npm packages carry the same files.</td></tr>
+  <tr><td>Velvetyne</td><td>A French type foundry of experimental libre faces, all OFL. Its display faces are ones no default font list reaches.</td></tr>
+  <tr><td>Collletttivo</td><td>An Italian collective of open-source designers. Its OFL faces have strong character.</td></tr>
+  <tr><td>The League of Moveable Type</td><td>One of the oldest open type foundries. OFL.</td></tr>
+  <tr><td>Use &amp; Modify</td><td>A curated list of libre faces from many designers, each with its licence linked.</td></tr>
+  <tr><td>Fontshare</td><td>Free for commercial use under its own licence (not OFL). Read it before relying on it.</td></tr>
+</table>
+<p>The OFL lets you use a face for anything, embed it, render it into video and modify it. You may not sell the font file itself. Rendering type into a reel is fine under every licence above. Keep the licence text with the font files in your project.</p>
+
+<h2>The generic look, and how to avoid it</h2>
+<p>Ask a model to "pick a modern font" and it reaches for the same short list every time: Inter, Roboto, Open Sans, Montserrat, Poppins, Lato, Playfair Display, Cormorant, IBM Plex, Space Grotesk, DM Sans. They are good faces, which is why they are everywhere. A reel set in them looks like every other generated video before anyone reads a word. Instead:</p>
+<ul>
+  <li><b>Choose from the subject's world.</b> An engineering story wants a technical grotesque or a monospace. A kitchen story wants a warm serif, and a money story a sharp, high-contrast didone. A story about handwriting wants a hand.</li>
+  <li><b>Choose the face yourself, then tell Claude its name.</b> Never let "choose a nice font" reach the model.</li>
+  <li><b>Change it between series,</b> and keep it for every reel inside one. A channel's type is part of how people recognise it.</li>
+</ul>
+<table class="compact">
+  <tr><th style="width:34mm">For</th><th>Faces worth trying (OFL unless noted)</th></tr>
+  <tr><td>Heavy display</td><td>Bricolage Grotesque, Big Shoulders Display, Unbounded, Anton</td></tr>
+  <tr><td>Serif display</td><td>Fraunces, Young Serif, Gloock, Bodoni Moda</td></tr>
+  <tr><td>Technical and data</td><td>Martian Mono, JetBrains Mono</td></tr>
+  <tr><td>Drawn by hand</td><td>Gaegu, Nanum Pen Script, Permanent Marker (Apache-2.0)</td></tr>
+  <tr><td>Experimental</td><td>Basteleur (Velvetyne), Karrik (Collletttivo)</td></tr>
+  <tr><td>Captions</td><td>Atkinson Hyperlegible (designed for legibility), Schibsted Grotesk, Public Sans</td></tr>
+</table>
+<p class="small">Treat this as a starting list. Any of them becomes generic if everyone uses it. Browse Fonts In Use to see faces set in real work before you choose.</p>
+
+<h2>Sizes that read on a phone</h2>
+<p>All sizes are for a 1080 by 1920 frame.</p>
+<table>
+  <tr><th style="width:46mm">What</th><th>Size and rule</th></tr>
+  <tr><td>The line that owns a frame</td><td>About 96 to 140 px in a heavy face. The word that matters 1.3 to 1.5 times bigger, in the accent.</td></tr>
+  <tr><td>Captions</td><td>About 44 to 56 px, two lines at most, about 32 to 40 characters a line, on a soft translucent box.</td></tr>
+  <tr><td>Labels on a diagram</td><td>No smaller than about 36 px. If it must be smaller, it should not be there.</td></tr>
+  <tr><td>Time on screen</td><td>About 0.3 seconds a word, and never under 0.7 seconds for anything that must be read.</td></tr>
+  <tr><td>Contrast</td><td>At least 3:1 against the pixels actually behind the word (4.5:1 for captions), measured on the rendered frame instead of guessed. Over a busy picture, put a plate behind the type.</td></tr>
+  <tr><td>Where</td><td>Inside the safe zone (chapter 13), clear of the platform's buttons and caption.</td></tr>
+</table>
+
+<h2>Type that moves</h2>
+<ul>
+  <li><b>Build as said.</b> Key words arrive word by word as the voice says them, never all at once before.</li>
+  <li><b>Hold still while read.</b> Type that drifts, wobbles or scales while someone reads it is harder to read. Move it in, let it sit, move it out.</li>
+  <li><b>Let the word do it.</b> The one word that matters can perform its meaning: "falls" falls, "locks" snaps shut, "split" splits. Do it once a reel.</li>
+  <li><b>Load fonts from files,</b> declared with <code>@font-face</code> and awaited (<code>document.fonts.ready</code>) before the first frame, so the render never falls back to a system face.</li>
+</ul>
+
+<div class="ending">
+<div class="limits">
+  <span class="label">Where it breaks by hand</span>
+  <ul>
+    <li><b>The model's default face creeps back.</b> Every new file Claude writes is a chance for Inter to return, and a fallback font in a render goes unnoticed until it is posted.</li>
+    <li><b>Contrast is a guess.</b> Type that reads on a laptop disappears over a bright part of the picture on a phone in daylight, and checking every frame by eye is slow.</li>
+    <li><b>A fresh face for every channel</b> means a fresh pairing, sizes and spacing to test each time.</li>
+  </ul>
+</div>
+<div class="cf">
+  <span class="label">How Content Factory handles this</span>
+  <p>It sets every word on screen in code, from licensed display and caption faces it ships with. It chooses and pairs them per reel for the subject and keeps the generic defaults out. It measures legibility on the rendered frames and hands every word that does not read to the film agent's next pass.</p>
+</div>
+</div>
+</section>

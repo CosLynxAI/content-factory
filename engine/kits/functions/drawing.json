@@ -1,0 +1,220 @@
+{
+  "kit": "drawing",
+  "cards": [
+    "drawing"
+  ],
+  "hash": "l9cfbb",
+  "parts": [
+    {
+      "part": "self-build",
+      "move": "reveal",
+      "takes": [
+        "drawn"
+      ],
+      "job": "the viewer notices how the thing is made because each piece inks in resting on the piece below",
+      "fails": "A subject with no body or under forty parts reads as slabs; a plain cut to the real object's photo does better.",
+      "code": "kit drawing --alpha | engine/src/scenes/example-drawing.ts ExampleDrawing",
+      "composes": [
+        "a tracked wall, desk or page in footage (planeLayer, drawOnPlane on trackAt)",
+        "over a person or footage as an --alpha element",
+        "turned to cel (celObject)",
+        "another kit's sheet through R.paintSheet"
+      ],
+      "covers": [
+        "isometric mechanism"
+      ],
+      "carry": [
+        "Induction motor",
+        "cyanotype",
+        "part by part from its bolted feet up",
+        "each part's lines going down before its blue washes in",
+        "blueprint"
+      ],
+      "look": "One upright machine centred under a two-line title at top left, drawn base upward, outlines first then fills, on a gridded sheet with a single fold."
+    },
+    {
+      "part": "working-rig",
+      "move": "carry",
+      "takes": [
+        "drawn"
+      ],
+      "job": "the viewer notices what drives what because the lit piece moves and the piece it touches answers",
+      "fails": "When nothing visibly meets anything, or the move is under a fifth of its size; hold on the still drawing instead.",
+      "code": "kit drawing --alpha | HF.flow",
+      "composes": [
+        "beads along a pipe or an open stream between two pieces",
+        "a lit piece in the channel's accent",
+        "a figure counting what the move piles up",
+        "a person's hand or cursor pointing at the moving piece"
+      ],
+      "covers": [
+        "machine rig"
+      ],
+      "carry": [
+        "the rotor spins inside the stator",
+        "the rotor and the fan turning",
+        "shaft",
+        "key",
+        "coupling",
+        "rotor",
+        "end ring",
+        "front bearing",
+        "rear bearing",
+        "fan"
+      ],
+      "look": "The assembled machine holds centred while its inner shaft group spins continuously; a dashed ghost and arc mark the turning piece; nothing else moves."
+    },
+    {
+      "part": "come-apart",
+      "move": "reveal",
+      "takes": [
+        "drawn"
+      ],
+      "job": "the viewer notices what sits inside what because each assembly lifts clear along one axis, travel dashed",
+      "fails": "Pieces with nothing nested read as a scattered stack; a labelled hold on the whole drawing does better.",
+      "code": "kit drawing --alpha | engine/src/scenes/example-drawing.ts travel",
+      "composes": [
+        "a close word that seats it home again",
+        "leader names arriving once it settles",
+        "over footage as an --alpha element"
+      ],
+      "covers": [
+        "machine rig"
+      ],
+      "carry": [
+        "the fan cover, fan and end bell lift off along the shaft with weight",
+        "the finned frame with its terminal box and the stator's windings rises clear of the rotor"
+      ],
+      "look": "A vertical column: top cap highest, middle shell lifted above the base and spinning core, a chain line through them, short dashed travel lines from each seat."
+    },
+    {
+      "part": "dimension",
+      "move": "hold",
+      "takes": [
+        "drawn",
+        "object",
+        "photo"
+      ],
+      "job": "the viewer notices the thing's real size because a dimension line spans it with its millimetre figure",
+      "fails": "When size is beside the point or units are not millimetres; a plain hold on the drawing reads cleaner.",
+      "code": "kit drawing --alpha",
+      "composes": [
+        "any drawn solid from another kit",
+        "a real object's photo with its true height",
+        "a readout figure of the same thing"
+      ],
+      "covers": [
+        "isometric mechanism"
+      ],
+      "carry": [
+        "its height dimensioned once it is down"
+      ],
+      "look": "Extension lines from top and foot to the right side, a vertical dimension line with arrowheads, its figure set midway beside it."
+    },
+    {
+      "part": "readout",
+      "move": "push",
+      "takes": [
+        "drawn",
+        "type"
+      ],
+      "job": "the viewer notices the effect pile up because the figure counts in step with the working move",
+      "fails": "Counting a fixed fact or a figure the move does not produce reads false; state the number once as plain type.",
+      "code": "engine/src/scenes/example-drawing.ts readout | HF.count",
+      "composes": [
+        "any working move from another kit",
+        "a pipe's beads or a stream",
+        "a screen capture showing the same total"
+      ],
+      "covers": [
+        "machine rig"
+      ],
+      "carry": [],
+      "look": "One line of name and finished figure at the top in the sheet's ink, lit once the count ends."
+    },
+    {
+      "part": "leader-names",
+      "move": "reveal",
+      "takes": [
+        "drawn",
+        "object",
+        "photo",
+        "screen"
+      ],
+      "job": "the viewer notices which piece is which because each name lands on a leader from that piece",
+      "fails": "Over six names or names before settling crowd the read; name one piece in the voice and hold instead.",
+      "code": "HF.labels",
+      "composes": [
+        "another kit's drawing",
+        "a real object's cut-out or photo",
+        "a screen capture's controls",
+        "a lit piece named first"
+      ],
+      "covers": [
+        "isometric mechanism"
+      ],
+      "carry": [
+        "the stator's windings",
+        "end bell",
+        "finned frame",
+        "terminal box",
+        "rotor",
+        "each is named on a leader"
+      ],
+      "look": "A column of names right of the drawing, each level with its piece, a dot on it and a leader to a shoulder; the lit name in accent."
+    },
+    {
+      "part": "drafting-sheet",
+      "move": "hold",
+      "takes": [
+        "drawn",
+        "type",
+        "page"
+      ],
+      "job": "the viewer notices separate drawings belong together because they share one sheet's ink, grid and texture",
+      "fails": "Under footage or a real page it fights the material; a plain cut to the material on its own does better.",
+      "code": "engine/src/scenes/example-drawing.ts render",
+      "composes": [
+        "another kit's line drawing on the same sheet",
+        "title and hint type in the sheet's ink",
+        "peeled away as the cut (peel curl)"
+      ],
+      "covers": [
+        "R.sheetTones",
+        "R.paintSheet",
+        "R.sheetTooth"
+      ],
+      "carry": [
+        "blueprint",
+        "cyanotype"
+      ],
+      "look": "A full-frame sheet with a fine grid, a thin border, one horizontal fold and a paler patch where the light stood; title top left."
+    }
+  ],
+  "not_parts": [
+    {
+      "call": "extrudeAlong",
+      "why": "a construction helper behind a part's shape; a beat reaches it through a prism part, never alone"
+    },
+    {
+      "call": "turnSection",
+      "why": "point maths that turns a section for a drawn piece; nothing a viewer sees by itself"
+    },
+    {
+      "call": "faceText",
+      "why": "a helper that sets text on a drawn solid; it only exists inside new scene code, with no param of its own"
+    },
+    {
+      "call": "frameBox",
+      "why": "a camera key that frames a screen box; it moves the view, not a thing a beat shows"
+    },
+    {
+      "call": "gearOutline",
+      "why": "the outline maths behind the gear shape; reached through a gear part, never alone"
+    },
+    {
+      "call": "prismAlong",
+      "why": "the solid builder behind the prism and gear shapes; reached through a part's outline, never alone"
+    }
+  ]
+}

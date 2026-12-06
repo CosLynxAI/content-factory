@@ -1,0 +1,23 @@
+{
+  "title": "Kokuyō, Tsukikage episode 1 (blixvip/html-anime)",
+  "source": "github",
+  "url": "https://github.com/blixvip/html-anime",
+  "repo": "https://github.com/blixvip/html-anime",
+  "model": "unknown (claimed Claude, Codex, Cursor or Grok via html-anime)",
+  "engine": "html (claimed HyperFrames; source not published)",
+  "formats": [
+    "landscape"
+  ],
+  "tags": [
+    "anime",
+    "cel",
+    "impact-frames",
+    "sakuga",
+    "characters",
+    "glow",
+    "letterbox"
+  ],
+  "score": 5,
+  "why": "Times one action as a pause, two-tone impact flips on threes, a white veil and a held drawing, on a 0.5 s hit grid; take the timing, never the look or the characters.",
+  "video": "video.mp4"
+}

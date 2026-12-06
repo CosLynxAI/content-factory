@@ -1,0 +1,46 @@
+{
+  "name": "content-factory",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A studio for a brand's short-form content: a Claude Code director writes each film's story from the brand's brief, its facts and its own words, then scripts, boards and builds it frame by frame on a motion-graphics engine with real material, fresh judges and your checkpoints between; it mixes the film and posts it only when you allow it. The channel is channel.json; keys in .env, every other setting in config.js.",
+  "license": "MIT",
+  "engines": {
+    "node": ">=22.12"
+  },
+  "scripts": {
+    "start": "node run.js --studio",
+    "setup": "npm install --no-audit --no-fund && node lib/setup.js",
+    "doctor": "node run.js --doctor",
+    "new-key": "node run.js --new-studio-key",
+    "test": "node --require ./tests/_env.js --test tests/*.test.js",
+    "engine:install": "cd engine && bun install",
+    "library": "node run.js --sync-library",
+    "update": "node lib/update.js"
+  },
+  "dependencies": {
+    "@huggingface/transformers": "4.3.1",
+    "@rive-app/canvas-advanced": "2.49.0",
+    "cheerio": "^1.2.0",
+    "dotenv": "^17.2.0",
+    "esbuild": "0.25.12",
+    "gsap": "3.14.2",
+    "hyperframes": "^0.9.13",
+    "kokoro-js": "1.2.1",
+    "lottie-web": "5.13.0",
+    "onnxruntime-node": "1.30.0",
+    "puppeteer-core": "^25.10.0",
+    "sharp": "0.35.5",
+    "winston": "^3.17.0"
+  },
+  "main": "lib/index.js",
+  "allowScripts": {
+    "esbuild": true,
+    "onnxruntime-node": true,
+    "protobufjs": true
+  },
+  "overrides": {
+    "kokoro-js": {
+      "@huggingface/transformers": "$@huggingface/transformers"
+    }
+  }
+}

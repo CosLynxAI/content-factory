@@ -1,0 +1,99 @@
+{
+ "_about": "Where the type of three gold films stands and when it arrives (the sidecar rows a render would write: text, from and to in s, box in px of the film), read off their frames by hand; `enter` is each film own enter time, brandFilms([video]).language.durations.enter (the median element enter of its first 30 s). tests/brandCheck.test.js reads each film against its own language: no film is red, and the same rows against a kit whose enters take a second are.",
+ "gold-camera-never-stops": {
+  "enter": 0.57,
+  "rows": [
+   {
+    "text": "Edit",
+    "from": 3.45,
+    "to": 4.75,
+    "box": [ 415, 745, 575, 855 ]
+   },
+   {
+    "text": "entire",
+    "from": 3.55,
+    "to": 4.85,
+    "box": [ 585, 745, 795, 855 ]
+   },
+   {
+    "text": "for",
+    "from": 3.9,
+    "to": 5.2,
+    "box": [ 940, 780, 1160, 980 ]
+   },
+   {
+    "text": "you!",
+    "from": 4.1,
+    "to": 5.4,
+    "box": [ 1240, 780, 1470, 980 ]
+   },
+   {
+    "text": "doing everything by",
+    "from": 16.5,
+    "to": 17.8,
+    "box": [ 200, 740, 1800, 950 ]
+   } ]
+ },
+ "gold-countup-to-flying-tasks": {
+  "enter": 0.17,
+  "rows": [
+   {
+    "text": "wired",
+    "from": 15.85,
+    "to": 17.15,
+    "box": [ 470, 1295, 640, 1350 ]
+   },
+   {
+    "text": "a little",
+    "from": 16.25,
+    "to": 17.55,
+    "box": [ 450, 1300, 650, 1370 ]
+   },
+   {
+    "text": "differently.",
+    "from": 16.7,
+    "to": 18,
+    "box": [ 400, 1295, 700, 1370 ]
+   },
+   {
+    "text": "right",
+    "from": 25.85,
+    "to": 27.15,
+    "box": [ 60, 1040, 230, 1135 ]
+   },
+   {
+    "text": "tool.",
+    "from": 26.05,
+    "to": 27.35,
+    "box": [ 880, 1045, 1050, 1140 ]
+   } ]
+ },
+ "tessel-launch": {
+  "enter": 0.15,
+  "rows": [
+   {
+    "text": "Your",
+    "from": 1.95,
+    "to": 3.25,
+    "box": [ 680, 320, 960, 480 ]
+   },
+   {
+    "text": "week",
+    "from": 2.15,
+    "to": 3.45,
+    "box": [ 970, 320, 1270, 480 ]
+   },
+   {
+    "text": "Meetings move over.",
+    "from": 18.2,
+    "to": 19.5,
+    "box": [ 90, 400, 840, 640 ]
+   },
+   {
+    "text": "Mornings stay yours.",
+    "from": 19.85,
+    "to": 21.15,
+    "box": [ 90, 430, 760, 680 ]
+   } ]
+ }
+}

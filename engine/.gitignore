@@ -1,0 +1,10 @@
+# dependencies (bun install, shared with every job's workspace through a junction)
+node_modules
+# renders, and Vite's per-workspace dependency cache
+out
+.vite
+# per-piece inputs, written into each job's copy of the engine (never into this folder)
+public/fonts
+public/data
+public/media
+footage

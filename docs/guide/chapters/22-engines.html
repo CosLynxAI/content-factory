@@ -1,0 +1,106 @@
+<section class="unit chapter" id="engines" data-num="7" data-part="B" data-title="The open-source engines" data-sub="Code-drawn motion, what each engine is for, and each licence">
+<header class="ch-head">
+  <span class="num">Chapter 07</span>
+  <h1>The open-source engines</h1>
+  <p class="lede">Every picture in this method is drawn in code, and Claude Code writes code well. The engines below turn that code into exact frames. Pick one as your main engine, learn it properly, and bring the others in for the beats they do best.</p>
+</header>
+
+<h2>The one idea that makes it work</h2>
+<p>In every engine here, an animation is a <b>function of time</b>. Give it a frame number and it draws that frame, the same way every time. The renderer asks for frame 0, frame 1, frame 2, and writes them to video. Nothing plays in real time and nothing is screen-recorded. So a slow computer makes the same film as a fast one. You can check any frame on its own, and Claude can re-render line 6 without touching line 5.</p>
+<p>It also explains most broken renders. Anything that depends on the real clock (<code>Date.now()</code>, <code>setTimeout</code>, CSS transitions left running, an unseeded <code>Math.random()</code>, a video left to play by itself) will differ from frame to frame or between runs. Chapter 14 has the full list.</p>
+
+<h2>The engines</h2>
+<table class="compact">
+  <tr><th style="width:30mm">Engine</th><th style="width:30mm">Licence</th><th>Written in, and best for</th></tr>
+  <tr><td>HyperFrames</td><td>Apache-2.0</td><td>HTML, CSS and SVG compositions driven by one paused GSAP timeline, rendered frame by frame. The quickest route for anything a web page can draw, such as key words, charts, diagrams, documents, redrawn screens and collage. A good fit for Claude, which writes HTML well.</td></tr>
+  <tr><td>Remotion</td><td>Remotion License: free for individuals and companies of up to three people; larger companies need a paid company licence</td><td>React components, where every value is computed from <code>useCurrentFrame()</code>. Good for reusable templates, data-driven series and anything React already does well. It runs three.js through <code>@remotion/three</code>.</td></tr>
+  <tr><td>Motion Canvas</td><td>MIT</td><td>TypeScript generator functions with a visual editor and timeline. Good for precise explanatory diagrams and code animations. It renders from its editor. Revideo, an MIT fork, adds headless rendering.</td></tr>
+  <tr><td>manim (Community Edition)</td><td>MIT</td><td>Python. It is the library behind 3Blue1Brown's style, where equations, graphs and geometry transform into each other. Render vertical with <code>-r 1080,1920</code>.</td></tr>
+  <tr><td>three.js</td><td>MIT</td><td>3D in the browser: mechanisms, cutaways (clipping planes), exploded views, places to fly through. Use it inside HyperFrames or Remotion so its frames are seeked like the rest.</td></tr>
+  <tr><td>p5.js</td><td>LGPL-2.1</td><td>Creative coding: generative patterns, particles, hand-made textures. Drive it by frame number instead of its draw loop's clock, and capture frames in a headless browser.</td></tr>
+  <tr><td>Rough.js, perfect-freehand</td><td>MIT</td><td>A drawn line: sketchy outlines and hachure fills (Rough.js), pressure-shaped strokes (perfect-freehand). For diagrams that should feel made by a hand.</td></tr>
+  <tr><td>d3 modules</td><td>ISC (d3-sankey BSD-3-Clause)</td><td>It is not an animation engine. It gives you the scales, map projections, layouts and shapes behind charts, maps, cells, contours, flows and networks. Output SVG and animate it with your engine.</td></tr>
+  <tr><td>GSAP</td><td>Free under GreenSock's standard no-charge licence (not an open-source licence)</td><td>Timelines and easing for HTML and SVG. Every plugin is now free. anime.js (MIT) is an open alternative.</td></tr>
+  <tr><td>Blender</td><td>GPL (what you render is yours)</td><td>Full 3D with real materials and light, scriptable in Python. Harder to learn. Reach for it when three.js is not enough.</td></tr>
+</table>
+<p class="small">Licences change. Read each project's licence file before you rely on it, and check the version you install. For fonts, music and pictures, chapters 8, 9 and 12 cover their own licences.</p>
+
+<h2>Which to choose</h2>
+<ul>
+  <li><b>Starting out, or mostly type, charts and diagrams:</b> HyperFrames. One HTML file per line, and Claude can see exactly what it wrote.</li>
+  <li><b>You already know React, or want reusable templates:</b> Remotion (check the licence fits your size).</li>
+  <li><b>Precise, mathematical or code-heavy explanations:</b> Motion Canvas or manim.</li>
+  <li><b>A 3D mechanism or cutaway:</b> three.js inside your main engine.</li>
+</ul>
+<p>Both HyperFrames and Remotion publish agent skills and documentation written for coding agents. Install them into your project the way their docs describe before you start. Claude then reads them instead of guessing at the API.</p>
+
+<h2>A line in HyperFrames</h2>
+<p>One composition is one HTML file with one paused timeline. The engine seeks it frame by frame, so every frame is exact. The length comes from <code>data-duration</code>.</p>
+<pre>npx hyperframes init line-01        <span class="c"># a new project</span>
+cd line-01
+npx hyperframes preview             <span class="c"># live preview in the browser</span>
+npx hyperframes lint                <span class="c"># checks the composition</span>
+npx hyperframes render -o line-01.mp4</pre>
+<pre>&lt;div id="root" data-composition-id="main" data-start="0" data-duration="5"
+     data-width="1080" data-height="1920"&gt;
+  &lt;h1 class="clip claim" data-start="0"&gt;
+    &lt;span&gt;a&lt;/span&gt; &lt;span&gt;row&lt;/span&gt; &lt;span&gt;of&lt;/span&gt; &lt;span class="key"&gt;heights&lt;/span&gt;
+  &lt;/h1&gt;
+&lt;/div&gt;
+&lt;script src="https://cdn.jsdelivr.net/npm/gsap@3/dist/gsap.min.js"&gt;&lt;/script&gt;
+&lt;script&gt;
+  window.__timelines = window.__timelines || {};
+  const tl = gsap.timeline({ paused: true });
+  <span class="c">// the claim builds word by word as it is said, from 1.2 s, 90 ms apart</span>
+  tl.from(".claim span", { yPercent: 110, duration: 0.5, ease: "expo.out", stagger: 0.09 }, 1.2);
+  window.__timelines["main"] = tl;   <span class="c">// the key matches data-composition-id</span>
+&lt;/script&gt;</pre>
+
+<h2>The same line in Remotion</h2>
+<pre>import { AbsoluteFill, Easing, interpolate, useCurrentFrame } from "remotion";
+
+export const Claim = () =&gt; {
+  const frame = useCurrentFrame();             <span class="c">// 30 fps: frame 36 is 1.2 s</span>
+  const words = ["a", "row", "of", "heights"];
+  return (
+    &lt;AbsoluteFill style={{ background: "#0A0A0A", justifyContent: "center", padding: 90 }}&gt;
+      &lt;h1 style={{ fontSize: 120, color: "#FAFAFA", margin: 0 }}&gt;
+        {words.map((w, i) =&gt; {
+          const t = interpolate(frame, [36 + i * 3, 51 + i * 3], [0, 1], {
+            extrapolateLeft: "clamp", extrapolateRight: "clamp", easing: Easing.out(Easing.exp) });
+          return &lt;span key={w} style={{ display: "inline-block", marginRight: 28,
+            opacity: t, transform: `translateY(${(1 - t) * 80}px)` }}&gt;{w}&lt;/span&gt;;
+        })}
+      &lt;/h1&gt;
+    &lt;/AbsoluteFill&gt;
+  );
+};
+<span class="c">// in Root.tsx:  &lt;Composition id="Claim" component={Claim} durationInFrames={150}
+//                 fps={30} width={1080} height={1920} /&gt;
+// render:       npx remotion render Claim line-01.mp4</span></pre>
+
+<h2>Working rules that save a week</h2>
+<ul>
+  <li><b>One composition per line,</b> each its own short clip, joined at the end (chapter 14). A broken line is re-rendered alone, and a long render never runs out of memory.</li>
+  <li><b>Fix the frame.</b> Use 1080 by 1920 at 30 frames a second, in every engine, from the first line.</li>
+  <li><b>Time from the words.</b> Put each move at the second its word is said, from the voice's word timings (chapter 11), never by eye.</li>
+  <li><b>Wait for fonts and pictures</b> before the first frame is captured, or frame 0 renders in a fallback face.</li>
+  <li><b>Shared styles in one file.</b> Put the type system, the colours and the accent in one file that every line imports, so the thread cannot drift.</li>
+  <li><b>Keep it in git.</b> Commit after every line that looks right. When a later change breaks it, Claude can show you exactly what moved.</li>
+</ul>
+
+<div class="ending">
+<div class="limits">
+  <span class="label">Where it breaks by hand</span>
+  <ul>
+    <li><b>Setup eats the first days.</b> You fight versions, headless Chrome, GPU flags for 3D, and fonts that load in preview but fail in the render. None of it is the reel.</li>
+    <li><b>Every look is built from nothing.</b> An engine gives you a blank frame. The cutaway, the map, the blueprint and the drawn line are each a small project before they look good.</li>
+    <li><b>Renders crash and drift.</b> A composition that previews fine renders with a frozen frame, a missing image or a different timing, and long 3D lines run out of memory.</li>
+  </ul>
+</div>
+<div class="cf">
+  <span class="label">How Content Factory handles this</span>
+  <p>It arrives with its own film engine and HyperFrames set up, with its drawn looks built in. Before every reel, and before it spends any Claude usage, it checks that the computer can finish one: the engine, the render speed it measured on this machine, and free disk. Its film agent builds every line in code on your own computer.</p>
+</div>
+</div>
+</section>

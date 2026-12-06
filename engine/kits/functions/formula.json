@@ -1,0 +1,155 @@
+{
+  "kit": "formula",
+  "cards": [
+    "formula"
+  ],
+  "hash": "cznw0j",
+  "parts": [
+    {
+      "part": "law-steps",
+      "move": "transform",
+      "takes": [
+        "type",
+        "drawn"
+      ],
+      "job": "the viewer notices the answer is the law's own result because each term glides from letters into numbers",
+      "fails": "Fails when the law is never said or has one step; a held line with the answer alone reads faster.",
+      "code": "engine/src/engine/graphics/formula.ts drawFormula | engine/src/engine/graphics/formula.ts formulaMorph | engine/src/engine/graphics/formula.ts formulaLayout | engine/src/engine/graphics/formula.ts mathTokens | engine/src/engine/graphics/formula.ts mathVar | engine/src/engine/graphics/formula.ts mathNum",
+      "composes": [
+        "the subject's own law and figures",
+        "a printed equation on a real page",
+        "a person saying the law",
+        "a traced curve under it"
+      ],
+      "covers": [
+        "formula",
+        "mathVar",
+        "mathNum"
+      ],
+      "carry": [
+        "Winch drum",
+        "L = rθ",
+        "0.12 m",
+        "1.44 m"
+      ],
+      "look": "Small underlined tag top left, the formula large and centred under it, letters first, then numbers put in, then the answer alone."
+    },
+    {
+      "part": "traced-curve",
+      "move": "reveal",
+      "takes": [
+        "drawn"
+      ],
+      "job": "the viewer notices how one quantity grows with another because a tracer rides the curve as it sweeps",
+      "fails": "Fails on a relation the voice never states, or a flat or noisy line; a held figure of the result does better.",
+      "code": "engine/src/scenes/example-formula.ts ExampleFormula | engine/src/engine/graphics/formula.ts mathExpr | engine/src/engine/graphics/formula.ts mathFmt | HF.draw",
+      "composes": [
+        "the beat's own data points",
+        "a law of the subject as an expression",
+        "a moving mechanism drawing",
+        "another kit's chart frame"
+      ],
+      "covers": [
+        "formula"
+      ],
+      "carry": [
+        "r * theta",
+        "(θ, L)"
+      ],
+      "look": "Axes swept on under the formula, area filled under the curve, dashed drop lines from the tracer dot, coordinate tag beside it, number plane faint behind."
+    },
+    {
+      "part": "live-readout",
+      "move": "carry",
+      "takes": [
+        "type",
+        "drawn"
+      ],
+      "job": "the viewer notices the number changing with the quantity because it is computed at the moving point",
+      "fails": "Fails when two numbers stand at once or it runs past the stated answer; one landed figure on a plain cut does better.",
+      "code": "engine/src/engine/graphics/formula.ts mathExpr | engine/src/engine/graphics/formula.ts mathFmt | engine/src/engine/graphics/formula.ts drawFormula | HF.count",
+      "composes": [
+        "any tracer or moving part",
+        "a meter on a real screen",
+        "a figure the voice names",
+        "a formula's answer line"
+      ],
+      "covers": [],
+      "carry": [
+        "r * theta",
+        "L = rθ"
+      ],
+      "look": "A smaller second line under the formula, live while the tracer runs, fading as the next step's numbers land."
+    },
+    {
+      "part": "graph-mark",
+      "move": "strike",
+      "takes": [
+        "drawn"
+      ],
+      "job": "the viewer notices one value matters because a point lands on the curve with drop lines and label",
+      "fails": "Fails with more than two marks or a label left without room; hold the curve unmarked and let the voice say the value.",
+      "code": "engine/src/scenes/example-formula.ts room | engine/src/scenes/example-formula.ts guides | engine/src/scenes/example-formula.ts placeAll",
+      "composes": [
+        "any plotted curve",
+        "a threshold the subject names",
+        "the answer's own figure",
+        "a ruled limit across a chart"
+      ],
+      "covers": [],
+      "carry": [
+        "0.72 m at 6 rad",
+        "a mark at half a turn"
+      ],
+      "look": "Dashed lines dropped to both axes, a dot with a short burst of rays, the label set beside it on a dark patch."
+    },
+    {
+      "part": "moving-mechanism",
+      "move": "carry",
+      "takes": [
+        "drawn",
+        "object"
+      ],
+      "job": "the viewer notices what the law describes because the real part turns, grows or travels with the tracer",
+      "fails": "Fails drawn as icons or charts standing for the thing, or out of proportion; a plain cut to the real object does better.",
+      "code": "engine/src/scenes/example-formula.ts shape | engine/src/scenes/example-formula.ts fitPicture | HF.draw",
+      "composes": [
+        "a cutaway of the real object",
+        "an outline traced from a photo",
+        "the plotted quantity's tracer",
+        "braces on lengths the law names"
+      ],
+      "covers": [],
+      "carry": [
+        "the drum itself turning its spokes in θ's blue",
+        "its radius braced in green",
+        "the cable and the sled paid out in red"
+      ],
+      "look": "Outlined shapes drawn on in turn, fitted into the plot's emptiest corner on a tall frame, beside the graph on a wide one."
+    },
+    {
+      "part": "term-callout",
+      "move": "strike",
+      "takes": [
+        "type"
+      ],
+      "job": "the viewer notices which term carries the meaning because a brace or ring lands on that very term",
+      "fails": "Fails when every term gets a mark or the term is never named aloud; hold the whole formula still instead.",
+      "code": "engine/src/engine/graphics/formula.ts formulaBox | engine/src/engine/graphics/formula.ts formulaLayout | HF.highlight",
+      "composes": [
+        "a placed formula from any kit",
+        "a brace or ring",
+        "HF.callout's label",
+        "a leader to the mechanism's part"
+      ],
+      "covers": [
+        "formulaBox"
+      ],
+      "carry": [
+        "L's brace growing"
+      ],
+      "look": "A brace or ring set on the screen box of one term in the placed formula, the rest of the formula untouched."
+    }
+  ],
+  "not_parts": []
+}

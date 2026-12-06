@@ -1,0 +1,130 @@
+{
+  "kit": "track-callout",
+  "cards": [
+    "capability-track-camera",
+    "capability-track"
+  ],
+  "hash": "16hxsil",
+  "parts": [
+    {
+      "part": "tracked-callout",
+      "move": "reveal",
+      "takes": [
+        "footage",
+        "object",
+        "screen"
+      ],
+      "job": "the viewer notices the named part because ring and label stay locked to it as it moves",
+      "fails": "When the point barely moves or the track drifts off it; a held frame with a plain label, or a cut closer, reads better.",
+      "code": "HF.follow | engine/src/engine/media.ts loadFollow | engine/src/engine/media.ts followAt | engine/src/engine/media.ts toScreen | engine/src/engine/graphics/source.ts circle | engine/src/engine/graphics/source.ts callout | engine/src/engine/gl.ts Layer2D",
+      "composes": [
+        "a turning object clip",
+        "a scrolling screen recording",
+        "any mark with a track option: arrow, underline, highlight, dimension",
+        "a slow push on the clip under it"
+      ],
+      "covers": [
+        "annotated source"
+      ],
+      "carry": [
+        "media/laptop",
+        "media/laptop.key",
+        "TrackPoint",
+        "A laptop turning on its turntable",
+        "a ring lands round its red TrackPoint",
+        "a callout shoots out to TRACKPOINT"
+      ],
+      "look": "Clip fills the frame, slowly pushing in; a ring draws round the point, then a leader shoots up and right to a level label; both ride the point."
+    },
+    {
+      "part": "point-rider",
+      "move": "carry",
+      "takes": [
+        "footage",
+        "object",
+        "screen",
+        "drawn"
+      ],
+      "job": "the viewer notices an added thing belongs to the object because it turns and nears with it",
+      "fails": "When the drawing outsizes the thing or jitters on a weak track; a plain overlay held still over a held shot reads cleaner.",
+      "code": "HF.follow | engine/src/engine/media.ts loadFollow | engine/src/engine/media.ts followAt | engine/src/engine/media.ts toScreen | engine/src/engine/gl.ts Layer2D",
+      "composes": [
+        "a sticker or logo",
+        "a chart or another kit's layer",
+        "particles emitted from the point",
+        "a rope's end anchored to it",
+        "words carried by the point"
+      ],
+      "covers": [
+        "annotated source"
+      ],
+      "carry": [
+        "media/laptop.key",
+        "TrackPoint"
+      ],
+      "look": "Whatever is drawn sits at the tracked point's screen place each frame, scaled and turned by the follow's per-frame scale and turn, over the full-frame clip."
+    },
+    {
+      "part": "ground-word",
+      "move": "strike",
+      "takes": [
+        "footage",
+        "type"
+      ],
+      "job": "the viewer notices the word standing in the place because it stays put, shadowed, while the camera passes",
+      "fails": "On a locked or shaky shot with no clear floor the solve slides; plain type over a held shot, or a cut, reads truer.",
+      "code": "engine/src/engine/media.ts loadCamera | engine/src/engine/media.ts solvedCamera | engine/src/engine/stage.ts Stage | engine/src/engine/stage.ts World | engine/src/engine/type3d.ts ExtrudedType | HF.world",
+      "composes": [
+        "a panning or handheld clip with visible floor",
+        "the clip's matte drawn over it so passers occlude it",
+        "a stressed word of the line"
+      ],
+      "covers": [
+        "extruded type",
+        "3D stage",
+        "lit set"
+      ],
+      "carry": [
+        "HERE",
+        "media/court",
+        "Tower of David's ruined courtyard",
+        "HERE rises in solid red letters",
+        "its shadow on the stones",
+        "locked to the ground as the camera pans past it"
+      ],
+      "look": "Pan fills the frame; one big word stands mid-distance on the floor, slightly off square, letters rising one by one, shadow thrown across, carried sideways by the pan."
+    },
+    {
+      "part": "solved-stage",
+      "move": "hold",
+      "takes": [
+        "footage",
+        "object",
+        "photo",
+        "post",
+        "page",
+        "drawn"
+      ],
+      "job": "the viewer notices an object as part of the place because it shares the shot's motion and light",
+      "fails": "When the camera barely moves nothing proves it sits there; a flat overlay or a cut to the real object does better.",
+      "code": "HF.world | HF.plane | engine/src/engine/media.ts loadCamera | engine/src/engine/media.ts solvedCamera | engine/src/engine/stage.ts Stage | engine/src/engine/stage.ts World",
+      "composes": [
+        "a real object's model",
+        "a picture, post or page on a plane",
+        "another kit's layer on a plane",
+        "a ribbon",
+        "the clip's matte for things passing in front"
+      ],
+      "covers": [
+        "3D stage",
+        "lit set"
+      ],
+      "carry": [
+        "media/court",
+        "Tower of David's ruined courtyard"
+      ],
+      "look": "Full-frame clip; the 3D thing stands on the solved floor at the frame's middle halfway through, key light high and to one side, soft shadow caught on the floor."
+    }
+  ],
+  "not_parts": []
+}

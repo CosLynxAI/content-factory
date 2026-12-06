@@ -1,0 +1,216 @@
+{
+  "kit": "type-on-footage",
+  "cards": [
+    "hyperframes-follow",
+    "hyperframes-footage",
+    "hyperframes-lockup",
+    "hyperframes-window"
+  ],
+  "hash": "js2wjm",
+  "parts": [
+    {
+      "part": "follow",
+      "move": "carry",
+      "takes": [
+        "footage",
+        "photo",
+        "type"
+      ],
+      "job": "the viewer notices the words belong to the place because they ride its point through every camera move",
+      "fails": "a frame's lag or a point leaving frame reads stuck on; on a locked shot, plain placed type held still does better.",
+      "code": "HF.follow",
+      "composes": [
+        "a slow push or pan on a photo",
+        "a point tracked in a clip",
+        "a label or figure naming that spot",
+        "a word entry such as a ghost or reveal"
+      ],
+      "covers": [
+        "HF.follow"
+      ],
+      "carry": [
+        "333 m of lit steel",
+        "Newsreader 400",
+        "a night photo of Tokyo Tower",
+        "the line's centre held 330 px left of the point",
+        "HF.follow('#w', { on: '#pt', offset: [-330, 40] })",
+        "from 1 to 1.3"
+      ],
+      "look": "one serif line of the height beside the tower's mast near the top, the photo pushing and panning under it, the line holding its offset."
+    },
+    {
+      "part": "push",
+      "move": "push",
+      "takes": [
+        "photo",
+        "footage",
+        "screen",
+        "page",
+        "post",
+        "drawn"
+      ],
+      "job": "the viewer notices a still picture is alive because it closes in slowly for the whole beat",
+      "fails": "on footage already moving it doubles the camera and swims; there, or under dense reading, a plain held frame does better.",
+      "code": "HF.push",
+      "composes": [
+        "a still photo or capture",
+        "words carried on its points",
+        "a lockup or line laid over it",
+        "a card or figure floating above it"
+      ],
+      "covers": [
+        "HF.push"
+      ],
+      "carry": [
+        "HF.push('#world', { from: 1.0, to: 1.3, x: -80, y: 60, origin: '40% 70%' })",
+        "HF.push('#photo', { to: 1.06, origin: '70% 30%' })"
+      ],
+      "look": "the whole photo slowly scaling toward an off-centre origin for the beat, the type fixed above or riding it."
+    },
+    {
+      "part": "ghost",
+      "move": "reveal",
+      "takes": [
+        "type"
+      ],
+      "job": "the viewer notices each word as it arrives because it sharpens out of blur one by one",
+      "fails": "on a long sentence or a fast voice the words lag what is said; a plain cut-on line reads sooner.",
+      "code": "HF.ghost",
+      "composes": [
+        "a small dateline or kicker",
+        "a caption line over a photo",
+        "words riding a tracked point",
+        "the line above a lockup"
+      ],
+      "covers": [
+        "HF.ghost"
+      ],
+      "carry": [
+        "HF.ghost('#w', { at: 0.3 })",
+        "HF.ghost('#kick', { at: 0.15 })",
+        "HF.ghost('#cap', { at: 2.75, each: 0.1 })",
+        "a small date ghosts in",
+        "a small sans line ghosts in word by word"
+      ],
+      "look": "small lines over the sky sharpening word by word before the key word lands, or after the picture fills."
+    },
+    {
+      "part": "card",
+      "move": "reveal",
+      "takes": [
+        "footage",
+        "person",
+        "photo",
+        "type"
+      ],
+      "job": "the viewer notices the card belongs in the shot because it arrives with the shot's light and grain",
+      "fails": "with no free space beside the subject it covers them; over a cluttered shot a plain cut to a full card does better.",
+      "code": "HF.wipe | engine/src/engine/media.ts drawMedia | kit hyperframes-footage --alpha",
+      "composes": [
+        "a clip of a person talking",
+        "a counting figure",
+        "a short label and unit",
+        "the next card wiped over the first"
+      ],
+      "covers": [
+        "HF.wipe"
+      ],
+      "carry": [
+        "media/talk",
+        "a scientist talking in her lab",
+        "a paper card wiping in on the blue wall beside her",
+        "HF.wipe('#card', { at: 0.15, dur: 0.5, from: 'left' })",
+        "its own soft drop shadow on the footage away from the lab's light"
+      ],
+      "look": "a small rounded card at mid-left beside the speaker's shoulder, tag over figure over unit, wiped in from the left, soft shadow on the wall."
+    },
+    {
+      "part": "count",
+      "move": "transform",
+      "takes": [
+        "type",
+        "footage",
+        "person",
+        "drawn"
+      ],
+      "job": "the viewer notices how big the figure is because it climbs and grows before it lands",
+      "fails": "a figure with nothing it counts beside it reads as a ticker; when the value alone is the news, hold the plain number.",
+      "code": "HF.count",
+      "composes": [
+        "a card over footage",
+        "the thing counted, drawn or filmed",
+        "a unit and a short tag",
+        "a bar or ring of the same value"
+      ],
+      "covers": [
+        "HF.count"
+      ],
+      "carry": [
+        "2,400 counting on it",
+        "HF.count('#n', 2400, { at: 0.3, dur: 1.4 })"
+      ],
+      "look": "a heavy figure in the card's middle row between its tag and unit, counting up mid-beat after the card lands."
+    },
+    {
+      "part": "lockup",
+      "move": "strike",
+      "takes": [
+        "photo",
+        "footage",
+        "type"
+      ],
+      "job": "the viewer notices the key word because it rises onto a bar lit by the picture's own light",
+      "fails": "on a flat backdrop with no light to borrow, the bar is a glow from nowhere; a plain held line does better.",
+      "code": "HF.lockup",
+      "composes": [
+        "a lit photo or night clip",
+        "a small line or date above",
+        "a slow push under it",
+        "a sonic hit on its landing"
+      ],
+      "covers": [
+        "HF.lockup"
+      ],
+      "carry": [
+        "a real dusk photo of Tokyo Tower",
+        "the tower's own lamp orange",
+        "HF.lockup('#line', '#key', { at: 0.5, bar: '#F07A3A' })",
+        "a light condensed serif line",
+        "a bar of light in the tower's own lamp orange wipes in behind the lower half"
+      ],
+      "look": "upper-left stack over the sky: small date, small sans line, then a large light serif key line on a glowing bar behind its lower half, tower to the right."
+    },
+    {
+      "part": "window",
+      "move": "transform",
+      "takes": [
+        "photo",
+        "footage",
+        "type"
+      ],
+      "job": "the viewer notices the word is the place because the picture shows only through its letters, then fills",
+      "fails": "a short word, thin face or busy picture shows mush through the letters; a plain cut to the picture with a line does better.",
+      "code": "HF.window | HF.reveal",
+      "composes": [
+        "one huge word",
+        "a photo or clip of the place",
+        "a small line after the fly-in",
+        "a slow push once it fills"
+      ],
+      "covers": [
+        "HF.window"
+      ],
+      "carry": [
+        "TALL",
+        "a condensed grotesk",
+        "the photo of Tokyo Tower seen only through its letters on the ink",
+        "media/tower-day.jpg",
+        "HF.window('#w', { src: 'media/tower-day.jpg', fly: { at: 1.7, dur: 0.75, glyph: 0 } })",
+        "HF.reveal('#w', { at: 0.15, dur: 1 })",
+        "flies into the T"
+      ],
+      "look": "one huge condensed word across the frame's middle on dark, the picture dim behind and bright inside the letters, then flying into the first glyph until it fills."
+    }
+  ],
+  "not_parts": []
+}

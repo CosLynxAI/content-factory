@@ -1,0 +1,25 @@
+{
+  "title": "Hand-made-looking animation drawn in code (repo showcase)",
+  "source": "instagram",
+  "url": "https://www.instagram.com/p/DejU9heCtNh/",
+  "author": "repo.creative (@repo.creative)",
+  "model": "unknown (claims Claude, in code)",
+  "engine": "code",
+  "formats": [
+    "reel"
+  ],
+  "tags": [
+    "drawn",
+    "halftone",
+    "paper",
+    "repo-showcase"
+  ],
+  "score": 5,
+  "role": "bar",
+  "why": "Code-drawn animation that reads as hand-made: poses stepped at about 12 fps inside a 30 fps render, a fixed screen-space halftone with 2-3 px misregistration, torn paper edges with stitch lines; the output opens the reel, the real repo page closes it.",
+  "video": "video.mp4",
+  "study": {
+    "by": "old",
+    "heard": true
+  }
+}

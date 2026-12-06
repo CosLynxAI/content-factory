@@ -1,0 +1,68 @@
+{
+  "kit": "ribbon",
+  "cards": [
+    "capability-ribbon"
+  ],
+  "hash": "4i83f",
+  "parts": [
+    {
+      "part": "ribbon-wrap",
+      "move": "carry",
+      "takes": [
+        "screen",
+        "object",
+        "photo",
+        "post"
+      ],
+      "job": "the viewer notices separate things belong together because one band winds in front of and behind them all",
+      "fails": "Round one thing, or pasted flat over footage it cannot pass behind, it reads as decoration; hold the things on a slow push.",
+      "code": "engine/src/engine/mograph.ts Ribbon | engine/src/engine/stage.ts World | engine/src/engine/motion.ts EASE | kit capability-ribbon --alpha",
+      "composes": [
+        "captures standing in a 3D world",
+        "an object's .glb",
+        "a cut-out on its set",
+        "a figure counting through its pass"
+      ],
+      "covers": [
+        "3D stage"
+      ],
+      "carry": [
+        "a satin band in the accent sweeps in and coils round them",
+        "twisting",
+        "its tail follows it out",
+        "everything"
+      ],
+      "look": "Band enters lower right, loops low in front of the cards and high behind them, exits top left; its tail follows about a second behind and leaves the frame."
+    },
+    {
+      "part": "lit-stage",
+      "move": "hold",
+      "takes": [
+        "screen",
+        "post",
+        "page",
+        "photo"
+      ],
+      "job": "the viewer notices flat captures as real objects because they stand lit in depth while the camera turns",
+      "fails": "When the capture's words must be read, its slant and distance lose them; cut to the capture flat and full instead.",
+      "code": "engine/src/engine/stage.ts Stage | engine/src/engine/stage.ts World | engine/src/engine/stage.ts MediaPlane | engine/src/engine/mograph.ts clone | engine/src/engine/graphics/grounds.ts Ground | engine/src/engine/mograph.ts orbitShots | engine/src/engine/shots.ts Shots | HF.world",
+      "composes": [
+        "a product's .glb standing beside the captures",
+        "a cut-out sharing the set's light",
+        "HF.callout marks on one capture",
+        "a pull-back to the whole"
+      ],
+      "covers": [
+        "3D stage",
+        "lit set"
+      ],
+      "carry": [
+        "The product's real screens as a fanned stack of cards in a lit set",
+        "media/concrete_floor_worn_001_diff_512.jpg",
+        "media/concrete_floor_worn_001_nor_gl_512.jpg"
+      ],
+      "look": "Three landscape cards fanned up and right in depth, turned slightly, centred on a raked concrete floor; the camera orbits slowly round them the whole beat."
+    }
+  ],
+  "not_parts": []
+}

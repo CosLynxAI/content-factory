@@ -1,0 +1,11 @@
+# capability-physics
+3d kit | scene src/scenes/example-capability-physics.ts | plate plates/capability-physics.jpg | motion strip plates/strips/capability-physics.jpg (frames at 0.00, 0.50, 1.00, 1.60, 2.30, 3.70 s, left to right)
+MARK (the owner's selection): merge, with its group, into the kit physics
+DOES: [takes images] THINGS WITH WEIGHT, BAKED (src/engine/physics.ts). (its id sets show pour)
+PLATE (a demo on made-up material: a beat draws its own subject): Three hundred and twenty real pictures as phone-sized cards pouring from above onto the floor, each a lit card that tumbles, lands and slides under rigid-body physics, piling into one heap as the camera rises over it.
+CALLS: 3D stage, lit set
+PARAMS: { show?: 'pour' | 'stack' | 'strings' | 'cloth' | 'bubbles', images?: string[] (media/<photos>: the cards' faces (the atlas holds the first 96) and the bubbles' crops, default the plates' photos), count?: number (pour: cards 40-600, default 320; stack: blocks 8-80, default 24; bubbles: 12-60, default 36; outside its range it is refused), text?: string (strings: the hung word, at most 24 characters, default 'Trillion'; cloth: the claim under it, default 'Revealed'), hitWord?: string (stack: the ball hits), tugWord?: string (strings: the bar tilts), dropWord?: string (cloth: the pins let go), family?: string (the face, default the display grotesk) } Nothing to read sits in y 1366..1496, where the factory captions the narration: the hung word and the claim stand above it.
+DIALS (each choice its code takes, its range and default; opts.<call>.<option> is set as params.opts.<call>.<option>, an option its calls share told on the first, set on each): show: pour|stack|strings|cloth|bubbles (default pour); count: 40..600/8..80/12..60 (default 320)
+RECIPE (the plate's own setting: node run.js kits recipe capability-physics [--max]): {"kit":"capability-physics","params":{"show":"pour"}}
+WITH (a menu, never a mandate; each is a few lines of glue): `cardAtlas` takes any canvas (a kit's `layer.canvas`, photos, logos) as the bodies' faces; `rope`, `cloth`, `blob` pinned to a bone (`boneAnchor`) or to a point followed through footage (`trackAnchor`); `packBake` circles packed (d3-force); `drawDotted`; a bake handed to mograph clones (`Clones.use`)
+COST: about 134 ms a frame (a 4 s beat about 16 s)

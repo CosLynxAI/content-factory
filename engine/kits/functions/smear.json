@@ -1,0 +1,106 @@
+{
+  "kit": "smear",
+  "cards": [
+    "smear"
+  ],
+  "hash": "19hq4rb",
+  "parts": [
+    {
+      "part": "smear-exit",
+      "move": "transform",
+      "takes": [
+        "photo",
+        "footage",
+        "screen",
+        "page",
+        "post",
+        "drawn",
+        "type",
+        "object"
+      ],
+      "job": "the viewer notices the picture leave at speed because its rows streak out past a tearing edge",
+      "fails": "On a calm line, or with no edge so it reads as uniform blur, it glitches; a hard cut does better.",
+      "code": "engine/src/engine/graphics/smear.ts Smear | engine/src/engine/graphics/smear.ts smearPhase | kit smear --alpha",
+      "composes": [
+        "a screen capture drawn into its layer",
+        "a chart or another kit's render",
+        "a clip's frame",
+        "a cut-out subject in front of a big word",
+        "type set over it on the frame after",
+        "the voice's word timing the rip"
+      ],
+      "covers": [
+        "slit-scan smear"
+      ],
+      "carry": [
+        "running cheetah",
+        "a giant serif FAST in the accent over its legs",
+        "the head and the red letters running out first",
+        "FAST",
+        "BodoniModa-700",
+        "fast."
+      ],
+      "look": "A full-frame photo, a frame-wide word across its lower half; the picture streaks rightward from a ragged edge that holds mid-frame, then the streaks thin away line by line."
+    },
+    {
+      "part": "smear-cut",
+      "move": "reveal",
+      "takes": [
+        "footage",
+        "photo",
+        "screen",
+        "page",
+        "post",
+        "drawn"
+      ],
+      "job": "the viewer notices the new shot arrive because the old one tears away into its own streaks first",
+      "fails": "Between quiet or matching shots it shouts and slows the cut; a plain hard cut on the word does better.",
+      "code": "engine/src/engine/graphics/smear.ts Smear | engine/src/engine/graphics/smear.ts smearPhase | engine/src/engine/scene.ts Frame",
+      "composes": [
+        "the beat before as the picture smeared out",
+        "any picture of this beat arriving from its streaks",
+        "a spoken word landing the cut"
+      ],
+      "covers": [
+        "slit-scan smear"
+      ],
+      "carry": [
+        "running cheetah",
+        "FAST",
+        "fast."
+      ],
+      "look": "The previous picture rips rightward and is gone by about half the overlap; the new picture gathers back out of streaks into the whole frame."
+    },
+    {
+      "part": "smear-rip",
+      "move": "strike",
+      "takes": [
+        "photo",
+        "footage",
+        "screen",
+        "page",
+        "post",
+        "drawn",
+        "type"
+      ],
+      "job": "the viewer notices the stressed word because the picture rips half out on it and snaps back",
+      "fails": "Used twice a beat or off the spoken word it reads as a glitch; a hard punch-in on the word does better.",
+      "code": "engine/src/engine/graphics/smear.ts Smear | engine/src/engine/graphics/smear.ts smearPhase",
+      "composes": [
+        "any held picture of the beat",
+        "a big word riding inside the picture",
+        "the voice's stressed word"
+      ],
+      "covers": [
+        "slit-scan smear"
+      ],
+      "carry": [
+        "FAST",
+        "fast.",
+        "BodoniModa-700"
+      ],
+      "look": "The held picture tears half into streaks from one side on the word, then snaps back whole in place."
+    }
+  ],
+  "not_parts": []
+}

@@ -1,0 +1,13 @@
+{
+  "title": "Vox-style paper collage explainer (two versions side by side)",
+  "source": "x",
+  "url": "https://x.com/OriSilver",
+  "author": "Ori Silver (MaxFusion)",
+  "model": "omni-flash",
+  "engine": "video-generation",
+  "formats": ["reel"],
+  "tags": ["collage", "paper", "vox", "study", "generated"],
+  "score": 4,
+  "why": "The editorial cut-paper look at its most complete: one table, every photo a torn print or a cut-out taped down, string from cause to effect, paint on the hard word. Generated: rebuild its moves with the engine's paper kit, never its pixels.",
+  "video": "video.mp4"
+}

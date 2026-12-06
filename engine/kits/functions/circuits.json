@@ -1,0 +1,169 @@
+{
+  "kit": "circuits",
+  "cards": [
+    "circuits-board",
+    "circuits"
+  ],
+  "hash": "ujfvi1",
+  "parts": [
+    {
+      "part": "scaledive",
+      "move": "reveal",
+      "takes": [
+        "drawn",
+        "type"
+      ],
+      "job": "the viewer notices how small the part is because each push finds finer drawn detail inside the last",
+      "fails": "reads as a map tour when the subject has one scale only; a held drawing of that one level, named, does better",
+      "code": "engine/src/engine/graphics/circuits.ts Pcb | engine/src/engine/graphics/circuits.ts ChipDie | engine/src/engine/graphics/cam2d.ts Cam2D | engine/src/engine/graphics/circuits.ts circuitFrame | kit circuits --alpha",
+      "composes": [
+        "the beat's own board parts and routes",
+        "the beat's own die blocks",
+        "a title over the whole board",
+        "names landing on spoken words"
+      ],
+      "covers": [
+        "circuit"
+      ],
+      "carry": [
+        "A graphics card's board layout",
+        "the die's floorplan",
+        "the dive inside the SM"
+      ],
+      "look": "Whole board under a title, push onto one chip, then the package, then the die held, then a dive into one block."
+    },
+    {
+      "part": "signalrun",
+      "move": "carry",
+      "takes": [
+        "drawn"
+      ],
+      "job": "the viewer notices where data goes because one head travels the wires and lights the block it reaches",
+      "fails": "reads as decoration when the path means nothing to the line; a still diagram with the end block named does better",
+      "code": "engine/src/engine/graphics/circuits.ts circuitSignal | engine/src/engine/graphics/circuits.ts octilinear | engine/src/engine/graphics/circuits.ts ChipDie",
+      "composes": [
+        "any drawn route of the beat's own",
+        "a block lighting on the word",
+        "a name with a leader off the block",
+        "a sound cue on the landing"
+      ],
+      "covers": [
+        "circuit"
+      ],
+      "carry": [
+        "the signal reaching one lit SM"
+      ],
+      "look": "A head runs across the substrate into the die's edge, through two blocks, and lands on one tile that lights."
+    },
+    {
+      "part": "busfill",
+      "move": "carry",
+      "takes": [
+        "drawn"
+      ],
+      "job": "the viewer notices a link's width because many parallel traces fill one after another toward their target",
+      "fails": "reads as noise when traces are too fine to see at the frame's zoom; one thick line drawn on does better",
+      "code": "engine/src/engine/graphics/circuits.ts circuitBus | engine/src/engine/graphics/circuits.ts Pcb",
+      "composes": [
+        "pcb.traces paths: a cut-out, a logo or a packet riding one",
+        "an x-rayed part showing its balls",
+        "a name with a leader"
+      ],
+      "covers": [
+        "circuitBus"
+      ],
+      "carry": [
+        "a memory chip named and its bus filling"
+      ],
+      "look": "One chip x-rayed to its ball grid, its sixteen traces filling downward toward the package, a name on a leader above."
+    },
+    {
+      "part": "floorplan",
+      "move": "compare",
+      "takes": [
+        "drawn",
+        "type"
+      ],
+      "job": "the viewer notices which function takes most silicon because each block's area is its true share",
+      "fails": "misleads when shares are guesses or nearly equal; a plain ranked list or bar of the figures does better",
+      "code": "engine/src/engine/graphics/circuits.ts chipLayout | engine/src/engine/graphics/circuits.ts ChipDie",
+      "composes": [
+        "the beat's own share figures",
+        "edge strips for I/O items",
+        "a block named or lit",
+        "HF.labels names"
+      ],
+      "covers": [
+        "chipLayout"
+      ],
+      "carry": [
+        "the die's floorplan"
+      ],
+      "look": "Edge items as strips round the rim, the rest packed as a squarified treemap, largest first, inside seal and I/O rings."
+    },
+    {
+      "part": "widthmark",
+      "move": "strike",
+      "takes": [
+        "drawn",
+        "type"
+      ],
+      "job": "the viewer notices how tiny something is because its true width lands as a dimension across it",
+      "fails": "reads as filler when the figure is not said or is not surprising; a held close view with the figure spoken does better",
+      "code": "engine/src/engine/graphics/circuits.ts widthMark",
+      "composes": [
+        "any drawn part's edges",
+        "a die or block's measure",
+        "a spoken figure",
+        "an impact cue on the landing"
+      ],
+      "covers": [
+        "widthMark"
+      ],
+      "carry": [],
+      "look": "A dimension line with end ticks spans the die's top edge, its figure boxed at the middle."
+    },
+    {
+      "part": "matchin",
+      "move": "carry",
+      "takes": [
+        "drawn",
+        "object",
+        "photo"
+      ],
+      "job": "the viewer notices the same chip continues because the drawing opens exactly where the last beat left it",
+      "fails": "reads as a jump when the last beat's chip moved or differs in shape; a plain cut onto the whole board does better",
+      "code": "engine/src/engine/graphics/circuits.ts circuitMatch | engine/src/engine/graphics/cam2d.ts Cam2D",
+      "composes": [
+        "a previous beat's chip photo or cut-out rect",
+        "an ease out to the whole board"
+      ],
+      "covers": [
+        "circuit"
+      ],
+      "carry": [],
+      "look": "Opens with the package filling the last beat's chip rect, then eases out to the board."
+    },
+    {
+      "part": "loupe",
+      "move": "reveal",
+      "takes": [
+        "drawn"
+      ],
+      "job": "the viewer notices fine structure inside one block because a magnifier opens beside it at larger scale",
+      "fails": "distracts when the beat is not an inspection; a camera push into the block does better",
+      "code": "engine/src/engine/graphics/circuits.ts ChipDie",
+      "composes": [
+        "any die block",
+        "a lit block",
+        "a name landing as it opens"
+      ],
+      "covers": [
+        "circuit"
+      ],
+      "carry": [],
+      "look": "A round magnifier opens over the die's far half on the core's word, enlarging the lit block."
+    }
+  ],
+  "not_parts": []
+}

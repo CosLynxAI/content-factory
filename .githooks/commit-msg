@@ -1,0 +1,3 @@
+#!/bin/sh
+# Maintainers: git config core.hooksPath .githooks
+exec node "$(git rev-parse --show-toplevel)/scripts/privacy-scan.js" --message "$1"

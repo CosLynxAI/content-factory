@@ -1,0 +1,168 @@
+{
+  "kit": "voice",
+  "cards": [
+    "voice"
+  ],
+  "hash": "4kbe2b",
+  "parts": [
+    {
+      "part": "wave",
+      "move": "carry",
+      "takes": [
+        "footage",
+        "person"
+      ],
+      "job": "the viewer notices a voice's own rhythm because each bar rises and falls with the speaker's spoken words",
+      "fails": "Fewer than 40 bars reads as an equaliser; over a silent stretch it is a dotted line, so hold the clip plainly.",
+      "code": "engine/src/engine/graphics/voice.ts voiceWave | engine/src/engine/graphics/voice.ts talkAt",
+      "composes": [
+        "a quoted speaker's clip",
+        "a talking head's A-roll",
+        "a heldPhone's content",
+        "a voice note in a chat screen"
+      ],
+      "covers": [
+        "voice wave"
+      ],
+      "carry": [],
+      "look": "a strip of rounded bars, the newest at the right, history scrolling left and fading at the left edge, a row of dots in silence"
+    },
+    {
+      "part": "capsule",
+      "move": "transform",
+      "takes": [
+        "screen",
+        "person"
+      ],
+      "job": "the viewer notices who is talking because the control listens, presses send, rests, then wakes to speak back",
+      "fails": "With no spoken question or no reply it is a dead control; a plain cut to the answer reads faster.",
+      "code": "engine/src/engine/graphics/voice.ts voicePill | engine/src/engine/graphics/voice.ts listening",
+      "composes": [
+        "a heldPhone's content",
+        "a screen recording's foot",
+        "a narrator's spoken question",
+        "a transcript above it",
+        "a voice wave inside it"
+      ],
+      "covers": [
+        "voicePill",
+        "voice wave"
+      ],
+      "carry": [
+        "Wren",
+        "Ask me anything"
+      ],
+      "look": "a wide pill at the frame's foot: mic disc left, wave across the middle, timer and send disc right, a status label over it"
+    },
+    {
+      "part": "level",
+      "move": "carry",
+      "takes": [
+        "drawn",
+        "object",
+        "type",
+        "screen",
+        "person"
+      ],
+      "job": "the viewer notices the picture breathing with speech because its glow or scale swells on each spoken word",
+      "fails": "Pulsing a whole frame or a hero's size on every word jitters; a steady hold under the voice reads calmer.",
+      "code": "engine/src/engine/graphics/voice.ts talkAt",
+      "composes": [
+        "a drawn part's glow",
+        "a mic or speaker icon's rings",
+        "any kit's scale or light",
+        "a quoted voice's word spans"
+      ],
+      "covers": [
+        "talkAt"
+      ],
+      "carry": [],
+      "look": "no picture of its own: a level from 0 to 1, up over 5 frames from a word's start, down over 7 after its end"
+    },
+    {
+      "part": "transcript",
+      "move": "reveal",
+      "takes": [
+        "type",
+        "screen"
+      ],
+      "job": "the viewer notices each word as the voice says it because it sharpens in exactly on its sound",
+      "fails": "Over burned captions it doubles the text; a long question shrinks unreadably, so cut to a plain line of type.",
+      "code": "engine/src/engine/graphics/voice.ts transcript | engine/src/engine/graphics/voice.ts transcriptLayout | engine/src/engine/graphics/voice.ts fitTranscript | engine/src/engine/graphics/voice.ts sentLine",
+      "composes": [
+        "the narration's own words",
+        "a heldPhone's content",
+        "a voice capsule under it",
+        "a quoted speaker's line"
+      ],
+      "covers": [
+        "transcript"
+      ],
+      "carry": [
+        "terracotta bubble",
+        "transcribed heavy as they are said",
+        "sent line"
+      ],
+      "look": "heavy words centred in the upper half standing on the control; on send they shrink up into a bubble at the top with a sent line under it"
+    },
+    {
+      "part": "reply",
+      "move": "push",
+      "takes": [
+        "type",
+        "screen"
+      ],
+      "job": "the viewer notices the answer's key facts because they stay marked while the rest arrives in bursts",
+      "fails": "An answer starting within a second of the beat's end never draws; more than three marked facts flatten, so hold one plain line.",
+      "code": "engine/src/engine/graphics/voice.ts replyWords | engine/src/engine/graphics/voice.ts fitReply | engine/src/engine/graphics/voice.ts transcript",
+      "composes": [
+        "a heldPhone's chat",
+        "the subject's real figures",
+        "a voice capsule speaking it",
+        "a question above it"
+      ],
+      "covers": [
+        "transcript"
+      ],
+      "carry": [
+        "tiny pins",
+        "one tooth",
+        "A turning brass drum lifts **tiny pins** past a steel comb.",
+        "Each pin plucks **one tooth**, and it rings at its own pitch."
+      ],
+      "look": "a block under the question bubble, words rising in bursts with a caret after the newest burst, the marked facts kept"
+    },
+    {
+      "part": "exchange",
+      "move": "transform",
+      "takes": [
+        "type"
+      ],
+      "job": "the viewer notices a spoken question answered aloud because the words and the voice control change together",
+      "fails": "Without a real question said in the narration it throws; for a plain statement, a held line of type reads better.",
+      "code": "kit voice --alpha",
+      "composes": [
+        "the narration's own question",
+        "a heldPhone's screen",
+        "footage behind it",
+        "the subject's real figures"
+      ],
+      "covers": [
+        "voice wave",
+        "voicePill",
+        "transcript",
+        "talkAt"
+      ],
+      "carry": [
+        "Wren",
+        "Ask me anything",
+        "tiny pins",
+        "one tooth",
+        "terracotta bubble",
+        "warm sand stage"
+      ],
+      "look": "question words stand over a pill at the foot, shrink into a bubble at the top on send, then the answer fills beneath while the pill speaks"
+    }
+  ],
+  "not_parts": []
+}

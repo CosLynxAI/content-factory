@@ -1,0 +1,164 @@
+{
+  "kit": "uispace",
+  "cards": [
+    "uispace-daylight",
+    "uispace-lit",
+    "uispace-wall",
+    "uispace"
+  ],
+  "hash": "11ny7w6",
+  "parts": [
+    {
+      "part": "flight",
+      "move": "carry",
+      "takes": [
+        "screen",
+        "page",
+        "post",
+        "photo",
+        "footage",
+        "drawn"
+      ],
+      "job": "the viewer notices the named capture because the lens flies to it, sharpens it and softens the rest",
+      "fails": "With one capture or no spoken word to fly on, the flight is decoration; a plain cut to the full-frame capture reads faster.",
+      "code": "engine/src/engine/graphics/uispace.ts UiSpace | engine/src/engine/shots.ts Shots | engine/src/engine/stage.ts DepthOfField | kit uispace --alpha",
+      "composes": [
+        "any capture, page or recording as a plane",
+        "a HyperFrames beat's own frames as a plane",
+        "the brand's own Lottie as a plane",
+        "the pointer and typing on the plane it rests on",
+        "laid over another kit's picture with no set drawn"
+      ],
+      "covers": [
+        "3D stage",
+        "ui space"
+      ],
+      "carry": [
+        "media/relay-app.png",
+        "the camera flies from the screen to the prompt box on its word",
+        "the plane it looks at sharp and the others soft",
+        "then flies on to the cards",
+        "the suggestion cards"
+      ],
+      "look": "Three planes on an arc turned to its middle: the whole screen first, a push into one component, then a drop to a third strip below."
+    },
+    {
+      "part": "hero",
+      "move": "hold",
+      "takes": [
+        "screen",
+        "page",
+        "post",
+        "photo"
+      ],
+      "job": "the viewer notices one real component as the subject because it fills the frame, lit, casting a shadow",
+      "fails": "A whole cluttered screen at this size reads as a mock-up; hold the plain capture instead, or cut tight onto the one control.",
+      "code": "engine/src/engine/graphics/uispace.ts UiSpace | engine/src/engine/stage.ts DepthOfField | kit uispace-lit --alpha",
+      "composes": [
+        "a component cropped from any capture",
+        "a second crop soft behind it",
+        "typing into its own field",
+        "the pointer pressing its control",
+        "laid over another kit's picture with no set drawn"
+      ],
+      "covers": [
+        "ui space",
+        "3D stage"
+      ],
+      "carry": [
+        "media/relay-app.png",
+        "the app's prompt box on a frosted glass pane filling the frame",
+        "on a warm white set",
+        "a window's leaves throwing soft shadows that sway across the set and the pane alike",
+        "a soft drifting wallpaper of its own grounds",
+        "the suggestion cards out of focus behind"
+      ],
+      "look": "One wide component strip across the frame's middle, square to the lens, shadow falling down and left, a second strip soft behind it."
+    },
+    {
+      "part": "pointer",
+      "move": "strike",
+      "takes": [
+        "screen",
+        "page",
+        "post"
+      ],
+      "job": "the viewer notices the action taken because a pointer glides onto a control and presses it",
+      "fails": "When nothing on the plane answers the press, the click is a gesture; cut to the screen after the action instead.",
+      "code": "engine/src/engine/graphics/source.ts cursor | engine/src/engine/graphics/source.ts cursorAt | engine/src/engine/graphics/uispace.ts UiSpace | HF.pointer",
+      "composes": [
+        "any plane of the space, riding it as the lens moves",
+        "a flat capture from another kit",
+        "a field typed into before the press"
+      ],
+      "covers": [
+        "pointer"
+      ],
+      "carry": [
+        "a question typed in and the pointer pressing send",
+        "a question typed into the field and the pointer pressing send"
+      ],
+      "look": "The pointer waits inside the field, then glides right to the round button at the strip's lower right corner and clicks."
+    },
+    {
+      "part": "typed-field",
+      "move": "reveal",
+      "takes": [
+        "screen",
+        "page",
+        "post"
+      ],
+      "job": "the viewer notices the request because its words appear in the real field at a person's pace",
+      "fails": "Long text overruns the field or types too slowly to read; a cut to the finished field, or the voice saying it, does better.",
+      "code": "engine/src/engine/graphics/uispace.ts UiSpace | HF.type",
+      "composes": [
+        "any capture's own input field",
+        "the pointer pressing after it",
+        "the lens resting on that plane"
+      ],
+      "covers": [
+        "ui space"
+      ],
+      "carry": [
+        "Cut the interview to sixty seconds",
+        "#1b1b1f",
+        "a question typed into the field"
+      ],
+      "look": "Words typed left to right in the field's box under a file row, a caret after them, the placeholder gone."
+    },
+    {
+      "part": "wall",
+      "move": "compare",
+      "takes": [
+        "screen",
+        "page",
+        "post",
+        "photo",
+        "footage",
+        "drawn"
+      ],
+      "job": "the viewer notices many sources as one set because they hang together before the lens picks one",
+      "fails": "Past four planes each is unreadable on a phone; with nothing to compare, cut straight to the one capture that matters.",
+      "code": "engine/src/engine/graphics/uispace.ts uiLayout | engine/src/engine/graphics/uispace.ts UiSpace | engine/src/engine/lottie.ts LottieLayer | kit uispace-wall --alpha",
+      "composes": [
+        "captures from different sources",
+        "a playing recording or Lottie as one plane",
+        "the lens flight to one plane"
+      ],
+      "covers": [
+        "3D stage",
+        "ui space"
+      ],
+      "carry": [
+        "media/relay-app.png",
+        "media/usagov-passport.jpg",
+        "media/thread.png",
+        "media/brand-spin.json",
+        "#E7E8EC",
+        "an app, a government page, a text thread and a brand's own Lottie animation playing"
+      ],
+      "look": "Four planes in a column at slight depths, all seen; the lens pushes to the second, then drops to the fourth, the rest soft."
+    }
+  ],
+  "not_parts": []
+}

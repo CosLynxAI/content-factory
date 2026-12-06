@@ -1,0 +1,12 @@
+# matte-object
+footage kit | scene src/scenes/example-matte.ts | plate plates/matte-object.jpg
+MARK (the owner's selection): merge, with its group, into the kit matte
+DOES: [takes clip, ground] A SUBJECT CUT OUT OF MOVING PICTURES (Matte: the lift gate run on a clip). (its id sets ground card, ring false)
+PLATE (a demo on made-up material: a beat draws its own subject): A laptop turning on a turntable, cut out of its white studio as it turns: on 'thin' the ground opens to a card in the accent, THIN set huge behind it, the laptop turning in front with a white sticker rim.
+CALLS: paper collage, ink, clipped media, moving cut-out
+PARAMS: every param its scene takes is on kits/matte.md
+DIALS: on kits/matte.md
+RECIPE (the plate's own setting: node run.js kits recipe matte-object [--max]): {"kit":"matte-object","params":{"clip":"media/laptop","text":"Thin","word":"thin","ground":"card","ring":false}}
+WITH (a menu, never a mandate; each is a few lines of glue): the subject in front of any kit: draw the clip, the kit's layer (`targetMedia`; a chart, a map or a whole 3D Stage through `Inner`), then the clip through `{ matte: cut.at(ct) }`; `{ matte, invert: true }` the room without them (the dolly zoom: the plate's zoom grows while the subject's View holds); `cut.frame(ct)`: `outline` (a rim, a boiling ring, a path for `pointAtLength` to send a kit round the body), `box` and `centre` (a label, cards orbiting behind and in front), `offEdge`; a second subject `--as <name>`; the cut clip on a 3D `MediaPlane`; under a `Cam2D` push or any seam
+COST: about 21 ms a frame (a 4 s beat about 3 s)
+PEN: the line is exact by default (`hand` 0, pressure taper, the light side heavier). Wobble is a pen you choose, on its reason: `hand` 0.6 a careful hand, 1 a sketch, 1.6 a hurried one; pencil, charcoal, fineliner, burin and freehand wander by design, rough is rough.js at 1. A film whose unchosen wobble averages over 1.5 px is flagged.

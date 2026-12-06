@@ -1,0 +1,19 @@
+{
+  "title": "Why Redis is fast",
+  "source": "youtube",
+  "url": "https://www.youtube.com/shorts/x8lcdDbKZto",
+  "author": "ByteByteGo",
+  "model": "hand-made",
+  "engine": "after-effects",
+  "formats": [
+    "reel"
+  ],
+  "tags": [
+    "system",
+    "diagram",
+    "software"
+  ],
+  "score": 5,
+  "why": "A system diagram where each claim lands as a moving part of one architecture.",
+  "video": "video.mp4"
+}

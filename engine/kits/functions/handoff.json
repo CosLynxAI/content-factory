@@ -1,0 +1,119 @@
+{
+  "kit": "handoff",
+  "cards": [
+    "handoff"
+  ],
+  "hash": "1cr3dzz",
+  "parts": [
+    {
+      "part": "carried-cut",
+      "move": "carry",
+      "takes": [
+        "footage",
+        "screen",
+        "photo",
+        "object",
+        "drawn",
+        "type"
+      ],
+      "job": "the viewer notices one thing continue across a cut because its spot, size and speed match both sides",
+      "fails": "When the two shots share no real object, or the spots and speeds miss; a plain hard cut on the word reads cleaner.",
+      "code": "engine/src/engine/handoff.ts exitKeys | engine/src/engine/handoff.ts entryKeys | engine/src/engine/handoff.ts measureHandoff | engine/src/engine/handoff.ts spotOf | engine/src/engine/graphics/cam2d.ts Cam2D",
+      "composes": [
+        "any carrier already moving: a Board's travel, a Cam2D, a tracked point",
+        "a 3D Shots camera's subject, 2D to 3D and back",
+        "a tracked object in footage",
+        "a word or figure as the carrier",
+        "a pulse on the carried part"
+      ],
+      "covers": [
+        "hand-off"
+      ],
+      "carry": [
+        "a die's lit core rising through the cut's spot",
+        "a thermal survey opening with its hot core on that same spot",
+        "the same size and speed",
+        "settling on the whole die"
+      ],
+      "look": "camera dives onto the lit block and leaves rising through a spot; next shot opens with its hottest region on that spot, then brakes and pulls back to the whole."
+    },
+    {
+      "part": "isotherm-field",
+      "move": "reveal",
+      "takes": [
+        "drawn",
+        "photo",
+        "screen"
+      ],
+      "job": "the viewer notices where a quantity peaks because its levels tighten into rings round the source",
+      "fails": "When the quantity has no place it comes from, or the rings lie at rest; a held still of the one reading does better.",
+      "code": "engine/src/engine/graphics/fields.ts ContourField | engine/src/engine/graphics/fields.ts spreadFrom | engine/src/engine/graphics/fields.ts fieldProbe | kit handoff --alpha",
+      "composes": [
+        "a drawn plan or map faint beneath",
+        "a probe reading the true value at the peak",
+        "a key with its unit",
+        "the carrier of a carried cut",
+        "a still of the beat's own place beneath"
+      ],
+      "covers": [
+        "field"
+      ],
+      "carry": [
+        "a thermal survey opening with its hot core on that same spot",
+        "settling on the whole die",
+        "\"medium\":\"heat\""
+      ],
+      "look": "one hot blob high on the frame, nested contour rings spreading outward and down over a faint grid of blocks filling the frame below a dark top band."
+    },
+    {
+      "part": "lit-floorplan",
+      "move": "reveal",
+      "takes": [
+        "drawn"
+      ],
+      "job": "the viewer notices which block is doing the work because it alone lights among inert named neighbours",
+      "fails": "When the lit block is a sliver or nothing acts on it; a plain held labelled drawing reads better.",
+      "code": "engine/src/engine/graphics/circuits.ts ChipDie | engine/src/engine/graphics/circuits.ts circuitScreenRect | engine/src/engine/graphics/cam2d.ts Cam2D",
+      "composes": [
+        "the carrier of a carried cut",
+        "a camera dive onto the lit block",
+        "a leader naming the lit block",
+        "dots riding paths between blocks",
+        "a field laid over it"
+      ],
+      "covers": [
+        "circuit"
+      ],
+      "carry": [
+        "a die's lit core rising through the cut's spot"
+      ],
+      "look": "a whole floorplan of rectangular blocks framed in the room, one block lit, its name on a leader, then the camera diving onto it."
+    },
+    {
+      "part": "pinned-meter",
+      "move": "compare",
+      "takes": [
+        "drawn",
+        "footage",
+        "photo",
+        "screen",
+        "object"
+      ],
+      "job": "the viewer notices the figure change because it never moves while every picture under it is replaced",
+      "fails": "When values barely change or the pictures repeat one still view; a held single figure over a plain cut reads better.",
+      "code": "engine/src/scenes/example-handoff.ts PinnedMeter | engine/src/engine/graphics/objects.ts FlatScene | HF.count | HF.bars",
+      "composes": [
+        "the beat's own pictures of its subject, one per cut",
+        "footage or photo cuts beneath",
+        "a pointer on the acting part",
+        "named parts on leaders"
+      ],
+      "covers": [
+        "hand-off"
+      ],
+      "carry": [],
+      "look": "a big counting value with a filling bar fixed at the top, hard-cut pictures beneath it, each cut's stretch of the bar in its own tone."
+    }
+  ],
+  "not_parts": []
+}

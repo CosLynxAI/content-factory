@@ -1,0 +1,93 @@
+{
+  "note": "The casts the plates are rendered in (lib/bench/plates.js): each plate names one as its `look`, and its palette and type roles are written into the plate's src/look.ts, so the boards show every kit in many films' looks and never one house look. Each is cast after the gold reel `from` names: its grounds, its accent and the library faces nearest the type it sets. The set spans many accent families (no one colour on more than about a tenth of the plates) and many pairings: one family in two weights, a sans with a condensed roman, a text serif, a condensed caps face, a soft display serif; the bold looks (a Didone key, a marker or script tag) are casts like any other. Three casts are one type tier of the type library (engine/fonts/fonts.json) through all four roles, in the palette of a real reel: `text-tier` (the workhorse faces), `display-tier` and `novelty-tier`, so a kit is seen in each tier's voice, never only one gold's whole look (a `tier` is checked against the library). `ink` stays the deep role in every cast (the kits draw their own light sheets: a light ink turns them dark).",
+  "looks": {
+    "vox": {
+      "from": "gold-parallax-from-one-photo",
+      "palette": { "ink": "#1E5C3A", "ink2": "#26704A", "graphite": "#5F8F70", "ash": "#A3C2AC", "bone": "#F4F1E6", "signal": "#F2CF3B", "ember": "#FFE27A", "blood": "#A88A12", "acid": "#9BE33C" },
+      "type": { "key": "BodoniModa-700", "claim": "BodoniModa-700", "label": "Tektur-875-500", "tag": "PermanentMarker" }
+    },
+    "poster": {
+      "from": "gold-villain-numbers-on-paper",
+      "palette": { "ink": "#B8231D", "ink2": "#9E1C17", "graphite": "#D9746D", "ash": "#EDB3AD", "bone": "#EFECE7", "signal": "#121212", "ember": "#3B3B3B", "blood": "#000000", "acid": "#F2C230" },
+      "type": { "key": "Anton", "claim": "Anton", "label": "Anton", "tag": "BodoniModaItalic-500" }
+    },
+    "proof": {
+      "from": "gold-question-three-symbols",
+      "palette": { "ink": "#0E0E0E", "ink2": "#1B1B1B", "graphite": "#5A5A58", "ash": "#9C9B97", "bone": "#F2F1ED", "signal": "#2F7BFF", "ember": "#7FB0FF", "blood": "#1749A8", "acid": "#2F7BFF" },
+      "type": { "key": "CourierPrime-700", "claim": "CourierPrime-700", "label": "CourierPrime-400", "tag": "Typewriter" }
+    },
+    "antique": {
+      "from": "gold-antique-collage-lime-words",
+      "palette": { "ink": "#1D1C1A", "ink2": "#2B2925", "graphite": "#6B655A", "ash": "#A39C8C", "bone": "#E8E1D0", "signal": "#D6F06B", "ember": "#EBFFA6", "blood": "#7C9126", "acid": "#D6F06B" },
+      "type": { "key": "Tektur-875-400", "claim": "Tektur-875-400", "label": "CourierPrime-400", "tag": "Script" }
+    },
+    "sky": {
+      "from": "gold-sky-home-base-tour",
+      "palette": { "ink": "#2F6FD6", "ink2": "#2A62BE", "graphite": "#7FA6E6", "ash": "#B9CFF3", "bone": "#FFFFFF", "signal": "#0E2A5C", "ember": "#1D4590", "blood": "#071733", "acid": "#FFD84D" },
+      "type": { "key": "Anybody-1000-900", "claim": "Anybody-1000-900", "label": "Anybody-1000-600", "tag": "Gaegu-700" }
+    },
+    "glass": {
+      "from": "gold-glass-ui-word-states",
+      "palette": { "ink": "#050407", "ink2": "#121115", "graphite": "#3A3A3F", "ash": "#9A9A9E", "bone": "#F2F2F2", "signal": "#FD7404", "ember": "#FFA25C", "blood": "#B33A0A", "acid": "#FB4138" },
+      "type": { "key": "MonaSans-1000-500", "claim": "MonaSans-1000-300", "label": "CommitMono-400", "tag": "MonaSans-1000-300" }
+    },
+    "glowbar": {
+      "from": "gold-glow-bar-type-stat-breakouts",
+      "palette": { "ink": "#0B0D10", "ink2": "#15181D", "graphite": "#4A5058", "ash": "#9AA3AD", "bone": "#ECECEC", "signal": "#67CEE1", "ember": "#B9ECF7", "blood": "#1E7F93", "acid": "#F28A2E" },
+      "type": { "key": "NotoSerifDisplay-700-500", "claim": "MonaSans-1000-400", "label": "MonaSans-1000-500", "tag": "NotoSerifDisplay-700-500" }
+    },
+    "metaphor": {
+      "from": "gold-metaphor-object-per-sentence",
+      "palette": { "ink": "#180130", "ink2": "#2A1A40", "graphite": "#6B5A86", "ash": "#B9A9D6", "bone": "#FAF8F2", "signal": "#B48CF0", "ember": "#E3D3FF", "blood": "#4B2A80", "acid": "#B48CF0" },
+      "type": { "key": "SchibstedGrotesk-800", "claim": "SchibstedGrotesk-500", "label": "SchibstedGrotesk-500", "tag": "AtkinsonHyperlegibleNext-300" }
+    },
+    "diorama": {
+      "from": "gold-papercraft-dioramas",
+      "palette": { "ink": "#2A1F45", "ink2": "#3A2C5C", "graphite": "#7A6E96", "ash": "#BFB4D4", "bone": "#F4EBDD", "signal": "#E07858", "ember": "#F3A98E", "blood": "#9C3F26", "acid": "#E07858" },
+      "type": { "key": "Caprasimo", "claim": "SourceSerif4-700", "label": "SourceSerif4-500", "tag": "Caprasimo" }
+    },
+    "lens": {
+      "from": "gold-story-lens-diagrams",
+      "palette": { "ink": "#101010", "ink2": "#1C1C1C", "graphite": "#555555", "ash": "#A0A0A0", "bone": "#F3F3F1", "signal": "#D0021B", "ember": "#FF5A5F", "blood": "#8A0010", "acid": "#D0021B" },
+      "type": { "key": "SchibstedGrotesk-900", "claim": "SchibstedGrotesk-700", "label": "CommitMono-400", "tag": "SourceSerif4-400" }
+    },
+    "capture": {
+      "from": "gold-real-app-capture-proof",
+      "palette": { "ink": "#2A2622", "ink2": "#38332D", "graphite": "#7A7066", "ash": "#B8AFA3", "bone": "#F3EFE6", "signal": "#C86A52", "ember": "#E8A08C", "blood": "#7E3A28", "acid": "#C86A52" },
+      "type": { "key": "SourceSerif4-600", "claim": "SourceSerif4-400", "label": "MonaSans-1000-500", "tag": "SourceSerif4-400" }
+    },
+    "brief": {
+      "from": "gold-brief-to-marble-run",
+      "palette": { "ink": "#0B0B0C", "ink2": "#17181A", "graphite": "#55585C", "ash": "#A3A6A8", "bone": "#F5F3EF", "signal": "#3DFFA8", "ember": "#A8FFD6", "blood": "#12804F", "acid": "#3DFFA8" },
+      "type": { "key": "MonaSans-1250-800", "claim": "MonaSans-1000-600", "label": "CommitMono-400", "tag": "MonaSans-1000-400" }
+    },
+    "ledger": {
+      "from": "gold-same-number-two-outcomes",
+      "palette": { "ink": "#1C1C1C", "ink2": "#272727", "graphite": "#5E6266", "ash": "#A7ABAF", "bone": "#F1F1EF", "signal": "#5B9FC9", "ember": "#A9D0E8", "blood": "#2C5F80", "acid": "#5B9FC9" },
+      "type": { "key": "LeagueGothic", "claim": "AtkinsonHyperlegibleNext-700", "label": "AtkinsonHyperlegibleNext-500", "tag": "LeagueGothic" }
+    },
+    "inworld": {
+      "from": "gold-in-world-type-push",
+      "palette": { "ink": "#0A0A0C", "ink2": "#16161A", "graphite": "#4A4A50", "ash": "#9C9CA2", "bone": "#F4F1EA", "signal": "#E8A94E", "ember": "#F8E3B4", "blood": "#8A4A16", "acid": "#9CC8E8" },
+      "type": { "key": "Anton", "claim": "HankenGrotesk-600", "label": "HankenGrotesk-600", "tag": "BodoniModaItalic-500" }
+    },
+    "text-tier": {
+      "from": "gold-camera-never-stops",
+      "tier": "text",
+      "palette": { "ink": "#2A3626", "ink2": "#374231", "graphite": "#767A64", "ash": "#AFAC92", "bone": "#E8DFC0", "signal": "#7CFF5A", "ember": "#B0FF9C", "blood": "#448C32", "acid": "#7CFF5A" },
+      "type": { "key": "MonaSans-1000-700", "claim": "SourceSerif4-600", "label": "AtkinsonHyperlegibleNext-700", "tag": "CMUSerif-Italic" }
+    },
+    "display-tier": {
+      "from": "gold-error-named-live-coach",
+      "tier": "display",
+      "palette": { "ink": "#0B0F1F", "ink2": "#1C1F2D", "graphite": "#6B6B71", "ash": "#B2B1AF", "bone": "#FAF6EC", "signal": "#2BFF5E", "ember": "#80FF9E", "blood": "#188C34", "acid": "#2BFF5E" },
+      "type": { "key": "DelaGothicOne", "claim": "LeagueGothic", "label": "Tektur-1000-400", "tag": "Basteleur-Bold" }
+    },
+    "novelty-tier": {
+      "from": "gold-framed-proof-diagram-claims",
+      "tier": "novelty",
+      "palette": { "ink": "#2A2827", "ink2": "#383635", "graphite": "#7B7875", "ash": "#B7B5B0", "bone": "#F4F1EA", "signal": "#7B6CFF", "ember": "#B0A7FF", "blood": "#443B8C", "acid": "#7B6CFF" },
+      "type": { "key": "Caprasimo", "claim": "BagelFatOne", "label": "CourierPrime-700", "tag": "PermanentMarker" }
+    }
+  }
+}

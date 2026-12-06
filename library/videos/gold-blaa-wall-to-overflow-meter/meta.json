@@ -1,0 +1,27 @@
+{
+  "title": "A chat bloats into BLAA, then a meter runs past its limit (greybox chat, filler wall, overflow counter)",
+  "source": "x",
+  "url": "https://x.com/OtsoVeistera/status/2028908334657749332",
+  "author": "otso (@OtsoVeistera)",
+  "model": "unknown",
+  "engine": "unknown",
+  "formats": [
+    "reel"
+  ],
+  "tags": [
+    "wordless",
+    "motion-graphics",
+    "greybox-ui",
+    "overflow-meter",
+    "kinetic-type",
+    "launch-video"
+  ],
+  "score": 5,
+  "role": "bar",
+  "why": "With no voice, a typed AI chat grows reply by reply until its text turns into rows of BLAA around the one phrase you needed; a cost bar and a context meter then climb past their own limit into a storm of red warnings, the loop replays at speed, and plain type on a dark ground answers it, music hits marking each change.",
+  "video": "video.mp4",
+  "study": {
+    "by": "old",
+    "heard": true
+  }
+}

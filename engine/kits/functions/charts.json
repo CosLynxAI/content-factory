@@ -1,0 +1,123 @@
+{
+  "kit": "charts",
+  "cards": [
+    "charts"
+  ],
+  "hash": "12l8d22",
+  "parts": [
+    {
+      "part": "bar-chart",
+      "move": "compare",
+      "takes": [
+        "photo",
+        "object",
+        "drawn",
+        "type"
+      ],
+      "job": "the viewer notices how far apart the figures stand because each block rises value-true on its word",
+      "fails": "With one figure or over six it reads as a lone block or slivers; a held big figure (HF.count) does better.",
+      "code": "engine/src/engine/graphics/chart.ts Chart | engine/src/engine/graphics/chart.ts fmtFigure | HF.bars | kit charts --alpha",
+      "composes": [
+        "a real photo or cut-out as a block's body",
+        "a cut-out resting on a block's top",
+        "a yardstick rule at a known value and the measured span to the largest",
+        "a callout, ring or logo pinned at chart.y",
+        "a chart inside a phone's screen, a panel or a corner (rect)",
+        "a narrative claim as its title"
+      ],
+      "covers": [
+        "chart"
+      ],
+      "carry": [
+        "Compounding saves its best for last",
+        "Ten thousand dollars at four percent",
+        "solid blocks of card stock",
+        "Year 28",
+        "Year 32",
+        "Year 36",
+        "Year 40",
+        "$30.0K",
+        "$35.1K",
+        "$41.0K",
+        "$48.0K",
+        "forty",
+        "media/count-bundle.png",
+        "a cut-out stack of hundred-dollar bills"
+      ],
+      "look": "Four blocks on a thin floor at the frame's foot rising left to right; the tallest last, in the accent, beside a two-line title, its figure big over a cap."
+    },
+    {
+      "part": "rescale",
+      "move": "strike",
+      "takes": [
+        "photo",
+        "object",
+        "drawn"
+      ],
+      "job": "the viewer notices the newcomer's size because it bursts the old scale and the rest shrink beneath it",
+      "fails": "When the newcomer is under about three times the rest the burst is a mere bump; plain blocks side by side do better.",
+      "code": "engine/src/engine/graphics/chart.ts Chart | kit charts --alpha",
+      "composes": [
+        "a real photo or cut-out as the newcomer's body",
+        "a figure counting up with the newcomer",
+        "a camera keyed on chart.y of the newcomer",
+        "a chart inside a panel or a phone's screen (rect)"
+      ],
+      "covers": [
+        "chart rescale"
+      ],
+      "carry": [],
+      "look": "Modest blocks stand; on its word one shoots out through the frame's top, then the scale catches up, the others crushed to stubs and the newcomer back inside."
+    },
+    {
+      "part": "ranked-rows",
+      "move": "transform",
+      "takes": [
+        "drawn",
+        "type"
+      ],
+      "job": "the viewer notices who overtook whom because the movers lift and travel to their new rank",
+      "fails": "When no rank changes, or its word is never said, the re-sort lands mid-entry for nothing; a held ranked list does better.",
+      "code": "engine/src/engine/graphics/chart.ts Chart | kit charts --alpha",
+      "composes": [
+        "the beat's own contenders as row labels",
+        "figures counting to their revised values",
+        "a callout pinned to a mover",
+        "a leaderboard inside a phone's screen or a panel (rect)"
+      ],
+      "covers": [
+        "ranked rows"
+      ],
+      "carry": [],
+      "look": "Horizontal rows stacked by value; on the word the values change and the movers lift out, pass the others and land in their new order."
+    },
+    {
+      "part": "waterfall",
+      "move": "reveal",
+      "takes": [
+        "drawn",
+        "type"
+      ],
+      "job": "the viewer notices what is left because each cut hangs from the level before it",
+      "fails": "Past four steps it warns and crowds; with a single cut a plain before-and-after pair of blocks does better.",
+      "code": "engine/src/engine/graphics/chart.ts Chart | kit charts --alpha",
+      "composes": [
+        "a yardstick rule at a known level",
+        "a figure counting on what is left",
+        "a callout pinned at chart.y of a cut",
+        "a chart in a panel or a corner (rect)"
+      ],
+      "covers": [
+        "waterfall"
+      ],
+      "carry": [],
+      "look": "A starting total block, two lighter cuts hanging step by step from the level before with rules carrying it on, the remaining total standing from the floor."
+    }
+  ],
+  "not_parts": [
+    {
+      "call": "fmtFigure",
+      "why": "A figure formatter with no picture or motion of its own; any part's figure, a callout or HF.count's text calls it to match the chart."
+    }
+  ]
+}

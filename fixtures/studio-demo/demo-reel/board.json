@@ -1,0 +1,304 @@
+{
+  "frames": [
+    {
+      "id": 1,
+      "line": 1,
+      "kit": "",
+      "technique": "counter-roll",
+      "medium": "3d",
+      "at": 4.85,
+      "what": "the line",
+      "v": 1,
+      "versions": [
+        {
+          "v": 1,
+          "frame": "board/frame-1-v1.png",
+          "plan": {
+            "keyWords": "Who tells your phone?",
+            "happens": "Frame 0: a dark kitchen counter, the phone's lock screen rolling 1:59 back to 1:00 while the oven clock beside it stays on 2:00.",
+            "kit": "",
+            "medium": "3d",
+            "technique": "counter-roll",
+            "transition": ""
+          },
+          "text": ""
+        }
+      ],
+      "problem": ""
+    },
+    {
+      "id": 2,
+      "line": 2,
+      "kit": "",
+      "technique": "split-flap",
+      "medium": "type",
+      "at": 7.55,
+      "what": "the cut in: hard-cut-carry",
+      "v": 1,
+      "versions": [
+        {
+          "v": 1,
+          "frame": "board/frame-2-v1.png",
+          "plan": {
+            "keyWords": "Sunday 25 October",
+            "happens": "A wall calendar above the counter turns to Sunday 25 October; both clock faces tick toward 2am, side by side.",
+            "kit": "",
+            "medium": "type",
+            "technique": "split-flap",
+            "transition": "hard-cut-carry"
+          },
+          "text": ""
+        }
+      ],
+      "problem": ""
+    },
+    {
+      "id": 3,
+      "line": 2,
+      "kit": "",
+      "technique": "split-flap",
+      "medium": "type",
+      "at": 11.54,
+      "what": "the line",
+      "v": 1,
+      "versions": [
+        {
+          "v": 1,
+          "frame": "board/frame-3-v1.png",
+          "plan": {
+            "keyWords": "Sunday 25 October",
+            "happens": "A wall calendar above the counter turns to Sunday 25 October; both clock faces tick toward 2am, side by side.",
+            "kit": "",
+            "medium": "type",
+            "technique": "split-flap",
+            "transition": "hard-cut-carry"
+          },
+          "text": ""
+        }
+      ],
+      "problem": ""
+    },
+    {
+      "id": 4,
+      "line": 3,
+      "kit": "",
+      "technique": "line-draw",
+      "medium": "cutaway",
+      "at": 13.9,
+      "what": "the cut in: iris-lens-push",
+      "v": 1,
+      "versions": [
+        {
+          "v": 1,
+          "frame": "board/frame-4-v1.png",
+          "plan": {
+            "keyWords": "A shared list of clock rules",
+            "happens": "A glowing thread runs from the phone's clock through the wall to a huge open rulebook, a page of clock rules for every country.",
+            "kit": "",
+            "medium": "cutaway",
+            "technique": "line-draw",
+            "transition": "iris-lens-push"
+          },
+          "text": ""
+        }
+      ],
+      "problem": ""
+    },
+    {
+      "id": 5,
+      "line": 3,
+      "kit": "",
+      "technique": "line-draw",
+      "medium": "cutaway",
+      "at": 18.05,
+      "what": "the line",
+      "v": 2,
+      "versions": [
+        {
+          "v": 1,
+          "frame": "board/frame-5-v1.png",
+          "plan": {
+            "keyWords": "A shared list of clock rules",
+            "happens": "A glowing thread runs from the phone's clock through the wall to a huge open rulebook, a page of clock rules for every country.",
+            "kit": "",
+            "medium": "cutaway",
+            "technique": "line-draw",
+            "transition": "iris-lens-push"
+          },
+          "text": ""
+        },
+        {
+          "v": 2,
+          "frame": "board/frame-5-v2.png",
+          "plan": {
+            "keyWords": "A shared list of clock rules",
+            "happens": "the shared list drawn as an engineer's drawing, one country's rule lit in the accent",
+            "kit": "",
+            "medium": "cutaway",
+            "technique": "line-draw",
+            "transition": "iris-lens-push"
+          },
+          "text": "draw the list as a technical drawing, one country's rule lit"
+        }
+      ],
+      "problem": ""
+    },
+    {
+      "id": 6,
+      "line": 4,
+      "kit": "",
+      "technique": "diagram-assemble",
+      "medium": "document",
+      "at": 20.25,
+      "what": "the cut in: camera-follow",
+      "v": 1,
+      "versions": [
+        {
+          "v": 1,
+          "frame": "board/frame-6-v1.png",
+          "plan": {
+            "keyWords": "New rules, new edition",
+            "happens": "A country's page is rewritten, a new edition of the rulebook slides in, and the thread carries it down to the phone's clock.",
+            "kit": "",
+            "medium": "document",
+            "technique": "diagram-assemble",
+            "transition": "camera-follow"
+          },
+          "text": ""
+        }
+      ],
+      "problem": ""
+    },
+    {
+      "id": 7,
+      "line": 4,
+      "kit": "",
+      "technique": "diagram-assemble",
+      "medium": "document",
+      "at": 24.4,
+      "what": "the line",
+      "v": 1,
+      "versions": [
+        {
+          "v": 1,
+          "frame": "board/frame-7-v1.png",
+          "plan": {
+            "keyWords": "New rules, new edition",
+            "happens": "A country's page is rewritten, a new edition of the rulebook slides in, and the thread carries it down to the phone's clock.",
+            "kit": "",
+            "medium": "document",
+            "technique": "diagram-assemble",
+            "transition": "camera-follow"
+          },
+          "text": ""
+        }
+      ],
+      "problem": ""
+    },
+    {
+      "id": 8,
+      "line": 5,
+      "kit": "",
+      "technique": "split-compare",
+      "medium": "type",
+      "at": 26.6,
+      "what": "the cut in: match-cut-outline",
+      "v": 1,
+      "versions": [
+        {
+          "v": 1,
+          "frame": "board/frame-8-v1.png",
+          "plan": {
+            "keyWords": "No list",
+            "happens": "The oven clock has no thread behind it: it blinks 2:00, an hour wrong, while the phone's clock already reads 1:00.",
+            "kit": "",
+            "medium": "type",
+            "technique": "split-compare",
+            "transition": "match-cut-outline"
+          },
+          "text": ""
+        }
+      ],
+      "problem": ""
+    },
+    {
+      "id": 9,
+      "line": 5,
+      "kit": "",
+      "technique": "split-compare",
+      "medium": "type",
+      "at": 30.75,
+      "what": "the line",
+      "v": 1,
+      "versions": [
+        {
+          "v": 1,
+          "frame": "board/frame-9-v1.png",
+          "plan": {
+            "keyWords": "No list",
+            "happens": "The oven clock has no thread behind it: it blinks 2:00, an hour wrong, while the phone's clock already reads 1:00.",
+            "kit": "",
+            "medium": "type",
+            "technique": "split-compare",
+            "transition": "match-cut-outline"
+          },
+          "text": ""
+        }
+      ],
+      "problem": "not made, a gate holds: line 5 says \"most ovens\" but no fact holds it"
+    },
+    {
+      "id": 10,
+      "line": 6,
+      "kit": "",
+      "technique": "callout-ring",
+      "medium": "type",
+      "at": 32.95,
+      "what": "the cut in: bookend",
+      "v": 1,
+      "versions": [
+        {
+          "v": 1,
+          "frame": "board/frame-10-v1.png",
+          "plan": {
+            "keyWords": "",
+            "happens": "A hand turns the oven clock back an hour; the camera settles on the phone's lock screen at 1:59 again, the first frame.",
+            "kit": "",
+            "medium": "type",
+            "technique": "callout-ring",
+            "transition": "bookend"
+          },
+          "text": ""
+        }
+      ],
+      "problem": ""
+    },
+    {
+      "id": 11,
+      "line": 6,
+      "kit": "",
+      "technique": "callout-ring",
+      "medium": "type",
+      "at": 37.1,
+      "what": "the line",
+      "v": 1,
+      "versions": [
+        {
+          "v": 1,
+          "frame": "board/frame-11-v1.png",
+          "plan": {
+            "keyWords": "",
+            "happens": "A hand turns the oven clock back an hour; the camera settles on the phone's lock screen at 1:59 again, the first frame.",
+            "kit": "",
+            "medium": "type",
+            "technique": "callout-ring",
+            "transition": "bookend"
+          },
+          "text": ""
+        }
+      ],
+      "problem": ""
+    }
+  ],
+  "approved": true
+}

@@ -1,0 +1,111 @@
+{
+  "kit": "matchcut",
+  "cards": [
+    "matchcut"
+  ],
+  "hash": "1422358",
+  "parts": [
+    {
+      "part": "match-cut-3d",
+      "move": "carry",
+      "takes": [
+        "drawn",
+        "screen",
+        "photo",
+        "object"
+      ],
+      "job": "the viewer notices the drawing became an object because one part keeps size and place through the cut",
+      "fails": "When the parts differ in shape across the cut, or the carrier is moving: a plain hard cut, or 2D exitKeys, does better.",
+      "code": "engine/src/engine/shots.ts matchShot | engine/src/engine/handoff.ts Handoff | engine/src/engine/handoff.ts measureHandoff | engine/src/engine/handoff.ts shotSpot",
+      "composes": [
+        "a part marked in a 2D kit's drawing",
+        "a region boxed on a screen or photo",
+        "another kit's 3D set or a .glb model",
+        "a cut-out object at rest"
+      ],
+      "covers": [
+        "hand-off"
+      ],
+      "carry": [
+        "the flat die's lit core hard-cuts to a lit 3D die whose glowing core stands on the same spot at the same size",
+        "matchShot"
+      ],
+      "look": "Flat drawing with one boxed region held about 0.2 s, hard cut to the 3D object, the matched part on the same point of the frame at the same width."
+    },
+    {
+      "part": "lit-set",
+      "move": "hold",
+      "takes": [
+        "object",
+        "drawn"
+      ],
+      "job": "the viewer notices the thing is solid because one key light lays a soft shadow under it",
+      "fails": "When the subject is a real photo, screen or footage with its own light: a built stand-in reads fake; hold the real picture.",
+      "code": "engine/src/engine/stage.ts Stage | engine/src/engine/stage.ts World | HF.world",
+      "composes": [
+        "a .glb model of the real object",
+        "simple built slabs and boxes",
+        "a cut-out under the film's one light",
+        "a camera move from any 3D kit"
+      ],
+      "covers": [
+        "lit set",
+        "3D stage"
+      ],
+      "carry": [
+        "a lit 3D die"
+      ],
+      "look": "One object on a dark set, studio key from above-left, soft contact shadow, low camera three-quarter on its front edge."
+    },
+    {
+      "part": "glow-part",
+      "move": "hold",
+      "takes": [
+        "object",
+        "drawn"
+      ],
+      "job": "the viewer notices which part matters because it alone shines from inside, blooming past the lit surfaces",
+      "fails": "When several parts matter equally or the whole thing is the point: a lit object without an emitter, or labels, reads clearer.",
+      "code": "engine/src/engine/util.ts hexToLinear | engine/src/engine/palette.ts LIN",
+      "composes": [
+        "a part of a lit set",
+        "the carrier of a match cut",
+        "a .glb model's own part",
+        "a camera pulling back from it"
+      ],
+      "covers": [
+        "lit set"
+      ],
+      "carry": [
+        "glowing core",
+        "the flat die's lit core"
+      ],
+      "look": "One small block on top of the object's centre, brighter than everything, a halo spilling onto the set behind it."
+    },
+    {
+      "part": "pull-back-orbit",
+      "move": "reveal",
+      "takes": [
+        "object",
+        "drawn"
+      ],
+      "job": "the viewer notices the part sits in a whole because the camera eases back and round",
+      "fails": "When the whole is already known or the line stays on the detail: hold the close shot, or cut straight to the wide.",
+      "code": "engine/src/engine/shots.ts Shots | engine/src/engine/shots.ts Shot | engine/src/engine/motion.ts DUR | HF.pullBack",
+      "composes": [
+        "a matched cut-in on a detail",
+        "a lit set or a .glb model",
+        "a spoken word that starts it",
+        "labels landing once it locks"
+      ],
+      "covers": [
+        "3D stage"
+      ],
+      "carry": [
+        "then the camera pulls back and round to the whole chip"
+      ],
+      "look": "Held close front view for about half a second after the cut, then one eased move back and up to a high three-quarter view, locked."
+    }
+  ],
+  "not_parts": []
+}

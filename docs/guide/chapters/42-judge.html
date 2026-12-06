@@ -1,0 +1,84 @@
+<section class="unit chapter" id="judge" data-num="16" data-part="D" data-title="Judging your own reel" data-sub="A muted retell, a fresh session, and a fix list that can be acted on">
+<header class="ch-head">
+  <span class="num">Chapter 16</span>
+  <h1>Judging your own reel</h1>
+  <p class="lede">You cannot judge a reel you just made. You know what every frame means, so you see it there whether it is there or not. What helps is distance, borrowed from someone (or some session) that has never seen it.</p>
+</header>
+
+<h2>Three rules for any judge</h2>
+<div class="grid3">
+  <div class="tile"><span class="label">Fresh</span><p style="margin:0">Whoever judges did not make it and has not read the script. With Claude, use a new session, never the one that built the film.</p></div>
+  <div class="tile"><span class="label">Against a reference</span><p style="margin:0">Ask "Is it good?" and you get a yes. Ask "Is it as good as this reference, frame for frame?" and you get a real answer.</p></div>
+  <div class="tile"><span class="label">In seconds</span><p style="margin:0">Every note names the second it happens at, so the fix can be made from the note alone.</p></div>
+</div>
+
+<h2>The muted retell</h2>
+<p>Before anyone scores anything, find someone who has not seen the script. Have them look at the contact sheet (two frames a second, chapter 14) or watch the reel with the sound off. Then they tell you the story and each step they saw happen. A step of the mechanism counts as shown only if their retelling has it.</p>
+<p>This one test catches more than any checklist. It finds the step you "showed" with a label, the turn nobody noticed and the payoff that only the voice delivered. Claude makes a good muted viewer if you give it only the pictures:</p>
+<div class="prompt">
+  <span class="label">A new session · the muted retell</span>
+<pre>Look at sheet.png: a short vertical video at two frames a second, read
+left to right, top to bottom. You have no script and no sound. Tell me
+the story it tells, then list each step of how-something-works you
+actually saw happen, with the frame it happens in. Say "not shown" for
+anything you would only know from narration. Do not guess the topic
+from general knowledge; describe only what is on the frames.</pre>
+</div>
+
+<h2>Stills before the film</h2>
+<p>The cheapest place to catch a weak reel is before it moves. Judge the stills from chapter 6 (one per line) the same way. Check that each step shows, that each still fills the frame and that the thread runs through all of them. A fix there takes minutes. The same fix in a finished film takes a render.</p>
+
+<div class="avoid">
+<h2>The judge</h2>
+<p>Then give a second fresh session the contact sheet, the hook strip, the fact table and your reference notes, and ask it to judge as a stranger first and an editor second.</p>
+<div class="prompt">
+  <span class="label">A new session · the judge</span>
+<pre>You judge short explainer reels against the best references. Files:
+sheet.png (2 frames a second), hook.png (frames at 0, 0.5, 1, 2, 3 s),
+facts.json (every fact the reel may use), references.md (study notes on
+the reels it must match), retell.md (what a muted viewer understood).
+First as someone scrolling: would you stop on frame 0? which image will
+you remember? what could you do or check afterwards, and is it on
+screen? would you send it, and to whom?
+Then as an editor: which seconds have nothing landing? which steps are
+said but never shown (see retell.md)? which cuts carry nothing across?
+is anything on screen (a number, name, label or claim) not in facts.json?
+Name the closest reference and say in one line how far this is from it.
+Score it 0-10, where 5 is a typical post on this subject and 10 is the
+best reference. Then one word: post, fix, or restart.
+Last, the five fixes that would raise it most, each naming every second
+it applies to. Never suggest adding a fact, number or name that is not
+in facts.json.</pre>
+</div>
+</div>
+
+<h3>Keep the judge honest</h3>
+<ul>
+  <li><b>Models flatter.</b> Ask for a level against a named reference and for one line that names the gap. That gets you past the polite "this is strong".</li>
+  <li><b>Order matters.</b> When you compare two versions, ask twice with the order swapped. Believe a preference only if it holds both times.</li>
+  <li><b>One fact problem holds the reel back,</b> whatever the score. Something on screen that no fact holds may simply be untrue.</li>
+</ul>
+
+<h2>The fix list</h2>
+<ul>
+  <li><b>A fix names every place its problem shows.</b> List every second, never only the first.</li>
+  <li><b>A fix never adds a fact.</b> "Add a statistic here" is how errors get into reels.</li>
+  <li><b>Make the top five fixes, render, and judge again</b> in a new session. Stop after a second round. A third rarely beats the second, and endless polishing keeps reels from ever shipping. If it is still below your reference after two rounds, it needs a better concept. More fixes will not get it there.</li>
+  <li><b>Look for the pattern.</b> The same note on three reels points to a problem with your method (the panel, the hooks, a look you overuse). Fix the method.</li>
+</ul>
+
+<div class="ending">
+<div class="limits">
+  <span class="label">Where it breaks by hand</span>
+  <ul>
+    <li><b>Judging your own work.</b> Even with every rule above, you choose the references, read the notes and decide which fixes "really matter". Your bias gets back in at every step.</li>
+    <li><b>Fresh sessions are work.</b> The muted retell, the judge and the second round each need a new session. You have to feed each one the right files, then read and act on what it says.</li>
+    <li><b>Posting below the bar is tempting.</b> After hours on a reel, "good enough" wins. Weak reels go out unless you have a rule that nobody can override in the moment.</li>
+  </ul>
+</div>
+<div class="cf">
+  <span class="label">How Content Factory handles this</span>
+  <p>Nothing that made the reel judges it. The director checks the key stills before the film is built; then a fresh judge that never saw the script, given only what you asked for, checks the finished reel with its sound and places it among films a person has already rated. A muted viewer retells what it saw, so the fixes start from what the pictures carry. The judge allows one round of fixes, and another each time you send the film back. A reel still under its bar, or with anything on screen that no fact backs, is held with the judge's notes and never posts.</p>
+</div>
+</div>
+</section>

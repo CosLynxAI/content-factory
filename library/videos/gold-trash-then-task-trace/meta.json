@@ -1,0 +1,28 @@
+{
+  "title": "Lines collapse to one icon-tagged key word that pivots into the next (kinetic type, line icons, UI trace)",
+  "source": "x",
+  "url": "https://x.com/hyojun_at/status/2069497198879048131",
+  "author": "jun (@hyojun_at)",
+  "model": "unknown",
+  "engine": "unknown",
+  "formats": [
+    "reel"
+  ],
+  "tags": [
+    "kinetic-type",
+    "inline-icons",
+    "ui-demo",
+    "music-only",
+    "launch-film",
+    "word-pivot"
+  ],
+  "score": 5,
+  "role": "bar",
+  "why": "A music-only launch film. Rival AI app icons are typed into a search bar and dropped in a bin, the new browser opens out of the dock, and one errand is traced step by step in drawn UI. Then the claims arrive as sans lines with line icons that collapse to one key word before pivoting. Pops, clicks and swooshes give way to an 808 grid cut by short low-end gaps.",
+  "video": "video.mp4",
+  "sha256": "e34f0f8c3940660d4d02cba8187d55935d7f5f07e0e6ac97e9549c64c63b8ffa",
+  "study": {
+    "by": "cli",
+    "heard": true
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "title": "Capture app toured state by state (cursor lead, blur-carried pushes, per-word captions, pixel dissolves)",
+  "source": "x",
+  "url": "https://x.com/dudufolio/status/2092337179607572694",
+  "author": "dudu (@dudufolio)",
+  "model": "unknown",
+  "engine": "unknown",
+  "formats": [
+    "reel"
+  ],
+  "tags": [
+    "ui-capture",
+    "cursor-demo",
+    "kinetic-captions",
+    "blur-transitions",
+    "pixel-dissolve",
+    "product-launch"
+  ],
+  "score": 5,
+  "role": "look",
+  "why": "A capture app's whole flow plays as one unbroken camera ride: a cursor triggers each rebuilt UI state on a blurred wallpaper or white page, and pushes, pulls and whips carry the motion blur across every join. Small per-word captions colour one word blue. Pops, ticks, swishes and sub booms mark each state change, and the beat's low end drops out about every 7.4 s at section turns.",
+  "video": "video.mp4",
+  "sha256": "750833b0968cab333cdf7cc38a99123d21aaab0af3bc5431e14e6f1d201c1158",
+  "study": {
+    "by": "cli",
+    "heard": true
+  }
+}

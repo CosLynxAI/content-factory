@@ -1,0 +1,39 @@
+{
+ "source": "tower-night.jpg",
+ "width": 1080,
+ "height": 1350,
+ "cut": {
+  "how": "BiRefNet-lite (MIT; onnx-community/BiRefNet_lite-ONNX)",
+  "within": [
+   700,
+   0,
+   300,
+   1060
+  ],
+  "area": 0.04,
+  "box": [
+   758,
+   10,
+   172,
+   1025
+  ],
+  "centre": [
+   844,
+   651
+  ],
+  "touches": [],
+  "parts": 1,
+  "main": 1
+ },
+ "plate": {
+  "how": "push-pull fill",
+  "hole": 0.056
+ },
+ "depth": {
+  "how": "Depth-Anything-V2-small (Apache-2.0; onnx-community/depth-anything-v2-small)",
+  "near": "white",
+  "subject": 0.382,
+  "background": 0.128,
+  "std": 0.202
+ }
+}

@@ -1,0 +1,27 @@
+{
+  "title": "Proof slot over a facecam card (blueprint icon build, real UI captures, face cut-ins, serif accents)",
+  "source": "instagram",
+  "url": "https://www.instagram.com/p/DeAne_MjMoi/",
+  "author": "Austin Marchese (@austin.marchese)",
+  "model": "unknown",
+  "engine": "unknown",
+  "formats": [
+    "reel"
+  ],
+  "tags": [
+    "talking-head-layout",
+    "ui-capture-proof",
+    "kinetic-captions",
+    "serif-accent-type",
+    "blueprint-draw-on"
+  ],
+  "score": 5,
+  "role": "look",
+  "why": "A cream grid page holds a pinned two-face title, a proof slot and the speaker's webcam card. The slot moves from a blueprint icon drawn live to real app and file captures, a 3D render and a typed command, while captions run word by word. Every question hard-cuts to the full-frame face. The voice leads; sparse quiet pops, one whoosh and real mouse clicks sit under it.",
+  "video": "video.mp4",
+  "sha256": "fa042984c1cc50ad03b2dad1fbebb3dfbbd6d878ab576e7aa94dc8cfee6550a2",
+  "study": {
+    "by": "cli",
+    "heard": true
+  }
+}

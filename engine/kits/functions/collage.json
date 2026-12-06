@@ -1,0 +1,213 @@
+{
+  "kit": "collage",
+  "cards": [
+    "collage"
+  ],
+  "hash": "1d5vb0v",
+  "parts": [
+    {
+      "part": "paper",
+      "move": "reveal",
+      "takes": [
+        "photo",
+        "object",
+        "person",
+        "footage",
+        "page"
+      ],
+      "job": "the viewer notices the subject itself because it is cut from its photo and taped down by hand",
+      "fails": "When the subject's outline is vague or the cut is rough, it reads as clip art; hold the real photo full frame instead.",
+      "code": "engine/src/engine/graphics/props.ts printOf | engine/src/engine/graphics/props.ts cutout | engine/src/engine/graphics/props.ts print | engine/src/engine/graphics/props.ts lay | engine/src/engine/graphics/props.ts tape | engine/src/engine/graphics/props.ts piece | engine/src/engine/graphics/props.ts boil",
+      "composes": [
+        "the beat's own photos and cut-outs",
+        "a clip printed frame by frame",
+        "any kit drawn on a torn sheet (chart, map)",
+        "a piece riding a tracked point",
+        "cut letters or typed tiles over it"
+      ],
+      "covers": [
+        "paper collage"
+      ],
+      "carry": [
+        "media/tower-night.cut.png",
+        "media/tower-day.jpg",
+        "lattice tower in cut paper",
+        "the tower cut out of its night photo, printed in black and white and taped",
+        "torn bands of card taped down",
+        "slate table",
+        "the day photo of the tower torn and taped at its foot"
+      ],
+      "look": "Cut-out stands big mid-frame on three torn bands of card running to the foot, taped at top and foot, one strip still pressing; small photos print as coarse halftone."
+    },
+    {
+      "part": "cutletters",
+      "move": "strike",
+      "takes": [
+        "type"
+      ],
+      "job": "the viewer notices the slam word because its letters, cut from card, land one after another",
+      "fails": "Over a long phrase it reads as ransom-note noise and the word lands late; set it plain and cut on the word.",
+      "code": "engine/src/engine/graphics/props.ts cutType | engine/src/engine/graphics/props.ts cutWidth",
+      "composes": [
+        "a headline over any kit's frame",
+        "a cut-out print",
+        "footage under it via --alpha",
+        "a figure or a name"
+      ],
+      "covers": [
+        "cut letters"
+      ],
+      "carry": [
+        "LATTICE",
+        "LATTICE lands in capitals cut from mustard card",
+        "mustard card"
+      ],
+      "look": "One or two words in capitals across the top, broken over two lines rather than cropped, landing letter by letter on the word, drawn last over everything."
+    },
+    {
+      "part": "tiles",
+      "move": "reveal",
+      "takes": [
+        "type"
+      ],
+      "job": "the viewer notices the figure or the name because each character is typed onto a tile as said",
+      "fails": "On a long line the tiles crowd and tumble past reading; past three words, a plain caption or hold reads faster.",
+      "code": "engine/src/engine/graphics/props.ts tiles | engine/src/engine/graphics/props.ts tilesWidth",
+      "composes": [
+        "a date over a print",
+        "a label over a second picture",
+        "a figure on a chart sheet",
+        "a photo or clip from another kit"
+      ],
+      "covers": [
+        "typed tiles"
+      ],
+      "carry": [
+        "1958",
+        "X BRACES",
+        "X braces",
+        "1958 typed on tiles at its top",
+        "X BRACES typed above it on white tiles",
+        "its last letters still tumbling"
+      ],
+      "look": "A short typewriter line, each character on its own tile, set over the picture's top corner or centred above the second picture; the last letters tumble off."
+    },
+    {
+      "part": "paint",
+      "move": "strike",
+      "takes": [
+        "drawn",
+        "type",
+        "photo"
+      ],
+      "job": "the viewer notices which word lands because a paint stroke sweeps in under it as said",
+      "fails": "Used on every word it is wallpaper and muddies the picture; keep it for one landing, else a plain cut.",
+      "code": "engine/src/engine/graphics/props.ts brush",
+      "composes": [
+        "under cut letters",
+        "under typed tiles",
+        "behind a cut-out print",
+        "over footage via --alpha"
+      ],
+      "covers": [
+        "paint and string"
+      ],
+      "carry": [
+        "a daub of terracotta paint",
+        "terracotta paint",
+        "over a swash of paint"
+      ],
+      "look": "A wide diagonal daub brushed across the frame behind the hero in 0.4 s, ink drops flicked past it; a narrower swash under the label."
+    },
+    {
+      "part": "string",
+      "move": "carry",
+      "takes": [
+        "photo",
+        "object",
+        "page",
+        "post",
+        "screen",
+        "drawn"
+      ],
+      "job": "the viewer notices the cause leads to the effect because a pinned string is pulled taut between them",
+      "fails": "When the two pictures aren't truly cause and effect it reads as conspiracy decoration; cut straight from one to the other.",
+      "code": "engine/src/engine/graphics/props.ts strand | engine/src/engine/graphics/props.ts loop",
+      "composes": [
+        "two prints or cut-outs",
+        "a chart sheet and a photo",
+        "a loop of string ringing a cut-out",
+        "a board camera travel"
+      ],
+      "covers": [
+        "paint and string"
+      ],
+      "carry": [
+        "a red string pinned to its foot",
+        "red string",
+        "media/tower-lattice.jpg",
+        "a torn print of the lattice's legs"
+      ],
+      "look": "Pinned on the hero's own ink low down, pulled taut with a sag down to the top of the second picture, which a loop of string rings."
+    },
+    {
+      "part": "seam",
+      "move": "transform",
+      "takes": [
+        "footage",
+        "person",
+        "screen",
+        "post",
+        "page",
+        "photo",
+        "object",
+        "drawn",
+        "type"
+      ],
+      "job": "the viewer notices the story turning a page because the beat before is torn, ripped or peeled away",
+      "fails": "On every cut, or between beats with no paper in them, it reads as a transition preset; a hard cut does better.",
+      "code": "engine/src/engine/seams.ts peel | engine/src/engine/seams.ts seamInto",
+      "composes": [
+        "any beat before",
+        "footage",
+        "a screen capture",
+        "a brand logo as cover"
+      ],
+      "covers": [
+        "seam"
+      ],
+      "carry": [],
+      "look": "The previous beat torn away, ripped in two or peeled from a corner over 0.6-1.2 s straddling the cut, revealing this beat underneath."
+    },
+    {
+      "part": "stations",
+      "move": "carry",
+      "takes": [
+        "photo",
+        "object",
+        "page",
+        "post",
+        "screen",
+        "drawn",
+        "type"
+      ],
+      "job": "the viewer notices the second thing follows from the first because the camera travels down to it",
+      "fails": "With one thing to show, or no link between the two, the travel is dead time; cut straight to the second.",
+      "code": "engine/src/engine/graphics/board.ts Board",
+      "composes": [
+        "any pieces at two stations",
+        "a string between stations",
+        "charts or maps on torn sheets",
+        "a cut-out at each stop"
+      ],
+      "covers": [
+        "board stations"
+      ],
+      "carry": [
+        "the camera travelling along it to a torn print of the lattice's legs pinned where it ends"
+      ],
+      "look": "Two stations stacked down one tall sheet, each a full frame; the camera creeps at rest, then travels 0.9 s down to the second, slightly closer and tilted."
+    }
+  ],
+  "not_parts": []
+}

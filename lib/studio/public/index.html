@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>Studio</title>
+<link rel="icon" href="/icon.svg">
+<link rel="preload" href="/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/tokens.css">
+<link rel="stylesheet" href="/app.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="shell">
+  <aside class="side" aria-label="The studio">
+    <div class="side-top">
+      <a class="brand" href="#/" aria-label="Studio home"><span class="mark" aria-hidden="true"></span><span class="brand-text"><span class="brand-name" id="brand-name">Factory</span><span class="brand-tag">Studio</span></span></a>
+      <button id="theme" class="icon-btn" type="button" data-theme="system" aria-label="Theme: as the system" data-tip="Theme: as the system">
+        <svg class="t-system" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><circle cx="8" cy="8" r="5.5"/><path d="M8 2.5v11" /><path d="M8 2.5a5.5 5.5 0 0 1 0 11z" fill="currentColor"/></svg>
+        <svg class="t-light" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><circle cx="8" cy="8" r="2.8"/><path d="M8 1.5v1.6M8 12.9v1.6M1.5 8h1.6M12.9 8h1.6M3.4 3.4l1.1 1.1M11.5 11.5l1.1 1.1M3.4 12.6l1.1-1.1M11.5 4.5l1.1-1.1"/></svg>
+        <svg class="t-dark" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round" aria-hidden="true"><path d="M13.2 9.6A5.6 5.6 0 0 1 6.4 2.8a5.6 5.6 0 1 0 6.8 6.8z"/></svg>
+      </button>
+    </div>
+    <div id="status" class="status" role="status" aria-live="polite"><span class="pulse" aria-hidden="true"></span><span class="status-text">Connecting</span></div>
+    <a id="doctor" class="badge b-plain doctor-chip" href="#/machine" hidden></a>
+    <div class="side-actions">
+      <button id="new" class="btn primary" type="button" aria-keyshortcuts="N"><span class="plus" aria-hidden="true">+</span>New reel<kbd aria-hidden="true">N</kbd></button>
+      <button id="stop" class="btn danger" type="button">Stop</button>
+    </div>
+    <nav class="nav" aria-label="Pages">
+      <a class="nav-link" id="nav-home" href="#/" aria-keyshortcuts="G H"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round" aria-hidden="true"><path d="M2.5 7 8 2.5 13.5 7v6.5h-3.5V10h-4v3.5H2.5z"/></svg>Home</a>
+      <a class="nav-link" id="nav-channel" href="#/channel" aria-keyshortcuts="G C"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><circle cx="8" cy="8" r="1.6"/><path d="M5.2 10.8a4 4 0 0 1 0-5.6M10.8 5.2a4 4 0 0 1 0 5.6M3.1 12.9a7 7 0 0 1 0-9.8M12.9 3.1a7 7 0 0 1 0 9.8"/></svg>Channel</a>
+      <a class="nav-link" id="nav-taste" href="#/taste" aria-keyshortcuts="G T"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round" aria-hidden="true"><path d="M8 1.8 9.6 6.4 14.2 8 9.6 9.6 8 14.2 6.4 9.6 1.8 8 6.4 6.4z"/></svg>Taste</a>
+      <a class="nav-link" id="nav-library" href="#/library" aria-keyshortcuts="G L"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="2.5" width="3" height="11" rx=".6"/><rect x="6.5" y="2.5" width="3" height="11" rx=".6"/><path d="m11 3.4 2.6-.7 1.8 10.4-2.6.6z"/></svg>Library</a>
+      <a class="nav-link" id="nav-machine" href="#/machine" aria-keyshortcuts="G M"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="3" width="12" height="8" rx="1.5"/><path d="M5.5 14h5M8 11v3" stroke-linecap="round"/></svg>Machine</a>
+      <a class="nav-link" id="nav-help" href="https://discord.gg/BKtA9Cc8B4" target="_blank" rel="noopener" title="The Discord community and chat support (or email support@coslynx.com)"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2.5 3.5h11v7h-6l-3 2.5v-2.5h-2z"/></svg>Help</a>
+    </nav>
+    <div class="side-foot">
+      <p class="side-label" id="mode-label">How much it asks you</p>
+      <div class="seg" id="mode" role="radiogroup" aria-labelledby="mode-label">
+        <button type="button" role="radio" data-mode="copilot" aria-checked="true" title="Waits 20 minutes for you at the concepts, the treatment and the style board, then goes on with the system's pick; holds the post an hour for your approval">Co-pilot</button>
+        <button type="button" role="radio" data-mode="director" aria-checked="false" tabindex="-1" title="Waits at every checkpoint until you choose">Director</button>
+        <button type="button" role="radio" data-mode="autopilot" aria-checked="false" tabindex="-1" title="Never waits: the run goes on with its own picks">Autopilot</button>
+      </div>
+      <p class="mode-line" id="mode-line">Asks at the key moments. If you are away 20 minutes, it decides and carries on; a finished reel waits for your OK.</p>
+      <button id="keys" class="keys-link" type="button" aria-keyshortcuts="Shift+?">Keyboard shortcuts <kbd aria-hidden="true">?</kbd></button>
+    </div>
+  </aside>
+  <main id="main" tabindex="-1"></main>
+</div>
+<div class="toasts" id="toasts" aria-live="polite"></div>
+<dialog id="dialog" class="dialog" aria-labelledby="dialog-title"></dialog>
+<script src="/app.js"></script>
+<script type="module" src="/mesh.js"></script>
+</body>
+</html>

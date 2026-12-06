@@ -1,0 +1,9 @@
+{
+  "id": "demo-track",
+  "title": "Demo Track",
+  "artist": "Library",
+  "mood": "educational",
+  "start": 12.5,
+  "bpm": 120,
+  "dropAt": 25.2
+}

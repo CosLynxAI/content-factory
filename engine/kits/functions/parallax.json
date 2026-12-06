@@ -1,0 +1,84 @@
+{
+  "kit": "parallax",
+  "cards": [
+    "parallax"
+  ],
+  "hash": "jxe0ly",
+  "parts": [
+    {
+      "part": "depth-parallax",
+      "move": "push",
+      "takes": [
+        "photo"
+      ],
+      "job": "the viewer notices a still photo has depth because its near and far planes slide at different speeds",
+      "fails": "A photo with no clear near and far, or one under 3 s: bands tear or never separate; hold it on a slow push.",
+      "code": "engine/src/engine/graphics/parallax.ts parallaxLayers | engine/src/engine/graphics/parallax.ts ParallaxShot | engine/src/engine/graphics/parallax.ts parallaxKeys | engine/src/engine/graphics/cam2d.ts Cam2D | HF.depth",
+      "composes": [
+        "a lifted photo's depth map and cut-out",
+        "the cut-out subject's own travel and bob",
+        "any kit's layer slotted between bands at its depth",
+        "lensLayers' spread and blur over the bands",
+        "a seam (move, pull) carrying the whole stack"
+      ],
+      "covers": [
+        "depth parallax"
+      ],
+      "carry": [
+        "the snowfield in front",
+        "the train on its line in the middle",
+        "the mountains far off",
+        "the near snow soft",
+        "the mountains hazed",
+        "the train bobbing on its rails"
+      ],
+      "look": "Camera starts high, eases down, then trucks right after the subject while pushing in; near band soft and fastest, far band hazed and slowest; one grade over all."
+    },
+    {
+      "part": "word-in-depth",
+      "move": "carry",
+      "takes": [
+        "photo",
+        "type"
+      ],
+      "job": "the viewer notices words sit inside the photo because they slide at their plane's speed, behind the subject",
+      "fails": "Words needing to be read fast, or a cut-out with ragged edges: half-hidden words stall; set them over the photo instead.",
+      "code": "engine/src/engine/graphics/cam2d.ts Cam2D | engine/src/engine/graphics/parallax.ts parallaxLayers | engine/src/engine/graphics/parallax.ts ParallaxShot | HF.depth",
+      "composes": [
+        "any kit's word or sticker as a layer",
+        "a lifted photo's bands and cut-out",
+        "the beat's own key word"
+      ],
+      "covers": [
+        "depth parallax"
+      ],
+      "carry": [
+        "the key words over the sky"
+      ],
+      "look": "Not played in the demo: a word layer at a depth between the far and subject bands, partly covered by the cut-out, moving with the camera."
+    },
+    {
+      "part": "type-tag",
+      "move": "strike",
+      "takes": [
+        "type"
+      ],
+      "job": "the viewer notices a named idea because a small sticker pops on as its word is said",
+      "fails": "A tag over a busy picture, or holding a sentence, reads as clutter; let the caption carry the word.",
+      "code": "engine/src/engine/graphics/statement.ts typeTag | engine/src/engine/type.ts layout",
+      "composes": [
+        "any picture: photo, footage, screen, page",
+        "a parallax band's depth, beside the subject",
+        "a spoken word's time"
+      ],
+      "covers": [
+        "type tag"
+      ],
+      "carry": [
+        "a sticker naming the trick"
+      ],
+      "look": "A small pill sticker, fixed left edge right of centre, mid-frame, shrinking to end inside the safe area; on about 1.6 s in, after the key words."
+    }
+  ],
+  "not_parts": []
+}

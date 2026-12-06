@@ -1,0 +1,25 @@
+{
+  "title": "Make your offer obvious (one real artefact per claim)",
+  "source": "instagram",
+  "url": "https://www.instagram.com/p/DbXMfkLFRnS/",
+  "author": "Money Mind (@moneymindnews)",
+  "model": "unknown",
+  "engine": "unknown",
+  "formats": [
+    "reel"
+  ],
+  "tags": [
+    "explainer",
+    "evidence",
+    "product-ui",
+    "footage"
+  ],
+  "score": 5,
+  "role": "bar",
+  "why": "Each claim holds one real artefact (phone footage of a water table, a real checkout screen, a cited article) with a pointer on the detail within 0.4 s; it cuts only when the example changes and ends on the opening image.",
+  "video": "video.mp4",
+  "study": {
+    "by": "old",
+    "heard": true
+  }
+}

@@ -1,0 +1,155 @@
+{
+  "kit": "agent",
+  "cards": [
+    "agent-freeze",
+    "agent-run"
+  ],
+  "hash": "1ymejku",
+  "parts": [
+    {
+      "part": "run-replay",
+      "move": "reveal",
+      "takes": [
+        "screen",
+        "footage",
+        "object"
+      ],
+      "job": "the viewer notices each step's real seconds because its timer counts true time while the film runs faster",
+      "fails": "When the source gives no real step times or the run is one call; a plain hold on the screen recording reads truer.",
+      "code": "engine/src/engine/graphics/agent.ts agentRun | kit agent-run --alpha",
+      "composes": [
+        "a laptop's screen",
+        "an appScreen's body",
+        "a real monitor tracked in footage (HF.plane)",
+        "the agent's own app capture behind it",
+        "a Board station"
+      ],
+      "covers": [
+        "agent run"
+      ],
+      "carry": [
+        "An agent's run in a glass window over its app's blurred capture",
+        "the prompt's bubble, its plan",
+        "each tool call a row whose timer counts its real seconds while the film runs three times faster",
+        "a source chip row popping in",
+        "the trace of every call under the captions",
+        "the answer streaming in bursts",
+        "media/relay-app.png"
+      ],
+      "look": "Glass window across the safe width over the blurred app capture; prompt bubble, plan, tool rows with timers and logs, source chips, answer; call trace under captions."
+    },
+    {
+      "part": "true-clock",
+      "move": "carry",
+      "takes": [
+        "screen",
+        "footage",
+        "type",
+        "drawn"
+      ],
+      "job": "the viewer notices a cut land on a tool call because both run on the agent's real clock",
+      "fails": "When nothing else in the beat needs timing to the run; cutting on the narration's own words (HF.at) is plainer.",
+      "code": "engine/src/engine/graphics/agent.ts agentRunTimes",
+      "composes": [
+        "an HF.cue on a call's start",
+        "a cut to real footage of the result",
+        "another kit's entry",
+        "a counter reading real seconds"
+      ],
+      "covers": [
+        "agentRunTimes",
+        "agentClock"
+      ],
+      "carry": [
+        "while the film runs three times faster"
+      ],
+      "look": "Draws nothing itself: start and end of each call on the film's clock, and real seconds read at any frame."
+    },
+    {
+      "part": "step-freeze",
+      "move": "hold",
+      "takes": [
+        "screen",
+        "footage"
+      ],
+      "job": "the viewer notices the decisive step because the picture stops dead on its word, then catches up",
+      "fails": "When nothing moves under it, or used twice a beat, it reads as a stall; a plain hold on the step reads cleaner.",
+      "code": "engine/src/engine/motion.ts freezeTime",
+      "composes": [
+        "a footage clip's time",
+        "a scrolling screen",
+        "a camera's keys",
+        "any kit's t",
+        "a shutter cue"
+      ],
+      "covers": [
+        "time freeze",
+        "rampTime"
+      ],
+      "carry": [
+        "frozen on the word that names its step",
+        "the clock PAUSED",
+        "then the run catching up and finishing",
+        "\"word\":\"production\"",
+        "\"hold\":1.5"
+      ],
+      "look": "Whole run stops for the hold, the clock badge reading PAUSED, then thaws faster than real time back onto the film's time."
+    },
+    {
+      "part": "drain-point",
+      "move": "reveal",
+      "takes": [
+        "screen",
+        "page",
+        "footage",
+        "photo"
+      ],
+      "job": "the viewer notices one line among many because the rest drains and an arrow labels it",
+      "fails": "When the region is most of the frame or nothing contradicts expectation; HF.callout's box on the capture or a plain cut in reads plainer.",
+      "code": "engine/src/engine/graphics/source.ts scrim | engine/src/engine/graphics/source.ts arrow | engine/src/engine/graphics/source.ts label",
+      "composes": [
+        "one row of an agent run",
+        "a region of a real capture",
+        "a line of a page",
+        "a frozen frame of footage"
+      ],
+      "covers": [
+        "drain"
+      ],
+      "carry": [
+        "the rest drained, the running step ringed and pointed at with what it really ran against typed by the arrow",
+        "\"label\":\"prod, not staging\"",
+        "\"step\":1"
+      ],
+      "look": "Everything but one row dimmed, bracket corners on the row, a short shutter flash, a curved arrow from below right, label typed at its tail."
+    },
+    {
+      "part": "proof-page",
+      "move": "strike",
+      "takes": [
+        "screen",
+        "page",
+        "type"
+      ],
+      "job": "the viewer notices the claim is true because the call's own output line lands large and marked",
+      "fails": "When the log line does not literally state the claim or runs long; HF.rack on the real log, or a plain hold, reads truer.",
+      "code": "engine/src/engine/graphics/agent.ts agentProof",
+      "composes": [
+        "any terminal or tool log",
+        "a citation in an answer",
+        "a captured page's own line",
+        "a run drained under it"
+      ],
+      "covers": [
+        "agentProof"
+      ],
+      "carry": [
+        "the disk call's own output lands on a bone page at full contrast",
+        "its result line in mono at 60 px and up, highlighted",
+        "\"proof\":{\"word\":\"full\",\"step\":1,\"cite\":\"[1]\"}"
+      ],
+      "look": "Run dims beneath; a 1000 px page centred above the captions: citation and call title, the command, the proving line highlighted, held to the end."
+    }
+  ],
+  "not_parts": []
+}

@@ -1,0 +1,36 @@
+{
+ "source": "bernina.jpg",
+ "width": 1215,
+ "height": 2160,
+ "cut": {
+  "how": "hand polygons",
+  "area": 0.046,
+  "box": [
+   0,
+   1310,
+   1215,
+   133
+  ],
+  "centre": [
+   641,
+   1382
+  ],
+  "touches": [
+   "left",
+   "right"
+  ],
+  "parts": 1,
+  "main": 1
+ },
+ "plate": {
+  "how": "push-pull fill",
+  "hole": 0.055
+ },
+ "depth": {
+  "how": "Depth-Anything-V2-small (Apache-2.0; onnx-community/depth-anything-v2-small)",
+  "near": "white",
+  "subject": 0.144,
+  "background": 0.205,
+  "std": 0.291
+ }
+}

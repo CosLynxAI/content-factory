@@ -1,0 +1,120 @@
+{
+  "kit": "objects",
+  "cards": [
+    "objects-line",
+    "objects"
+  ],
+  "hash": "1niu0o9",
+  "parts": [
+    {
+      "part": "phone-tap",
+      "move": "strike",
+      "takes": [
+        "drawn",
+        "screen"
+      ],
+      "job": "the viewer notices a choice made because a fingertip presses the screen's control on its word",
+      "fails": "Reads as clip-art once the subject's own phone or app capture exists; show the real screen recording with a marked click instead.",
+      "code": "engine/src/engine/graphics/objects.ts phone | engine/src/engine/graphics/objects.ts hand | engine/src/engine/graphics/objects.ts tapPress | engine/src/engine/graphics/objects.ts tapRing | engine/src/engine/util.ts keys | HF.at",
+      "composes": [
+        "a clip or the real app in its screen",
+        "a phone riding a hand in real footage",
+        "a tracked desk or wall",
+        "turned to cel",
+        "a lifted subject in front"
+      ],
+      "covers": [
+        "everyday objects"
+      ],
+      "carry": [
+        "the hand tapping Stop on the ringing phone",
+        "a phone shaking on the paper with its alarm lit",
+        "a hand in a sleeve reaching in to tap Stop, a tap ring where it lands",
+        "\"tapWord\":\"Stop\""
+      ],
+      "look": "phone upright top left in the upper half; the hand enters from the frame's foot at an angle, taps the lower screen button, withdraws before the next object acts."
+    },
+    {
+      "part": "object-acts",
+      "move": "transform",
+      "takes": [
+        "drawn"
+      ],
+      "job": "the viewer notices what a thing does because it switches state on the very word that names it",
+      "fails": "A row of small objects reads as a catalogue; one object filling the frame acting its word, or the real thing's photo, does better.",
+      "code": "engine/src/engine/graphics/objects.ts deskLamp | engine/src/engine/graphics/objects.ts earbudsCase | engine/src/engine/graphics/objects.ts mug | engine/src/engine/util.ts keys | engine/src/engine/motion.ts EASE | HF.at | kit objects --alpha",
+      "composes": [
+        "the brand's mark on a parcel's or bottle's label",
+        "thrown past the lens as the cut",
+        "its silhouette becoming a word",
+        "along a path",
+        "HF.labels naming its parts",
+        "a lifted subject in front"
+      ],
+      "covers": [
+        "everyday objects"
+      ],
+      "carry": [
+        "the desk lamp switching on with its cone and pool of light",
+        "the earbuds case opening with its light green",
+        "the steam rising off a mug of tea",
+        "\"lightWord\":\"lamp\"",
+        "\"openWord\":\"open\"",
+        "\"steamWord\":\"steam\"",
+        "bone paper"
+      ],
+      "look": "case under the phone, mug and lamp to its right on one desk line, all in the top 60% at a third of the width; lamp, then lid, then steam."
+    },
+    {
+      "part": "pen-line",
+      "move": "hold",
+      "takes": [
+        "drawn"
+      ],
+      "job": "the viewer notices how a thing is built because every solid is outlined and its shadow side ruled",
+      "fails": "Pen line turns a warm or human moment into a manual; where feeling, not construction, is the point, hold the filled illustration.",
+      "code": "engine/src/engine/graphics/grounds.ts Ground | engine/src/engine/graphics/objects.ts ObjectOpts | engine/src/engine/graphics/swatch.ts swatch | kit objects-line --alpha",
+      "composes": [
+        "any object of the module at look line",
+        "HF.draw strokes drawn on",
+        "HF.labels leaders on its outline",
+        "another kit's measured drawing",
+        "turned to cel"
+      ],
+      "covers": [
+        "grid ground"
+      ],
+      "carry": [
+        "technical pen on light graph paper",
+        "every solid knocked out and outlined, its shadow side hatched in ruled lines",
+        "\"look\":\"line\""
+      ],
+      "look": "the same four objects as the fill plate, outlined on a faint square grid; lower third bare grid."
+    },
+    {
+      "part": "earbud",
+      "move": "hold",
+      "takes": [
+        "drawn"
+      ],
+      "job": "the viewer notices the part that matters because the earbud's tip, vent and contact stand at true proportion",
+      "fails": "Small in a wide frame it reads as a speck; fill the frame with it, or cut to the real one's macro photo.",
+      "code": "engine/src/engine/graphics/objects.ts earbud | HF.labels | HF.arc",
+      "composes": [
+        "the case it rides out of",
+        "HF.labels naming its tip, vent and stem",
+        "a hand's pinch",
+        "thrown on a curve",
+        "pen line or fill"
+      ],
+      "covers": [
+        "earbud"
+      ],
+      "carry": [
+        "the earbuds case opening with its light green"
+      ],
+      "look": "drawn by neither plate; in the demo only as the pair seated in the open case's tray."
+    }
+  ],
+  "not_parts": []
+}

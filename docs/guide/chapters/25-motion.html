@@ -1,0 +1,108 @@
+<section class="unit chapter" id="motion" data-num="10" data-part="B" data-title="Motion and the cut" data-sub="Pace, transitions that carry, and every move in numbers">
+<header class="ch-head">
+  <span class="num">Chapter 10</span>
+  <h1>Motion and the cut</h1>
+  <p class="lede">Good frames still make a bad reel if they sit there. This chapter is about time. It covers how often something lands, how one picture hands over to the next, and how to write every move in numbers instead of adjectives.</p>
+</header>
+
+<h2>The pace</h2>
+<div class="grid3">
+  <div class="tile"><span class="label">Something lands</span><p style="margin:0"><b>About once a second.</b> It can be a word, a part moving, a push in or a number locking. It is rarely two seconds between them and never three.</p></div>
+  <div class="tile"><span class="label">The picture changes</span><p style="margin:0"><b>Every few seconds.</b> A new shot, scale, medium or look, around six to eight times in thirty seconds.</p></div>
+  <div class="tile"><span class="label">The rhythm</span><p style="margin:0"><b>Uneven.</b> Shot lengths vary the way attention does. An even metronome of cuts is one of the clearest marks of a generated video.</p></div>
+</div>
+<p>Count it in references you admire (chapter 15). Pause every second and note what just landed. You will find the numbers above. They never feel fast, because every change carries meaning.</p>
+
+<h2>Keep it moving</h2>
+<p>A reel that builds a thing and then sits on it, camera locked, reads as a slide deck with animated bullets, however good each frame is.</p>
+<ul>
+  <li>A build lands while the camera or the element is still travelling, and the next thing arrives as it settles.</li>
+  <li>The camera keeps creeping. A hold is the last fraction of a second of a beat, settling. It is never a locked frame for a whole line.</li>
+  <li>Lines in one medium become stations on one big sheet that the camera travels between, or states of one picture. Avoid a new still for each line.</li>
+  <li>Drawn animation feels hand-made when it changes drawings every second frame ("on twos", 15 drawings a second in a 30 fps film) while the camera moves smoothly.</li>
+</ul>
+
+<h2>Transitions that carry</h2>
+<p>Every cut after the first is a decision. Decide what kind of step it is and what carries the eye across it.</p>
+<table>
+  <tr><th style="width:38mm">The step</th><th>The transition to reach for</th></tr>
+  <tr><td>Same picture, next state</td><td>No cut. Use a camera move along the sheet, or the object changing in place (it fills, ticks, comes apart).</td></tr>
+  <tr><td>Inside the thing</td><td>A push or an iris into the detail, the next scale held in a lens that grows to fill the frame.</td></tr>
+  <tr><td>Back out</td><td>A pull back that mirrors the way in. Every way in has its way out.</td></tr>
+  <tr><td>Same object, new picture</td><td>A match in place: the photo becomes the drawing, the pins become bars, registered on the same spot.</td></tr>
+  <tr><td>The next example</td><td>A hard cut that carries something: the subject on the same spot, an element held across, the motion continuing in the same direction.</td></tr>
+  <tr><td>Cause to effect</td><td>Follow the carried object across. Pan or tilt with it into the next scene.</td></tr>
+  <tr><td>The turn</td><td>A hard cut on a beat of the music, the ground flipped from dark to light, the carried object held still.</td></tr>
+</table>
+<h3>Rules for the cut</h3>
+<ul>
+  <li><b>Most joins are hard cuts,</b> and they still carry something across. The strongest is a hard cut where the carried object sits on the same spot, at the same size, moving the same way on both sides. The eye never moves, so the viewer never feels the cut.</li>
+  <li><b>A transition is quick or it is a journey.</b> Quick is a few frames (5 to 14). A journey is a camera move of half a second to two seconds with something to read during it. A length in between reads as hesitation.</li>
+  <li><b>Never a crossfade,</b> and never a generic full-frame wipe between two unrelated beats. A wipe, iris, peel or whip works when it goes through or along the subject.</li>
+  <li><b>Ration the loud ones.</b> A crash zoom, a shake, a flash or a glitch on every line becomes the pattern. A glitch belongs to a story about a glitch.</li>
+</ul>
+
+<h2>Every move in numbers</h2>
+<p>"Make it pop" leaves the decision to your tools, and their defaults are what every other video looks like. Write moves as numbers. "Pop" becomes "scale 1.0 to 1.08 to 1.0 over 6 frames".</p>
+<figure class="fig">
+<svg viewBox="0 0 600 160" role="img" aria-label="Position over time for a linear move and an ease-out move">
+  <g stroke="#262626" stroke-width="1"><line x1="40" y1="20" x2="40" y2="130"/><line x1="40" y1="130" x2="280" y2="130"/><line x1="340" y1="20" x2="340" y2="130"/><line x1="340" y1="130" x2="580" y2="130"/></g>
+  <path d="M40 130 L280 20" fill="none" stroke="#737373" stroke-width="3"/>
+  <path d="M340 130 C378 20, 450 20, 580 20" fill="none" stroke="#C4B5FD" stroke-width="3"/>
+  <g font-family="Mono" font-size="9" fill="#A3A3A3">
+    <text x="40" y="148">LINEAR: STARTS AND STOPS DEAD</text>
+    <text x="340" y="148">EASE-OUT: ARRIVES FAST, SETTLES</text>
+    <text x="8" y="24">end</text><text x="8" y="130">start</text>
+  </g>
+</svg>
+</figure>
+<table>
+  <tr><th style="width:36mm">What</th><th>The number</th></tr>
+  <tr><td>Enter</td><td>An ease-out: out-expo <code>cubic-bezier(0.16, 1, 0.3, 1)</code> or out-quint <code>cubic-bezier(0.22, 1, 0.36, 1)</code></td></tr>
+  <tr><td>Move</td><td>An ease-in-out: in-out-quart <code>cubic-bezier(0.76, 0, 0.24, 1)</code></td></tr>
+  <tr><td>Exit</td><td>An ease-in, shorter than the entrance by about half: in-expo <code>cubic-bezier(0.7, 0, 0.84, 0)</code></td></tr>
+  <tr><td>Springs</td><td>From rest, damped enough to settle in one small overshoot</td></tr>
+  <tr><td>Durations</td><td>Small feedback 100-200 ms; moves 200-500 ms; a hero reveal 600-900 ms</td></tr>
+  <tr><td>Staggers</td><td>About 1 frame between letters; 60-120 ms between words; 40-80 ms between items in a list</td></tr>
+  <tr><td>Hierarchy</td><td>One hero move a shot; secondary moves smaller and a little later; ambient motion tiny and never stopping</td></tr>
+  <tr><td>Overshoot</td><td>Only on position and scale, never on colour or opacity</td></tr>
+</table>
+<p>Avoid the defaults that make a render look like a render. These are a fade-and-slide-up on every element, everything entering at once, type moving while it is read, and linear easing on anything that travels.</p>
+
+<h2>The edit, beat by beat</h2>
+<p>Each beat gets an edit as well as a composition. Write down the move, the word it lands on, and why. For example, a punch-in on the number as it is said, a whip into the map, a freeze on the word, or a hold for the read. Put it in the beat sheet's "on screen" column, with the word it lands on.</p>
+
+<h2>Review in strips</h2>
+<p>You cannot judge timing at full speed. Export a strip of frames around each important moment and read it like a comic:</p>
+<pre><span class="c"># 12 frames from 13.0 s, every 2nd frame, in one row</span>
+ffmpeg -ss 13.0 -i line-06.mp4 -vf "select='not(mod(n\,2))',scale=270:-1,tile=12x1" \
+  -frames:v 1 strip-06.png</pre>
+<p>Even spacing between the frames of a move reads as robotic. A sudden jump is a dead start or stop. Fix one thing at a time, in frames, for example "the anticipation holds 4 frames, make it 3".</p>
+
+<div class="prompt">
+  <span class="label">Paste into Claude Code · motion pass</span>
+<pre>Go through every line's composition and list, per second, what lands.
+Flag any second where nothing lands, any build that lands and then sits
+still for more than a second, any linear ease on a move, any element
+that fades and slides up by default, and any cut with nothing carried
+across it. Fix them using these eases: enter cubic-bezier(0.16,1,0.3,1),
+move cubic-bezier(0.76,0,0.24,1), exit cubic-bezier(0.7,0,0.84,0),
+exits about half as long as entrances. Then render a strip of 12 frames
+around each key word so I can check the timing.</pre>
+</div>
+
+<div class="ending">
+<div class="limits">
+  <span class="label">Where it breaks by hand</span>
+  <ul>
+    <li><b>You cannot see your own timing.</b> After the twentieth preview the pace feels right because you know what is coming. You stop noticing the dead seconds.</li>
+    <li><b>Every check is a render.</b> Each motion fix means a re-render and another look, and a reel needs dozens of them.</li>
+    <li><b>Carried cuts drift.</b> Each line built on its own puts the carried object a little off its mark at the cut, and the eye feels the jump even when you cannot name it.</li>
+  </ul>
+</div>
+<div class="cf">
+  <span class="label">How Content Factory handles this</span>
+  <p>It measures every film it renders. It looks for dead and empty seconds, builds that land and sit, a metronome cut, cuts that carry nothing, and carried objects that miss their mark. It also checks the pace and camera against reference films. What it finds goes back to the film agent at the top of its next pass, before any judge has to point it out.</p>
+</div>
+</div>
+</section>

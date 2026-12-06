@@ -1,0 +1,293 @@
+{
+  "kit": "light",
+  "cards": [
+    "light-neon",
+    "light-orb",
+    "light-rays",
+    "light-warp"
+  ],
+  "hash": "suvqn0",
+  "parts": [
+    {
+      "part": "warp-streaks",
+      "move": "push",
+      "takes": [
+        "drawn",
+        "type"
+      ],
+      "job": "the viewer notices the instant speed breaks because drifting points stretch into streaks on one spoken word",
+      "fails": "Reads as a screensaver when nothing in the line launches or accelerates; a hard cut to the next shot carries the change better.",
+      "code": "engine/src/engine/graphics/light.ts stars | engine/src/engine/lines.ts LineBatch | engine/src/engine/graphics/light.ts emitInto | kit light-warp --alpha",
+      "composes": [
+        "a seam between two beats (seams.ts burn)",
+        "a launch or release in the story",
+        "a night sky in footage",
+        "a map zooming to a place"
+      ],
+      "covers": [],
+      "carry": [
+        "Jump",
+        "a starfield cruising toward it jumps to light speed on its word",
+        "the stars stretched into streaks with white cores"
+      ],
+      "look": "Starfield from a vanishing point low-centre, title high above it; a slow cruise, then on the word the streaks lengthen over 0.8 s."
+    },
+    {
+      "part": "flare",
+      "move": "strike",
+      "takes": [
+        "footage",
+        "photo",
+        "object",
+        "drawn"
+      ],
+      "job": "the viewer notices a lamp or signal fire because a flare bursts from that point then decays",
+      "fails": "On a point that emits nothing, or with no hit to land on, it is lens garnish; hold on the real lamp instead.",
+      "code": "engine/src/engine/graphics/light.ts Flare",
+      "composes": [
+        "a tracked lamp in footage",
+        "a headlight or screen in a photo",
+        "a product's LED in an object shot",
+        "a beat's impact cue"
+      ],
+      "covers": [],
+      "carry": [
+        "a lens flare flashing at the vanishing point"
+      ],
+      "look": "Flare at the horizon's vanishing point, low-centre; idles faint, flashes on the word, decays over about a second."
+    },
+    {
+      "part": "godrays",
+      "move": "reveal",
+      "takes": [
+        "type",
+        "object",
+        "photo",
+        "footage",
+        "drawn"
+      ],
+      "job": "the viewer notices an outline's shape because shafts pour through its gaps from a source behind it",
+      "fails": "With no real source behind the shape the rays are decoration; a plain backlit hold or a cut reads better.",
+      "code": "engine/src/engine/graphics/light.ts GodRays | engine/src/engine/gl.ts Layer2D",
+      "composes": [
+        "a logo drawn black on a light layer",
+        "a window frame or blinds",
+        "a skyline in a footage frame",
+        "bars or a grille"
+      ],
+      "covers": [],
+      "carry": [
+        "LIGHT",
+        "falls where it is let in",
+        "shafts of its light (GodRays) broken by the key word standing in them"
+      ],
+      "look": "Source just behind a heavy, widely tracked title centred mid-frame, its line below; shafts radiate past the letters the whole beat."
+    },
+    {
+      "part": "lit-field",
+      "move": "hold",
+      "takes": [
+        "type",
+        "drawn",
+        "object"
+      ],
+      "job": "the viewer notices where the source sits because brightness falls away from it across everything in frame",
+      "fails": "A spill from a source the story never names is gradient filler; an unlit flat hold keeps the words readable.",
+      "code": "engine/src/engine/graphics/lightField.ts LightField | engine/src/engine/graphics/lightField.ts litRamp | engine/src/engine/graphics/grounds.ts Ground",
+      "composes": [
+        "a drawn lamp or window",
+        "a cut-out standing in the spill",
+        "type set where the source is",
+        "a product shot's key light"
+      ],
+      "covers": [],
+      "carry": [
+        "The lit gradient (LightField) from the top-right corner"
+      ],
+      "look": "Point source near the title at centre, ramp falling to dark at the edges; the word's tone read from the field behind its letters."
+    },
+    {
+      "part": "orb",
+      "move": "hold",
+      "takes": [
+        "drawn"
+      ],
+      "job": "the viewer notices something kept running because its core burns steadily while rings keep circling it",
+      "fails": "As a mascot for a thing that emits nothing it is the tell; hold on the real device's lit indicator or cut.",
+      "code": "engine/src/engine/graphics/light.ts Orb",
+      "composes": [
+        "a place on a map",
+        "a cel stage's sky",
+        "a node in a diagram",
+        "a device's status point"
+      ],
+      "covers": [],
+      "carry": [
+        "Always on",
+        "The light stays in",
+        "an orb with its rim burning white and three tilted orbit rings passing in front of and behind it, a bead on each"
+      ],
+      "look": "Orb upper-middle, about a third of the frame wide; title and line beneath in the lower third; rings turning throughout."
+    },
+    {
+      "part": "sweep",
+      "move": "strike",
+      "takes": [
+        "type",
+        "drawn",
+        "photo",
+        "screen"
+      ],
+      "job": "the viewer notices the stressed mark because a hot band crosses only its strokes on the spoken hit",
+      "fails": "A sweep on every line or off the voice's stress is chrome; a plain hold on the word reads cleaner.",
+      "code": "engine/src/engine/graphics/light.ts Sweep | engine/src/engine/gl.ts Layer2D",
+      "composes": [
+        "a brand's logo layer",
+        "any kit's type layer as its mask",
+        "a product drawing",
+        "a captured screen's layer"
+      ],
+      "covers": [],
+      "carry": [
+        "a light sweep crossing the line under it on its word",
+        "on its word a light sweep crosses the word"
+      ],
+      "look": "One band crossing the type layer once, about a second, starting on the word; over the title and the line beneath it."
+    },
+    {
+      "part": "sign-on",
+      "move": "reveal",
+      "takes": [
+        "type",
+        "drawn"
+      ],
+      "job": "the viewer notices the sign switch on because it stutters, then holds and spills onto the surface behind",
+      "fails": "On a subject that is no sign or lamp it is pastiche; a plain cut to the word on its hit does better.",
+      "code": "engine/src/engine/gl.ts Layer2D | engine/src/engine/gl.ts emissionOf | engine/src/engine/util.ts hash | engine/src/engine/util.ts frameIdx | engine/src/engine/type.ts F",
+      "composes": [
+        "a sign or venue in the story",
+        "night footage behind it",
+        "a word on its spoken hit",
+        "a photo of a real storefront"
+      ],
+      "covers": [],
+      "carry": [
+        "a neon word flickering on, its tube pale and its light in the glow pass",
+        "media/plaster-albedo.jpg",
+        "media/plaster-normal.jpg"
+      ],
+      "look": "One script word centred slightly above middle; dim until its word, flickering 0.5 s, then held lit to the end."
+    },
+    {
+      "part": "relit-surface",
+      "move": "hold",
+      "takes": [
+        "photo",
+        "object"
+      ],
+      "job": "the viewer notices the material's relief because a low raking source catches every bump and pit",
+      "fails": "Without its albedo and normal pair it falls back to a flat plane; a plain still of the real material holds better.",
+      "code": "engine/src/engine/graphics/grounds.ts Ground | engine/src/engine/media.ts loadImage",
+      "composes": [
+        "a scanned material set (albedo and normal)",
+        "a cut-out resting on it",
+        "a source moving across it"
+      ],
+      "covers": [],
+      "carry": [
+        "a real scanned plaster wall (albedo and normal) under a raking light",
+        "each cell turned and shifted so no tile repeats",
+        "media/plaster-albedo.jpg",
+        "media/plaster-normal.jpg"
+      ],
+      "look": "Full-frame wall, its source just above centre, the tint on it rising only once the word comes on."
+    },
+    {
+      "part": "mesh-drift",
+      "move": "hold",
+      "takes": [
+        "drawn"
+      ],
+      "job": "the viewer notices the frame is alive because a blended field drifts slowly beneath still words",
+      "fails": "As the whole idea it is the tell, and fast drift fights the words; a still frame or the real subject holds better.",
+      "code": "engine/src/engine/graphics/grounds.ts Ground | engine/src/engine/palette.ts light",
+      "composes": [
+        "the brand's palette roles",
+        "a title card's words",
+        "a drawn diagram over it"
+      ],
+      "covers": [],
+      "carry": [
+        "the channel's colours as a live mesh gradient mixed in oklab"
+      ],
+      "look": "Full-frame gradient drifting at a slow speed, everything else laid over it for the whole beat."
+    },
+    {
+      "part": "horizon-grid",
+      "move": "push",
+      "takes": [
+        "drawn"
+      ],
+      "job": "the viewer notices forward travel because a lit grid streams toward a bright horizon line",
+      "fails": "Synthwave pastiche unless the subject is travel or the future; a fine grid shimmers. A plain cut forward does better.",
+      "code": "engine/src/engine/graphics/grounds.ts Ground",
+      "composes": [
+        "a word set above the horizon",
+        "a launch or travel line",
+        "a route drawn on its floor"
+      ],
+      "covers": [],
+      "carry": [
+        "a glow floor and its lit perspective grid running at the horizon"
+      ],
+      "look": "Horizon at about 60% height, grid floor below it, dark sky above, title in the upper quarter."
+    },
+    {
+      "part": "lens-streak",
+      "move": "strike",
+      "takes": [
+        "type",
+        "drawn"
+      ],
+      "job": "the viewer notices the hit because a thin streak flashes across the word and dies within a second",
+      "fails": "Flashed on every word or with no source it reads as a filter; a plain cut on the hit lands harder.",
+      "code": "engine/src/engine/graphics/cel.ts lensStreak | engine/src/engine/graphics/cel.ts colorScript",
+      "composes": [
+        "a key word on its spoken hit",
+        "a cel frame's practical lamp",
+        "a logo's reveal"
+      ],
+      "covers": [],
+      "carry": [
+        "a lens streak flashes through it"
+      ],
+      "look": "Horizontal streak 980 px long across the title's upper half, on the word, gone in 0.7 s."
+    },
+    {
+      "part": "emit",
+      "move": "hold",
+      "takes": [
+        "screen",
+        "drawn",
+        "type",
+        "object"
+      ],
+      "job": "the viewer notices which thing is the source because only it burns hottest and bleeds a halo",
+      "fails": "Making everything emit flattens the frame to haze; keep one source a frame, else a plain unlit hold reads cleaner.",
+      "code": "engine/src/engine/graphics/light.ts emitInto | engine/src/engine/gl.ts Layer2D | engine/src/engine/gl.ts emissionOf",
+      "composes": [
+        "a screen in a capture",
+        "a drawn lamp or LED",
+        "any kit's layer made with emission",
+        "an anamorphic streak on the frame's sources"
+      ],
+      "covers": [],
+      "carry": [
+        "the glow pass's anamorphic streak through every light",
+        "a white-hot core, a saturated halo and its hue spilling on the wall"
+      ],
+      "look": "Every emitter in the frame passes through it; the horizon setting asks the strongest streak, the sign the faintest."
+    }
+  ],
+  "not_parts": []
+}

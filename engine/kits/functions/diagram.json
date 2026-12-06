@@ -1,0 +1,769 @@
+{
+  "kit": "diagram",
+  "cards": [
+    "hyperframes"
+  ],
+  "hash": "1ol9txf",
+  "parts": [
+    {
+      "part": "stroke-draw",
+      "move": "reveal",
+      "takes": [
+        "drawn",
+        "object"
+      ],
+      "job": "the viewer notices how the thing is built because its outline, parts and detail draw on in turn",
+      "fails": "On a simple shape the viewer already knows, drawing on just delays it: cut straight to the finished drawing.",
+      "code": "HF.draw | HF.fit",
+      "composes": [
+        "a drawn object in section",
+        "a route on a map",
+        "part names",
+        "flow dots",
+        "a slow push"
+      ],
+      "covers": [
+        "HF.draw"
+      ],
+      "carry": [
+        "an ear cup drawn in section",
+        "HF.draw('#hero .o, #hero .p, #hero .d', { at: 0.1, dur: 0.6, stagger: 0.035 })",
+        "box: [90, 350, 640, 840]"
+      ],
+      "look": "Outline strokes first, then inner parts, then detail, staggered over half a second; the drawing fitted into the upper-left box of the frame."
+    },
+    {
+      "part": "part-names",
+      "move": "reveal",
+      "takes": [
+        "drawn",
+        "object",
+        "photo",
+        "screen"
+      ],
+      "job": "the viewer notices what each part is called because a leader lands its name on that exact part",
+      "fails": "Past seven or eight names, or parts the line never mentions, it reads as a manual: hold one tagged part instead.",
+      "code": "HF.labels",
+      "composes": [
+        "a drawn section",
+        "a photo of a real object",
+        "a screen's controls",
+        "the stressed part's accent name"
+      ],
+      "covers": [
+        "HF.labels"
+      ],
+      "carry": [
+        "foam seal",
+        "outside mic",
+        "inverter chip",
+        "voice coil",
+        "speaker cone",
+        "inner mic",
+        "#cushion",
+        "#micOut",
+        "#micIn"
+      ],
+      "look": "Names stacked in one column beside the drawing, each level with its part, a hairline leader to a dot on the part; two names stressed."
+    },
+    {
+      "part": "path-flow",
+      "move": "carry",
+      "takes": [
+        "drawn"
+      ],
+      "job": "the viewer notices what travels through the mechanism because dots keep riding its path the whole beat",
+      "fails": "On a path with no real direction of travel the dots read as decoration: hold the labelled drawing still.",
+      "code": "HF.flow",
+      "composes": [
+        "a drawn pipe, wire or circuit",
+        "a map's route",
+        "a screen's connector line",
+        "part names"
+      ],
+      "covers": [
+        "HF.flow"
+      ],
+      "carry": [],
+      "look": "Small dots spaced along one path, moving continuously from start to end of the beat."
+    },
+    {
+      "part": "fill-swarm",
+      "move": "hold",
+      "takes": [
+        "drawn"
+      ],
+      "job": "the viewer notices what a part holds because particles drift inside its closed outline",
+      "fails": "When the contents are not the point the drift is noise inside the drawing: leave the part a flat fill.",
+      "code": "HF.swarm",
+      "composes": [
+        "a drawn chamber, cell or tank",
+        "part names",
+        "a counting figure of the contents"
+      ],
+      "covers": [
+        "HF.swarm"
+      ],
+      "carry": [],
+      "look": "Particles scattered inside one closed shape, drifting slowly, never leaving its edge."
+    },
+    {
+      "part": "live-trace",
+      "move": "transform",
+      "takes": [
+        "drawn"
+      ],
+      "job": "the viewer notices one signal cancelling another because their traces redraw each frame from shared phase and amplitude",
+      "fails": "With no measured signal behind it a wave is an unlabelled ornament: cut to the figure it would read instead.",
+      "code": "HF.every",
+      "composes": [
+        "a drawn sensor or output",
+        "a counting figure on its row",
+        "part names",
+        "the stressed trace in the accent"
+      ],
+      "covers": [],
+      "carry": [
+        "three waves",
+        "the hum rolling in on the outside mic",
+        "as the speaker plays it back inverted its wave grows and the ear's goes flat"
+      ],
+      "look": "Three horizontal traces stacked under the drawing, each on a baseline; the middle one stressed, the bottom one flattening."
+    },
+    {
+      "part": "grow-count",
+      "move": "transform",
+      "takes": [
+        "type",
+        "drawn"
+      ],
+      "job": "the viewer notices the change's size because the figure counts as the thing it measures changes",
+      "fails": "A count with nothing it measures in frame is a slot machine: hold the final figure set by its object.",
+      "code": "HF.count",
+      "composes": [
+        "a live trace",
+        "a drawn part",
+        "a screen's readout",
+        "bars"
+      ],
+      "covers": [
+        "HF.count"
+      ],
+      "carry": [
+        "−30 dB",
+        "the ear's own row",
+        "HF.count('#n', 30, { at: 5.2, dur: 1.9, grow: false })"
+      ],
+      "look": "A condensed figure with its small unit, set at the left end of the row whose trace it measures, counting late in the beat."
+    },
+    {
+      "part": "stipple-figure",
+      "move": "reveal",
+      "takes": [
+        "type"
+      ],
+      "job": "the viewer notices the figure's magnitude because it assembles out of a scattered cloud of dots",
+      "fails": "For a small or exact number the assembly overstates it: cut to the figure set plainly beside its object.",
+      "code": "HF.stipple",
+      "composes": [
+        "a headline figure",
+        "a drawn object behind it",
+        "a key line under it"
+      ],
+      "covers": [
+        "HF.stipple"
+      ],
+      "carry": [],
+      "look": "A dot cloud converging into one large figure."
+    },
+    {
+      "part": "unit-dots",
+      "move": "compare",
+      "takes": [
+        "drawn",
+        "type"
+      ],
+      "job": "the viewer notices the share because each dot is one counted thing and only that share lights",
+      "fails": "When one unit means nothing concrete the grid is a pattern: say the share as a single figure instead.",
+      "code": "HF.dots",
+      "composes": [
+        "a key saying what one dot is",
+        "a counting figure",
+        "the counted thing's own picture as unit"
+      ],
+      "covers": [
+        "HF.dots"
+      ],
+      "carry": [],
+      "look": "A grid of equal dots, a share of them lit in sequence."
+    },
+    {
+      "part": "share-ring",
+      "move": "compare",
+      "takes": [
+        "drawn",
+        "type"
+      ],
+      "job": "the viewer notices a share of the whole because the ring fills round from the top to it",
+      "fails": "With more than three shares, or shares nearly equal, the ring blurs them: bars or one figure read faster.",
+      "code": "HF.ring",
+      "composes": [
+        "a figure in its middle",
+        "a key line",
+        "a drawn object it belongs to"
+      ],
+      "covers": [
+        "HF.ring"
+      ],
+      "carry": [],
+      "look": "A stippled ring drawn round from twelve o'clock, a figure in its middle."
+    },
+    {
+      "part": "value-bars",
+      "move": "compare",
+      "takes": [
+        "drawn",
+        "type"
+      ],
+      "job": "the viewer notices which value wins because bars grow side by side with their numbers counting",
+      "fails": "With one value, or values the line never compares, bars are a chart for its own sake: hold the single figure.",
+      "code": "HF.bars",
+      "composes": [
+        "labels and tags per bar",
+        "a stressed bar",
+        "a counting figure",
+        "a screen's own data"
+      ],
+      "covers": [
+        "HF.bars"
+      ],
+      "carry": [],
+      "look": "Bars in a stack, each label beside it, growing to their values with numbers counting."
+    },
+    {
+      "part": "decode-word",
+      "move": "reveal",
+      "takes": [
+        "type",
+        "screen"
+      ],
+      "job": "the viewer notices a word resolving because its scrambled glyphs settle in reading order",
+      "fails": "On a warm or human line the scramble reads as tech cliché: let the word simply appear on its spoken cut.",
+      "code": "HF.decode",
+      "composes": [
+        "a terminal or readout line",
+        "a part's name",
+        "a headline word"
+      ],
+      "covers": [
+        "HF.decode"
+      ],
+      "carry": [],
+      "look": "One line of glyphs flickering then settling left to right."
+    },
+    {
+      "part": "ghost-words",
+      "move": "reveal",
+      "takes": [
+        "type"
+      ],
+      "job": "the viewer notices each word arrive because it sharpens out of blur as it is said",
+      "fails": "On a short slam the staggered sharpening slows the hit: cut the whole line in on its word.",
+      "code": "HF.ghost",
+      "composes": [
+        "a spoken line",
+        "a drawing behind it",
+        "footage under it"
+      ],
+      "covers": [
+        "HF.ghost"
+      ],
+      "carry": [],
+      "look": "A sentence whose words sharpen in one by one from a blurred copy."
+    },
+    {
+      "part": "axis-act",
+      "move": "transform",
+      "takes": [
+        "type"
+      ],
+      "job": "the viewer notices the word's meaning acted because its glyphs squeeze or grow heavy as it is said",
+      "fails": "When the squeeze or weight is not what the word means it is a font demo: set the word plainly.",
+      "code": "HF.axis",
+      "composes": [
+        "a headline word",
+        "a figure",
+        "a line over footage"
+      ],
+      "covers": [
+        "HF.axis"
+      ],
+      "carry": [],
+      "look": "One word whose glyph width and weight move on the variable axes."
+    },
+    {
+      "part": "letter-window",
+      "move": "carry",
+      "takes": [
+        "type",
+        "photo",
+        "footage"
+      ],
+      "job": "the viewer notices the picture belongs to the word because it shows through letters the camera flies into",
+      "fails": "When the picture needs reading in full the letters hide it: cut to the picture, the word as a caption.",
+      "code": "HF.window",
+      "composes": [
+        "a real photo or clip inside",
+        "a one-word headline",
+        "the next shot entered through the glyph"
+      ],
+      "covers": [
+        "HF.window"
+      ],
+      "carry": [],
+      "look": "Huge letters filling the frame, a picture inside them, the camera flying into one glyph."
+    },
+    {
+      "part": "near-miss-counter",
+      "move": "strike",
+      "takes": [
+        "type"
+      ],
+      "job": "the viewer notices the final value because the steps nearly miss it before landing on it",
+      "fails": "On a number with no suspense the near miss is a gimmick: hold the value plainly with what it counts.",
+      "code": "HF.counter",
+      "composes": [
+        "a plate behind the figure",
+        "tick sound cues",
+        "a drawn object it measures"
+      ],
+      "covers": [
+        "HF.counter"
+      ],
+      "carry": [],
+      "look": "A plate, a figure stepping on twos, one step past or short, then the value."
+    },
+    {
+      "part": "capture-callout",
+      "move": "reveal",
+      "takes": [
+        "screen",
+        "photo"
+      ],
+      "job": "the viewer notices the exact control because the camera moves in and a box and click mark it",
+      "fails": "When the whole capture is the point, marking one spot narrows it wrongly: hold the capture full and plain.",
+      "code": "HF.callout",
+      "composes": [
+        "a real app capture",
+        "a photo of a product",
+        "click sound cues",
+        "part names"
+      ],
+      "covers": [
+        "HF.callout"
+      ],
+      "carry": [],
+      "look": "A capture moved in its own pixels, a spotlight, a box with leader and label, a cursor clicking."
+    },
+    {
+      "part": "light-bar-lockup",
+      "move": "strike",
+      "takes": [
+        "type"
+      ],
+      "job": "the viewer notices the key word because it lands on a bar of light under a smaller line",
+      "fails": "When every word weighs the same, a lockup invents a stress: set the line as one sentence.",
+      "code": "HF.lockup",
+      "composes": [
+        "a lead line",
+        "footage under it",
+        "a drawing above it"
+      ],
+      "covers": [
+        "HF.lockup"
+      ],
+      "carry": [],
+      "look": "A small line over one large key word landing on a horizontal bar of light."
+    },
+    {
+      "part": "slow-push",
+      "move": "hold",
+      "takes": [
+        "drawn",
+        "photo",
+        "screen",
+        "page",
+        "type"
+      ],
+      "job": "the viewer notices nothing is a settled slide because the whole picture creeps closer across the beat",
+      "fails": "On a beat already full of motion the creep fights it: hold the frame locked.",
+      "code": "HF.push",
+      "composes": [
+        "any drawing",
+        "a photo",
+        "a screen capture",
+        "a page"
+      ],
+      "covers": [
+        "HF.push"
+      ],
+      "carry": [
+        "HF.push('#hero', { to: 1.06, origin: '30% 40%' })"
+      ],
+      "look": "The whole drawing scaling slowly to a few percent larger toward an off-centre origin for the full beat."
+    },
+    {
+      "part": "card-wipe",
+      "move": "reveal",
+      "takes": [
+        "drawn",
+        "type",
+        "photo"
+      ],
+      "job": "the viewer notices a new thought begin because the next card wipes over the one before",
+      "fails": "Between two moments of one thought the wipe breaks the continuity: keep the same card and change what is on it.",
+      "code": "HF.wipe",
+      "composes": [
+        "any card's contents",
+        "a whoosh cue",
+        "the next drawing"
+      ],
+      "covers": [
+        "HF.wipe"
+      ],
+      "carry": [],
+      "look": "A second full card wiped in from one edge over the first."
+    },
+    {
+      "part": "thrown-arc",
+      "move": "carry",
+      "takes": [
+        "object",
+        "drawn",
+        "photo"
+      ],
+      "job": "the viewer notices the thing's weight because it stretches along its curve and squashes where it lands",
+      "fails": "Stretch on type or a chart reads cartoonish: move it on a plain eased line, or cut.",
+      "code": "HF.arc",
+      "composes": [
+        "a cut-out object",
+        "a drawn part moving into its place",
+        "an impact cue on landing"
+      ],
+      "covers": [
+        "HF.arc"
+      ],
+      "carry": [],
+      "look": "One thing travelling a curve from start to mark, stretched mid-flight, squashed on landing."
+    },
+    {
+      "part": "acted-keys",
+      "move": "transform",
+      "takes": [
+        "object",
+        "drawn",
+        "person"
+      ],
+      "job": "the viewer notices intent because the thing passes through its poses at speed without stopping at each",
+      "fails": "When the thing should simply arrive, acting it is fuss: one eased tween to its place.",
+      "code": "HF.keys | HF.EASE",
+      "composes": [
+        "a drawn part acting",
+        "a cut-out object",
+        "followers trailing it"
+      ],
+      "covers": [
+        "HF.keys"
+      ],
+      "carry": [],
+      "look": "A chain of key poses in position and rotation, with wind-up, overshoot and settle."
+    },
+    {
+      "part": "authored-animation",
+      "move": "hold",
+      "takes": [
+        "drawn"
+      ],
+      "job": "the viewer notices a designed animation in step with the cut because the beat's own clock drives it",
+      "fails": "A stock animation standing for a part reads as clip art: draw the real part instead.",
+      "code": "HF.lottie | HF.rive | HF.data",
+      "composes": [
+        "a brand's own Lottie or Rive file",
+        "part names over it",
+        "a counting figure"
+      ],
+      "covers": [
+        "HF.lottie",
+        "HF.rive"
+      ],
+      "carry": [],
+      "look": "A Lottie or Rive animation played frame-exact inside the page."
+    },
+    {
+      "part": "lit-object-3d",
+      "move": "reveal",
+      "takes": [
+        "object"
+      ],
+      "job": "the viewer notices the object's real form because a camera circles it under its own light and shadow",
+      "fails": "When a photo of the real object exists, a model looks synthetic beside it: hold the photo with a slow push.",
+      "code": "HF.world | HF.three | HF.edge",
+      "composes": [
+        "a real object's .glb",
+        "part names",
+        "a picture's own ground"
+      ],
+      "covers": [
+        "HF.three",
+        "HF.world",
+        "HF.edge"
+      ],
+      "carry": [],
+      "look": "A lit three.js object on its picture's own ground, a camera on chained keys, soft shadow under it."
+    },
+    {
+      "part": "tracked-plane",
+      "move": "carry",
+      "takes": [
+        "footage",
+        "screen",
+        "type"
+      ],
+      "job": "the viewer notices the words belong in the shot because they ride a tracked surface's four corners",
+      "fails": "On a surface that barely moves, or a shaky track, the slip shows: lay the words flat over the shot.",
+      "code": "HF.plane | HF.quad",
+      "composes": [
+        "a clip's wall, desk or screen",
+        "a capture laid onto a real device",
+        "a label"
+      ],
+      "covers": [
+        "HF.quad",
+        "HF.plane"
+      ],
+      "carry": [],
+      "look": "A box warped by matrix3d onto four tracked corners each frame."
+    },
+    {
+      "part": "person-in-front",
+      "move": "hold",
+      "takes": [
+        "person",
+        "footage",
+        "type"
+      ],
+      "job": "the viewer notices the person stands in the page's space because the words pass behind them",
+      "fails": "When the words must be read whole, the person hides them: put the words beside the person instead.",
+      "code": "HF.cutout",
+      "composes": [
+        "a speaker's take",
+        "a headline behind them",
+        "a drawing behind them"
+      ],
+      "covers": [
+        "HF.cutout"
+      ],
+      "carry": [],
+      "look": "A matted copy of the clip over the page's layers, the words between."
+    },
+    {
+      "part": "marker-highlight",
+      "move": "strike",
+      "takes": [
+        "type",
+        "page",
+        "screen",
+        "post"
+      ],
+      "job": "the viewer notices which words matter because a marker lays under them before they are read",
+      "fails": "Marking most of a line stresses nothing: leave it unmarked and let the voice stress it.",
+      "code": "HF.highlight",
+      "composes": [
+        "a real page's words",
+        "a post",
+        "a part's name",
+        "a pen cue"
+      ],
+      "covers": [
+        "HF.highlight"
+      ],
+      "carry": [],
+      "look": "A block laid behind words, the words inked over it."
+    },
+    {
+      "part": "text-flood",
+      "move": "push",
+      "takes": [
+        "type",
+        "screen"
+      ],
+      "job": "the viewer notices sheer volume because lines of text rise as one mass at two depths",
+      "fails": "When any single line must be read the flood buries it: cut to that one line.",
+      "code": "HF.flood",
+      "composes": [
+        "a log or feed",
+        "a headline over it",
+        "a figure counting the volume"
+      ],
+      "covers": [
+        "HF.flood"
+      ],
+      "carry": [],
+      "look": "Rows of text lines rising under a wave-edged surface, two depths."
+    },
+    {
+      "part": "close-lockup",
+      "move": "hold",
+      "takes": [
+        "type"
+      ],
+      "job": "the viewer notices the film's last word because the line lands with signature and button on the hit",
+      "fails": "Mid-film it reads as an ending: keep it for the final beat, else a plain line card.",
+      "code": "HF.closeLockup",
+      "composes": [
+        "the film's motif",
+        "a call to action",
+        "a drawing's last state"
+      ],
+      "covers": [
+        "HF.closeLockup"
+      ],
+      "carry": [],
+      "look": "Large line, small signature and footer, a motif in on the hit, a button."
+    },
+    {
+      "part": "mark-becomes-product",
+      "move": "transform",
+      "takes": [
+        "drawn",
+        "screen"
+      ],
+      "job": "the viewer notices the mark and product are one because its pieces grow into the product's regions",
+      "fails": "When the mark's pieces don't map to real regions the morph is arbitrary: cut from mark to product.",
+      "code": "HF.becomes",
+      "composes": [
+        "a brand mark",
+        "a product screen",
+        "a drawn product"
+      ],
+      "covers": [
+        "HF.becomes"
+      ],
+      "carry": [],
+      "look": "A mark's pieces enlarging into regions of the product, opening like windows."
+    },
+    {
+      "part": "soft-focus",
+      "move": "transform",
+      "takes": [
+        "photo",
+        "screen",
+        "page",
+        "footage",
+        "type"
+      ],
+      "job": "the viewer notices where to look because the rest goes soft smoothly while one thing stays sharp",
+      "fails": "When nothing is left sharp the blur is just haze: cut to the thing alone.",
+      "code": "HF.defocus",
+      "composes": [
+        "a page behind a lifted phrase",
+        "a drawing behind a figure",
+        "footage behind type"
+      ],
+      "covers": [
+        "HF.defocus"
+      ],
+      "carry": [],
+      "look": "An element cross-fading to a blurred copy of itself."
+    },
+    {
+      "part": "pull-back",
+      "move": "reveal",
+      "takes": [
+        "screen",
+        "photo",
+        "page",
+        "drawn"
+      ],
+      "job": "the viewer notices the detail was a corner of a whole because one decelerating zoom-out reveals it",
+      "fails": "When the whole is unimportant the reveal wastes time: hold the close-up.",
+      "code": "HF.pullBack",
+      "composes": [
+        "a screen's detail in its app",
+        "a part in its drawing",
+        "a photo's corner"
+      ],
+      "covers": [
+        "HF.pullBack"
+      ],
+      "carry": [],
+      "look": "Close-up first, one long decelerating zoom-out to the whole, then locked."
+    },
+    {
+      "part": "depth-camera",
+      "move": "carry",
+      "takes": [
+        "photo",
+        "drawn"
+      ],
+      "job": "the viewer notices depth in a flat picture because near layers travel farther than far ones",
+      "fails": "With a badly cut subject the edges tear: hold the photo with a slow push.",
+      "code": "HF.depth | HF.depthAt | HF.depthCover",
+      "composes": [
+        "one photo's plate and cut-out",
+        "drawn layers",
+        "type at a depth"
+      ],
+      "covers": [
+        "HF.depthAt",
+        "HF.depthCover",
+        "HF.depth"
+      ],
+      "carry": [],
+      "look": "Flat layers at depths, a camera moving through them, edges never bared."
+    },
+    {
+      "part": "phrase-rack",
+      "move": "reveal",
+      "takes": [
+        "post",
+        "page"
+      ],
+      "job": "the viewer notices each said phrase because focus racks to it, lifted sharp out of the soft page",
+      "fails": "When the page is short enough to read whole, racking fragments it: hold the page sharp.",
+      "code": "HF.rack | HF.post",
+      "composes": [
+        "a captured post",
+        "a real page's image",
+        "a marker on the said words",
+        "a person in front"
+      ],
+      "covers": [
+        "HF.rack"
+      ],
+      "carry": [],
+      "look": "The page soft and dim behind, its source sharp, each phrase lifted near, large and lit."
+    },
+    {
+      "part": "drawing-over-footage",
+      "move": "hold",
+      "takes": [
+        "footage",
+        "drawn",
+        "photo"
+      ],
+      "job": "the viewer notices the drawing sits inside the shot because it takes the picture's shadow, light and grain",
+      "fails": "Over busy footage the drawing is lost: put it on its own flat card.",
+      "code": "kit hyperframes --alpha | engine/src/engine/media.ts drawMedia",
+      "composes": [
+        "a real clip",
+        "a real photo",
+        "any drawn part or figure"
+      ],
+      "covers": [],
+      "carry": [],
+      "look": "The page with no ground floating over the material, a drop shadow away from the light."
+    }
+  ],
+  "not_parts": []
+}

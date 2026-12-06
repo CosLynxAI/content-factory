@@ -1,0 +1,146 @@
+{
+  "kit": "morph",
+  "cards": [
+    "morph"
+  ],
+  "hash": "5tv9e",
+  "parts": [
+    {
+      "part": "outline-morph",
+      "move": "transform",
+      "takes": [
+        "object",
+        "photo",
+        "person",
+        "type",
+        "drawn",
+        "screen"
+      ],
+      "job": "the viewer notices one thing becoming another because its corners travel to the new shape's corners",
+      "fails": "Two outlines with no shared reading melt into a blob mid-way; a hard cut or a plain dissolve between them reads cleaner.",
+      "code": "engine/src/engine/graphics/morph.ts Morph | engine/src/engine/graphics/morph.ts MORPH | engine/src/engine/graphics/morph.ts textOutline | engine/src/engine/graphics/morph.ts alphaOutline | engine/src/engine/graphics/morph.ts morphPath",
+      "composes": [
+        "a word or figure's outline (textOutline)",
+        "a lifted cut-out or logo (alphaOutline)",
+        "any kit's layer: a phone, a chart's bar, a cel hero",
+        "points riding a Cam2D",
+        "the morph seam into the next scene",
+        "a fill you draw yourself (morphPath)"
+      ],
+      "covers": [
+        "morph",
+        "morphPath"
+      ],
+      "carry": [
+        "the figure 93",
+        "the stride's corners travelling to the digits' corners",
+        "the unit typed beside it"
+      ],
+      "look": "Outline sits where the subject stood, its corners travel into big digits centred on that spot, fill shifting toward the accent, a small unit typed after."
+    },
+    {
+      "part": "shape-to-icon",
+      "move": "transform",
+      "takes": [
+        "drawn",
+        "screen",
+        "type"
+      ],
+      "job": "the viewer notices a plain shape take on meaning because a circle or card resolves into the icon",
+      "fails": "When the icon is tiny or busy the change is unreadable; cut straight to the icon held large instead.",
+      "code": "engine/src/engine/graphics/morph.ts circlePts | engine/src/engine/graphics/morph.ts rrectPts | engine/src/engine/graphics/morph.ts svgPts | engine/src/engine/graphics/icons.ts iconPath | engine/src/engine/graphics/icons.ts brandIcons | engine/src/engine/graphics/morph.ts Morph",
+      "composes": [
+        "a button or card of a screen (rrectPts)",
+        "a dot or badge (circlePts)",
+        "the brand's own glyph (svgPts(iconPath))",
+        "any SVG path data",
+        "a word's outline"
+      ],
+      "covers": [
+        "circlePts",
+        "rrectPts",
+        "svgPts",
+        "iconPath",
+        "brandIcons"
+      ],
+      "carry": [],
+      "look": "A circle or rounded card morphs into an icon of the same size in place."
+    },
+    {
+      "part": "medium-flip",
+      "move": "hold",
+      "takes": [
+        "photo",
+        "object",
+        "person"
+      ],
+      "job": "the viewer notices the shape itself because it stays put while its medium changes on each beat",
+      "fails": "A shape with no telling silhouette makes the flips read as filters; hold the photo plain, or cut once to one look.",
+      "code": "engine/src/engine/graphics/morph.ts cutLook | engine/src/engine/media.ts mediaCanvas | engine/src/engine/media.ts canvasMedia | engine/src/engine/media.ts drawMedia",
+      "composes": [
+        "a lift cut-out",
+        "a brand's logo",
+        "a cel hero or any kit layer's canvas",
+        "the music's hits",
+        "a two-frame whole-frame inversion"
+      ],
+      "covers": [
+        "cut-out relook"
+      ],
+      "carry": [
+        "real running cheetah",
+        "silhouette, ink etching, halftone, a two-frame negative",
+        "the photo drops away"
+      ],
+      "look": "Photo on the page drops away leaving the cut-out, which flips silhouette, etching, halftone, negative, silhouette on the beats, unmoved; a small strip of past looks below."
+    },
+    {
+      "part": "outline-trace",
+      "move": "reveal",
+      "takes": [
+        "photo",
+        "object",
+        "person"
+      ],
+      "job": "the viewer notices the subject's exact silhouette because its own outline draws on around it",
+      "fails": "A ragged or low-contrast matte makes the trace jitter off the edge; a plain hold or slow push on the photo reads better.",
+      "code": "engine/src/engine/graphics/morph.ts alphaOutline | engine/src/engine/media.ts toScreen | engine/src/scenes/example-morph.ts drawOn",
+      "composes": [
+        "a lift cut-out over its own photo",
+        "a product shot's matte",
+        "the outline handed on as a morph's start",
+        "HF.draw for an SVG version"
+      ],
+      "covers": [],
+      "carry": [
+        "its cut-out's own outline traced in the accent"
+      ],
+      "look": "A stroke draws on around the subject in the photo by its length, held, then fades as the photo leaves."
+    },
+    {
+      "part": "negative-flash",
+      "move": "strike",
+      "takes": [
+        "photo",
+        "object",
+        "person",
+        "drawn",
+        "type"
+      ],
+      "job": "the viewer notices the hit because everything inverts for two frames and snaps back",
+      "fails": "Used off a beat or more than once a shot it reads as a glitch; a plain hard cut on the hit does better.",
+      "code": "HF.swap | engine/src/engine/graphics/morph.ts cutLook",
+      "composes": [
+        "a held cut-out between medium flips",
+        "a sound impact",
+        "a word's weight swap"
+      ],
+      "covers": [],
+      "carry": [
+        "a two-frame negative"
+      ],
+      "look": "Whole frame inverted for two frames between the halftone and the silhouette's return."
+    }
+  ],
+  "not_parts": []
+}

@@ -1,0 +1,27 @@
+{
+  "title": "A log-text flood drowns the speaker, then a typed share grows live pages (wave mask, muffle, spring window)",
+  "source": "x",
+  "url": "https://x.com/micmakarov/status/2113007033872167322",
+  "author": "Michael Makarov (@micmakarov)",
+  "model": "unknown",
+  "engine": "unknown",
+  "formats": [
+    "reel"
+  ],
+  "tags": [
+    "text-flood",
+    "karaoke-captions",
+    "ui-capture",
+    "underwater-muffle",
+    "talking-head"
+  ],
+  "score": 5,
+  "role": "bar",
+  "why": "Agent log text rises over a calm talking head behind a soft wavy edge until it covers the hat. The sound goes underwater, with swells and swipes, until a hard cut drops back into the dry room. After that, every claim is a captured screen: a command typed in time with the voice, a browser springing out of a terminal line, uses cut on their words.",
+  "video": "video.mp4",
+  "sha256": "40f3df4d707a50b10cc9fc9b43faf7ee15a003fa8367c968247b19ff1002c45a",
+  "study": {
+    "by": "cli",
+    "heard": true
+  }
+}

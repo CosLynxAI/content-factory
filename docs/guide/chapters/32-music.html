@@ -1,0 +1,79 @@
+<section class="unit chapter" id="music" data-num="12" data-part="C" data-title="Music and sound effects" data-sub="CC0 and CC BY sources, the beat, and effects cued by the edit">
+<header class="ch-head">
+  <span class="num">Chapter 12</span>
+  <h1>Music and sound effects</h1>
+  <p class="lede">Sound is what makes a reel feel finished. It is also where most accounts get their first copyright claim. So check the licence first and pick by taste second.</p>
+</header>
+
+<h2>What you may use</h2>
+<p>The rule is the same as for pictures. Use CC0, CC BY with its credit, or public domain, and check each track's own page. Leave out NonCommercial (a monetised or business account is commercial), ShareAlike, "royalty-free" libraries with their own terms, and any commercial recording, however short the clip.</p>
+<table class="compact">
+  <tr><th style="width:36mm">Source</th><th style="width:38mm">What it has</th><th>What to watch</th></tr>
+  <tr><td>Freesound</td><td>Sound effects, ambiences, some loops</td><td>Every sound shows its licence. Filter to CC0 or Attribution. Skip "Attribution NonCommercial". Credit CC BY sounds by their uploader's name.</td></tr>
+  <tr><td>OpenGameArt</td><td>Music loops and effects made for games</td><td>Filter to CC0 or CC-BY. Many entries are GPL or CC-BY-SA, and you can't use those.</td></tr>
+  <tr><td>Free Music Archive</td><td>Independent music in every genre</td><td>Filter by licence. A large share is NonCommercial. Read the licence on the track page itself, because the artist page can differ.</td></tr>
+  <tr><td>ccMixter</td><td>Remixable instrumentals</td><td>Many tracks are CC BY. Some are NC or SA, so check each one.</td></tr>
+  <tr><td>Kevin MacLeod (incompetech)</td><td>A large catalogue of instrumentals</td><td>CC BY 4.0. Free to use with a credit line in the caption.</td></tr>
+  <tr><td>Musopen</td><td>Recordings of classical works</td><td>A composition can be public domain while a recording of it is not. Use recordings Musopen itself marks public domain or CC0.</td></tr>
+</table>
+<p>Log each track in <code>credits.json</code> with its page, its licence and the date, as you do for pictures. A CC0 track can still draw an automated claim if someone else registered it. Your record is how you dispute it.</p>
+
+<h3>Trending sounds</h3>
+<p>A trending track is licensed for use <i>inside</i> the platform only. Your exported file has no licence for it. If you want one, cut the reel to its beat and export with your own licensed bed (or none). Then add the trending track in the platform's app when you post. Business accounts usually get only the platform's royalty-free collection there.</p>
+
+<h2>Choosing the track</h2>
+<ul>
+  <li><b>Pick by what the film should leave in the viewer.</b> Use a quick bright track under a fast reveal, a steady one under a careful explanation, a dark one for a threat.</li>
+  <li><b>Use an instrumental under a voice.</b> Vocals fight the narration for the same frequencies.</li>
+  <li><b>Take one at least two seconds longer than the film,</b> so you can choose where it starts.</li>
+  <li><b>Place the window</b> so the track's biggest change (the drop) lands on the payoff. If there is no drop, start on a downbeat. Then put the turn and the big cuts on its beats.</li>
+</ul>
+
+<h3>Find the beats</h3>
+<p>Beat trackers are often half a beat off, and cuts that are half a beat late feel wrong without anyone knowing why. Track the beats. Then check them against the kick drum (the low end, below about 120 Hz) before you cut to them.</p>
+<pre><span class="c"># pip install librosa   (ISC licence)</span>
+import librosa, json
+y, sr = librosa.load("track.wav", sr=None, mono=True)
+tempo, beats = librosa.beat.beat_track(y=y, sr=sr, units="time")
+low = librosa.onset.onset_strength(y=y, sr=sr, n_mels=6, fmax=150)   <span class="c"># the kick's band only</span>
+kicks = librosa.onset.onset_detect(onset_envelope=low, sr=sr, units="time")
+json.dump({"tempo": float(tempo), "beats": beats.tolist(), "kicks": kicks.tolist()},
+          open("beats.json", "w"), indent=1)</pre>
+<p>If the kicks sit consistently between the beats, shift the grid by half a beat. Then ask Claude to snap the turn and the big cuts to the nearest beat within a few frames of where the words put them.</p>
+
+<h2>Effects cued by the edit</h2>
+<p>Every move the viewer sees gets a sound of its kind. Nothing else gets a sound.</p>
+<table>
+  <tr><th style="width:62mm">On screen</th><th>Sound</th></tr>
+  <tr><td>A designed transition, a camera move</td><td>A whoosh or a swipe</td></tr>
+  <tr><td>A reveal</td><td>A riser or a reversed swell, into a hit</td></tr>
+  <tr><td>An element landing</td><td>A pop, a click or a tick</td></tr>
+  <tr><td>Typing, a notification, a correct answer</td><td>Keys, a ding</td></tr>
+  <tr><td>An impact</td><td>A low hit, falling from about 150 to 65 Hz, felt on earbuds and below the voice's band</td></tr>
+</table>
+<ul>
+  <li>The payoff and the turn get the strongest sounds. Small landings get the lightest.</li>
+  <li>Use two big booms a reel at most. Never put two effects within about a tenth of a second of each other.</li>
+  <li>Set each kind at its own level. Keep them softer under the voice than in the gaps.</li>
+</ul>
+
+<div class="tile">
+  <span class="label">If there is no voice</span>
+  <p style="margin:0">Some reels work better without a narrator, like a process, a showcase or a music-led piece. Then the picture tells the story alone, cut to the track's bars. Each line holds whole beats. Key words land on beats instead of on spoken words. Frame 0 shows the idea already at work.</p>
+</div>
+
+<div class="ending">
+<div class="limits">
+  <span class="label">Where it breaks by hand</span>
+  <ul>
+    <li><b>The licence hunt never ends.</b> Good CC0 and CC BY music is scattered across sites with mixed licences, and the track you like is usually the NonCommercial one.</li>
+    <li><b>Claims arrive anyway.</b> An automated claim on a licensed track still takes the reel down until you dispute it. The record you kept is the only way to dispute it.</li>
+    <li><b>The beat is fiddly.</b> Putting the drop on the payoff and the cuts on real beats is trial and error by ear. Every script change moves the payoff.</li>
+  </ul>
+</div>
+<div class="cf">
+  <span class="label">How Content Factory handles this</span>
+  <p>It comes with a set of CC0 tracks. It picks a track for the film and places it so the biggest drop lands exactly on the payoff. It re-fits the beat grid on that stretch so cuts land on the real beats. It cues sound effects from the film's own motion. A trending track can set the beat. By default that track is mixed into the reel itself. An Instagram business account is the exception and gets only Meta's royalty-free collection. With the setting off, the reel carries a CC0 bed and the track is added inside Instagram when the reel is posted. You decide whether you may use a track where you post.</p>
+</div>
+</div>
+</section>

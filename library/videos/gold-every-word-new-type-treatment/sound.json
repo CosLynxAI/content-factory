@@ -1,0 +1,27 @@
+{
+ "v": 1,
+ "seconds": 74.84,
+ "hits": 190,
+ "hitsPerSec": 2.54,
+ "gap": [
+  24.5,
+  63.66
+ ],
+ "onBeat": 0.21,
+ "beatChance": 0.2,
+ "bpm": 119.8,
+ "coverage": null,
+ "designed": null,
+ "builds": {
+  "n": 6,
+  "onCut": 3
+ },
+ "musicEdits": [],
+ "silences": [],
+ "voiceShare": 0.87,
+ "master": {
+  "I": -14,
+  "TP": -0.5,
+  "LRA": 8.6
+ }
+}

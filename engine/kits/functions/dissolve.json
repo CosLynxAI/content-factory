@@ -1,0 +1,105 @@
+{
+  "kit": "dissolve",
+  "cards": [
+    "dissolve"
+  ],
+  "hash": "sky0xm",
+  "parts": [
+    {
+      "part": "scatter",
+      "move": "strike",
+      "takes": [
+        "photo",
+        "object",
+        "person",
+        "screen",
+        "type",
+        "drawn"
+      ],
+      "job": "the viewer notices the thing is lost because it breaks into its own pixels and blows away",
+      "fails": "Reads as a filter when nothing is lost or the subject is small; a hard cut to the empty frame says gone.",
+      "code": "engine/src/engine/graphics/dissolve.ts Dissolve | engine/src/engine/media.ts loadImage | kit dissolve --alpha",
+      "composes": [
+        "a lift cut-out of the beat's own subject",
+        "a beat's own frame as the picture (targetMedia)",
+        "a word set on a Layer2D (canvasMedia)",
+        "a logo",
+        "the timeline camera pushing in as it leaves"
+      ],
+      "covers": [
+        "picture to dust"
+      ],
+      "carry": [
+        "media/cheetah.jpg",
+        "\"word\":\"dust\"",
+        "A real running cheetah's cut-out",
+        "the front crossing it from the head back",
+        "the cat sinks into one dark mass of dust with a hint of its colours",
+        "five depths of field (fine haze behind, large soft specks before the lens)",
+        "#8E9DAD",
+        "a cool grey-blue haze low in the frame"
+      ],
+      "look": "Subject centred mid-frame on a pale graded field; front crosses it from one end, dust settles into a dark band and fills the whole frame's air."
+    },
+    {
+      "part": "reform",
+      "move": "reveal",
+      "takes": [
+        "photo",
+        "object",
+        "person",
+        "screen",
+        "type",
+        "drawn"
+      ],
+      "job": "the viewer notices the thing arrive whole because scattered grains fly home and land in place",
+      "fails": "Too slow where the viewer needs the subject at once, as in a hook; a plain cut in on the word does better.",
+      "code": "engine/src/engine/graphics/dissolve.ts Dissolve | engine/src/engine/media.ts loadImage | kit dissolve --alpha",
+      "composes": [
+        "a lift cut-out of the beat's own subject",
+        "a word set on a Layer2D (canvasMedia)",
+        "a logo",
+        "a beat's own frame as the picture (targetMedia)",
+        "a HyperFrames beat cut on the dust's landing"
+      ],
+      "covers": [],
+      "carry": [
+        "media/cheetah.jpg",
+        "\"homeWord\":\"back\"",
+        "the air clears and the dust flies home on bowed paths and lands as the cat again",
+        "#8E9DAD"
+      ],
+      "look": "Dust filling the frame clears, grains converge on curved paths back to the centred subject, which stands whole and still to the end."
+    },
+    {
+      "part": "become",
+      "move": "transform",
+      "takes": [
+        "photo",
+        "object",
+        "person",
+        "screen",
+        "type",
+        "drawn"
+      ],
+      "job": "the viewer notices one thing becoming another because its own grains land as the other",
+      "fails": "Muddled when the two things share no link the voice names; a straight cut from one to the other reads clearer.",
+      "code": "engine/src/engine/graphics/dissolve.ts Dissolve | engine/src/engine/media.ts loadImage | kit dissolve --alpha",
+      "composes": [
+        "two lift cut-outs of the beat's own things",
+        "a word set on a Layer2D landing as a picture, or back",
+        "a logo landing as the product's own frame",
+        "a beat's own frame as either end (targetMedia)",
+        "a HyperFrames beat cut on the dust's landing"
+      ],
+      "covers": [],
+      "carry": [
+        "media/cheetah.jpg",
+        "the dust flies home on bowed paths and lands as the cat again",
+        "one dark mass of dust with a hint of its colours"
+      ],
+      "look": "First picture centred breaks to dust that hangs in depth, then the grains fly on curves into a second picture in the same place."
+    }
+  ],
+  "not_parts": []
+}

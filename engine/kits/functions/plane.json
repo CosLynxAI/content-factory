@@ -1,0 +1,182 @@
+{
+  "kit": "plane",
+  "cards": [
+    "plane"
+  ],
+  "hash": "c10oep",
+  "parts": [
+    {
+      "part": "surface-type",
+      "move": "hold",
+      "takes": [
+        "photo",
+        "footage",
+        "object",
+        "type"
+      ],
+      "job": "the viewer notices the word is part of the place because the surface's grain breaks every letter",
+      "fails": "On a busy, curved or tiny surface the letters smear and read as a sticker; set the words flat over a held frame instead.",
+      "code": "engine/src/engine/graphics/plane.ts planeLayer | engine/src/engine/graphics/plane.ts drawPlane | engine/src/engine/graphics/plane.ts drawOnPlane | engine/src/engine/graphics/plane.ts Quad | engine/src/engine/media.ts toScreen",
+      "composes": [
+        "any kit drawn into a plane layer: a chart, a map, ink",
+        "a surface tracked through a clip",
+        "a cut-out subject drawn in front",
+        "a camera push across the photo"
+      ],
+      "covers": [
+        "type on a surface"
+      ],
+      "carry": [
+        "1977 rolls onto the concrete wall behind it in the wall's own perspective",
+        "multiplied into the concrete",
+        "A real Commodore PET on its plinth"
+      ],
+      "look": "one large figure across the upper band of the surface beside the subject, in its perspective, ink multiplied so the surface's stains run through it"
+    },
+    {
+      "part": "behind-subject",
+      "move": "hold",
+      "takes": [
+        "photo",
+        "object",
+        "person"
+      ],
+      "job": "the viewer notices the subject stands in a real place because the word passes behind it",
+      "fails": "Without a clean cut-out the edge halos and the word seems pasted over; keep the word clear of the subject instead.",
+      "code": "engine/src/engine/media.ts loadImage | engine/src/engine/media.ts drawMedia | engine/src/engine/graphics/plane.ts drawOnPlane",
+      "composes": [
+        "the subject's lift cut-out (.cut.png)",
+        "any word or drawing set on the surface behind",
+        "a hand matted over a tracked surface"
+      ],
+      "covers": [
+        "type on a surface"
+      ],
+      "carry": [
+        "the computer standing in front of its first digit",
+        "A real Commodore PET on its plinth"
+      ],
+      "look": "the subject's cut-out drawn after the set word, overlapping its first character at the frame's edge"
+    },
+    {
+      "part": "rolling-figure",
+      "move": "reveal",
+      "takes": [
+        "type",
+        "photo",
+        "drawn"
+      ],
+      "job": "the viewer notices the final figure because its digits roll up and settle on it",
+      "fails": "When the figure is an ID or a code no one should count, the roll reads as a fake tally; cut to it whole.",
+      "code": "engine/src/engine/graphics/statement.ts rollValue | engine/src/engine/graphics/statement.ts drawFigure | HF.count",
+      "composes": [
+        "set into a surface of a photo",
+        "a typed line holding the counted value",
+        "a plane layer riding a tracked surface"
+      ],
+      "covers": [
+        "rolling figure"
+      ],
+      "carry": [
+        "1977 rolls onto the concrete wall",
+        "7167 BYTES FREE rolling up"
+      ],
+      "look": "a large figure rolls on early and settles; later a second figure rolls up inside one typed line's slot"
+    },
+    {
+      "part": "display-switch-on",
+      "move": "transform",
+      "takes": [
+        "photo",
+        "footage",
+        "object",
+        "screen",
+        "type"
+      ],
+      "job": "the viewer notices the object coming alive because its own display darkens and types on in perspective",
+      "fails": "If the display's corners are hidden or tiny in frame, the type warps unreadably; cut to a straight capture of the screen.",
+      "code": "engine/src/engine/graphics/plane.ts planeLayer | engine/src/engine/graphics/plane.ts drawPlane | engine/src/engine/graphics/plane.ts drawOnPlane | engine/src/engine/type.ts F | engine/src/engine/util.ts clamp",
+      "composes": [
+        "a phone, monitor or sign in a photo or clip",
+        "an Inner scene's or Stage's render as the texture",
+        "a rolling figure inside a typed line",
+        "a camera arriving on the display"
+      ],
+      "covers": [
+        "type on a surface"
+      ],
+      "carry": [
+        "the glass goes dark and its boot lines type on in the screen's perspective with scanlines",
+        "7167 BYTES FREE"
+      ],
+      "look": "once the camera lands, the display darkens; monospaced lines type top-down, one holding a rolling figure, a blinking block cursor at their foot, scanlines over all"
+    },
+    {
+      "part": "push-across",
+      "move": "push",
+      "takes": [
+        "photo"
+      ],
+      "job": "the viewer notices both surfaces share one place because one camera move travels between them",
+      "fails": "On a low-resolution photo the push softens the pixels; hold the wide frame or cut to a second photo instead.",
+      "code": "engine/src/engine/media.ts drawMedia | engine/src/engine/media.ts toScreen | engine/src/engine/motion.ts EASE | engine/src/engine/util.ts lerp | engine/src/engine/util.ts clamp",
+      "composes": [
+        "type or any kit set into each surface, skewing with the move",
+        "a cut-out subject in front",
+        "a display switching on as it lands"
+      ],
+      "covers": [],
+      "carry": [
+        "the camera pushes in and across to the screen in one move, the year skewing away with the wall"
+      ],
+      "look": "wide on the first surface with a slow creep, then one eased move in and across to the second surface, creeping on after"
+    },
+    {
+      "part": "surface-mark",
+      "move": "hold",
+      "takes": [
+        "photo",
+        "footage",
+        "object",
+        "drawn"
+      ],
+      "job": "the viewer notices the exact spot because the mark lands on it in the surface's own perspective",
+      "fails": "Wrong corners put the mark off its spot, worse than none; on a flat-on surface, place it in plain screen px.",
+      "code": "engine/src/engine/graphics/plane.ts applyHomography | engine/src/engine/graphics/plane.ts Quad | engine/src/engine/media.ts toScreen",
+      "composes": [
+        "a pin or ring on a map laid in perspective",
+        "a label's leader landing on a tilted page",
+        "a surface tracked through a clip"
+      ],
+      "covers": [
+        "applyHomography"
+      ],
+      "carry": [],
+      "look": "not drawn in the plate; one mark placed at a chosen point of the surface's own sheet, mapped onto its four corners"
+    },
+    {
+      "part": "tracked-surface",
+      "move": "carry",
+      "takes": [
+        "footage",
+        "object",
+        "screen",
+        "type"
+      ],
+      "job": "the viewer notices the words belong to the moving thing because they ride its surface every frame",
+      "fails": "A track that slips by a few px makes the words swim; hold the words still off the surface instead.",
+      "code": "HF.plane | engine/src/engine/graphics/plane.ts drawOnPlane | engine/src/engine/media.ts toScreen",
+      "composes": [
+        "a lift --track of the clip",
+        "a lifted hand or subject matted in front",
+        "any kit drawn into a plane layer"
+      ],
+      "covers": [
+        "type on a surface"
+      ],
+      "carry": [],
+      "look": "not drawn in the plate; the sheet's four corners follow the tracked quad each frame of the clip"
+    }
+  ],
+  "not_parts": []
+}
