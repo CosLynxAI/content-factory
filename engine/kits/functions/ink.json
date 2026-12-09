@@ -16,121 +16,234 @@
     "ink-watercolor",
     "ink-whiteboard"
   ],
-  "hash": "g0g7nw",
+  "hash": "1kmvmuf",
   "parts": [
     {
-      "part": "said-drawing",
+      "part": "line-draw",
       "move": "reveal",
       "takes": [
         "drawn",
         "object"
       ],
-      "job": "the viewer notices each part as it is named because its line draws on with the word",
-      "fails": "When the subject is a real product or person the viewer must recognise; a held photo or footage of it says more.",
-      "code": "kit ink-whiteboard --alpha | engine/src/engine/graphics/ink.ts inkReveal | engine/src/engine/graphics/ink.ts drawInk | HF.draw",
+      "job": "the viewer notices each part as it is named because the pen draws it on its word",
+      "fails": "Reads as a whiteboard explainer when the subject is a real product or person; a plain cut to the real thing does better.",
+      "code": "engine/src/engine/graphics/ink.ts inkPath | engine/src/engine/graphics/ink.ts inkPoly | engine/src/engine/graphics/ink.ts inkFill | engine/src/engine/graphics/ink.ts drawInk | engine/src/engine/graphics/ink.ts inkReveal | HF.draw | kit ink-brush --alpha",
       "composes": [
-        "the beat's own subject as its real outlines",
-        "a photo or footage under it (the layer is transparent)",
-        "a brand icon by hand (inkPath of iconPath)",
-        "HF.labels leaders"
+        "an svg of the beat's own mechanism",
+        "a photo or footage under it (--alpha)",
+        "hand labels beside its parts",
+        "a ringed figure",
+        "a working-part act"
+      ],
+      "covers": [
+        "ink",
+        "InkPicture"
+      ],
+      "carry": [
+        "What the ship missed",
+        "#2F5E8C",
+        "Distance for force",
+        "#9E2A1E",
+        "Why it rises",
+        "#C21D0B",
+        "How a lock lifts a boat",
+        "#C8442B",
+        "Push, and the tyre fills",
+        "#2F6DB5"
+      ],
+      "look": "One subject on one sheet under a written title, each outline drawn on then hatched after it, masses before shapes before detail, labels after, the ringed figure last."
+    },
+    {
+      "part": "painted-in",
+      "move": "reveal",
+      "takes": [
+        "drawn"
+      ],
+      "job": "the viewer notices a picture being made because each plane lays in by its medium, masses first",
+      "fails": "Slow and decorative under a fact the viewer needs at once; a held real photo of the subject says it sooner.",
+      "code": "engine/src/engine/graphics/ink.ts inkFill | engine/src/engine/graphics/ink.ts inkReveal | engine/src/engine/graphics/ink.ts inkTooth | engine/src/engine/graphics/props.ts paperGround | kit ink-watercolor --alpha",
+      "composes": [
+        "a backdrop painted edge to edge",
+        "labels lettered in the medium",
+        "a photo's subject redrawn as planes",
+        "type from another kit over its quiet area"
       ],
       "covers": [
         "ink"
       ],
       "carry": [
-        "A hot-air balloon drawn in marker on a whiteboard as it is said",
-        "every outline gone round twice and boiling once landed",
-        "Why it rises",
-        "#C21D0B",
-        "How a lock lifts a boat",
-        "#C8442B"
+        "How plants travel",
+        "#E6EFF4",
+        "Twelve hours in one bowl",
+        "#E0431F",
+        "Why snow keeps houses warm",
+        "#E8A33A",
+        "Interest grows on interest",
+        "#EF5A4C",
+        "Why leaves turn red",
+        "#B5402C",
+        "Why the toast pops",
+        "#D9483B"
       ],
-      "look": "Single object centred under a hand-lettered title, names on short leaders either side, a ringed figure beside it, the lower half left bare."
+      "look": "A painting composed edge to edge on the board under its title: the bleed backdrop, then masses, shapes, detail, texture; labels lettered last in the medium."
     },
     {
-      "part": "acting-part",
-      "move": "carry",
+      "part": "painted-figure",
+      "move": "reveal",
+      "takes": [
+        "drawn",
+        "person"
+      ],
+      "job": "the viewer notices who works the thing because a figure is brushed in planes, then features, then touches",
+      "fails": "A painted stand-in reads false beside real footage of the person; cut to them on camera instead.",
+      "code": "engine/src/scenes/example-ink.ts headParts | engine/src/scenes/example-ink.ts handParts | engine/src/scenes/example-ink.ts jacketParts | engine/src/scenes/example-ink.ts walkerParts | engine/src/scenes/example-ink.ts expandParts",
+      "composes": [
+        "a painted object held in its hand",
+        "a move or tilt act on what it holds",
+        "a label lettered in the medium",
+        "a painted backdrop"
+      ],
+      "covers": [
+        "ink"
+      ],
+      "carry": [
+        "a ramen cook at his counter",
+        "cropped white hair and a white beard scumbled downward, rough black glasses",
+        "his jacket's lit teal half and near-black half brushed in different directions",
+        "a person in a red jumper pouring from a teal sprinkling can into a terracotta pot"
+      ],
+      "look": "A half-length figure over wall planes, hands reaching a thing in front of it; skin and jacket planes first, then features, glasses, beard and dry touches."
+    },
+    {
+      "part": "painted-object",
+      "move": "reveal",
       "takes": [
         "drawn",
         "object"
       ],
-      "job": "the viewer notices what the mechanism does because its working part moves on the stressed word, still mid-travel",
-      "fails": "When the sentence names no action, or several parts move at once; a still labelled drawing or footage of the thing working reads better.",
-      "code": "kit ink-pen --alpha | engine/src/engine/util.ts cadence | engine/src/engine/util.ts ease | HF.keys",
+      "job": "the viewer notices the thing itself because it is brushed whole: body, shaded side, then its glint",
+      "fails": "Reads as clip art when the real product exists; a cut-out photo of the object does better.",
+      "code": "engine/src/scenes/example-ink.ts bowlParts | engine/src/scenes/example-ink.ts bottleParts | engine/src/scenes/example-ink.ts cupParts | engine/src/scenes/example-ink.ts toasterParts",
       "composes": [
-        "the subject's own moving part (a switch, a door, a pedal)",
-        "a tracked point in footage (ride)",
-        "HF.flow dots along what it drives",
-        "a ringed figure of its result"
+        "a painted figure's hand",
+        "a tilt or move act on its working part",
+        "a label with a leader",
+        "a level act inside it"
+      ],
+      "covers": [
+        "ink"
+      ],
+      "carry": [
+        "the white bowl with its teal band and broth",
+        "two bottles with cream labels",
+        "a pop-up toaster drawn in wobbly fineliner and washed in chrome greys",
+        "a brass-over-steel strip that bends up on \"bends\""
+      ],
+      "look": "Objects standing on one counter line, the hero largest in front; body plane, shade plane, band or label, then the light streak."
+    },
+    {
+      "part": "level",
+      "move": "compare",
+      "takes": [
+        "drawn",
+        "object"
+      ],
+      "job": "the viewer notices how much because a level climbs against its vessel's full height on each stressed word",
+      "fails": "Vague when the exact figure matters more than the share; cut to the number counting or a bar instead.",
+      "code": "engine/src/engine/util.ts smootherstep | engine/src/engine/util.ts cadence | HF.bars | kit ink-brush --alpha",
+      "composes": [
+        "any drawn or painted vessel",
+        "a ringed figure naming the amount",
+        "falling copies feeding it",
+        "a photo of the real container under it (--alpha)"
+      ],
+      "covers": [
+        "ink"
+      ],
+      "carry": [
+        "its water coloured in with a marker rising to a third on 'bathtub', two thirds on 'every' and the brim on 'week'",
+        "the coins' level rising on 'day', 'month' and 'spring'",
+        "the chamber's hachure climbing"
+      ],
+      "look": "A vessel low in the frame under its source, its fill clipped from the foot, stepping up one share per stressed word."
+    },
+    {
+      "part": "working-part",
+      "move": "transform",
+      "takes": [
+        "drawn",
+        "object"
+      ],
+      "job": "the viewer notices the cause because the working part is caught mid-stroke, still moving, on its word",
+      "fails": "A part moving with no visible effect reads as wobble; hold the still drawing and let the voice carry it.",
+      "code": "engine/src/scenes/example-ink.ts posed | engine/src/scenes/example-ink.ts unposed | engine/src/engine/util.ts cadence | engine/src/engine/util.ts ease | HF.keys",
+      "composes": [
+        "its label riding the move",
+        "a ring riding the moving point",
+        "a level act in the same drawing",
+        "any drawn or painted mechanism"
       ],
       "covers": [
         "ink"
       ],
       "carry": [
         "on 'push' the handle and piston drive down the barrel",
-        "Push, and the tyre fills",
-        "6 bar",
-        "#2F6DB5",
         "on 'down' the beam tips about the fulcrum in held steps",
-        "Distance for force",
-        "50 N lifts 150 N",
-        "Why the toast pops"
+        "on 'rises' the whole balloon lifts",
+        "on 'opens' the sluice lets the upper canal in",
+        "the latch that tips off on \"trips\""
       ],
-      "look": "Mechanism stands mid-frame, its moving part travelling a short way on its word in held poses, names kept clear of its path."
+      "look": "The mechanism drawn whole and still, then one part travels, tips or lifts in poses stepped at 12 a second until the next act."
     },
     {
-      "part": "level-gauge",
-      "move": "transform",
-      "takes": [
-        "drawn",
-        "object"
-      ],
-      "job": "the viewer notices how much of a whole because a level inside the shape rises to that share",
-      "fails": "When the share is tiny or must be compared exactly with another; a counted figure or a plain bar held alone reads quicker.",
-      "code": "kit ink-brush --alpha | engine/src/engine/graphics/ink.ts inkFill | engine/src/engine/util.ts smootherstep",
-      "composes": [
-        "the subject's own container (a battery, a lung, a reservoir)",
-        "HF.count figure counting with it",
-        "a ringed note of the total",
-        "HF.swarm for what it holds"
-      ],
-      "covers": [
-        "ink"
-      ],
-      "carry": [
-        "its water coloured in with a marker rising to a third on 'bathtub'",
-        "200 L a week",
-        "the coins' level rising on 'day', 'month' and 'spring'",
-        "One coin a day",
-        "365 coins",
-        "#C2452D"
-      ],
-      "look": "A container centred under the title, its fill a marker tint climbing from the foot in steps, the figure ringed above it."
-    },
-    {
-      "part": "steady-fall",
+      "part": "falling-copies",
       "move": "carry",
       "takes": [
         "drawn",
         "object"
       ],
-      "job": "the viewer notices a steady rate because copies drop from the source at an even beat",
-      "fails": "When the rate does not matter or the drops crowd the frame; one held drop and the total as a figure reads cleaner.",
-      "code": "kit ink-print --alpha | engine/src/engine/util.ts cadence | engine/src/engine/graphics/ink.ts drawInk",
+      "job": "the viewer notices a steady flow because copies drop from their source at a fixed beat",
+      "fails": "Reads as a loading loop when nothing collects them; one drop and a cut to the total does better.",
+      "code": "engine/src/engine/util.ts cadence | engine/src/engine/util.ts smootherstep | engine/src/engine/graphics/ink.ts drawInk | HF.flow",
       "composes": [
-        "a level-gauge filling under it",
-        "the subject's own unit (a packet, a grain, a message)",
-        "HF.count of the copies",
-        "an HF.cue tick per drop"
+        "a vessel with a level act",
+        "any drawn source",
+        "footage behind via --alpha"
       ],
       "covers": [
         "ink"
       ],
       "carry": [
         "its drip falling on 'wastes' in poses stepped at 12 a second",
-        "a gold coin dropping into it on 'drop' every half second in held drawings"
+        "a gold coin dropping into it on 'drop' every half second in held drawings",
+        "seeds blowing away"
       ],
-      "look": "Source above, container below, copies falling a fixed distance between them on a steady interval."
+      "look": "A small drawn copy leaves its source every half second or so, accelerating down to the thing below and fading as it lands."
+    },
+    {
+      "part": "pop-in",
+      "move": "strike",
+      "takes": [
+        "drawn",
+        "object",
+        "type"
+      ],
+      "job": "the viewer notices the new thing arrive because it lands whole on the stressed word with overshoot",
+      "fails": "Reads as a slide transition when every part pops; draw parts on and keep the pop for one arrival.",
+      "code": "engine/src/scenes/example-ink.ts posed | engine/src/engine/util.ts ease | engine/src/engine/util.ts cadence | HF.arc",
+      "composes": [
+        "any drawn or painted part",
+        "a painted object",
+        "a ringed figure after it"
+      ],
+      "covers": [
+        "ink"
+      ],
+      "carry": [
+        "its front torn open to show the glowing element",
+        "the two slices and the lever jumping up on \"pops\""
+      ],
+      "look": "A part absent until its word, then whole in four frames, eight percent over and back; drop, rise and slide variants enter from off the drawing."
     },
     {
       "part": "ringed-figure",
@@ -141,75 +254,50 @@
         "photo",
         "footage"
       ],
-      "job": "the viewer notices the one number that matters because it is written by hand and ringed",
-      "fails": "When two or more figures compete, or the number is the whole beat; then a large set figure held alone, counting, reads stronger.",
-      "code": "engine/src/engine/graphics/ink.ts inkWrite | engine/src/engine/graphics/ink.ts inkEllipse | engine/src/engine/graphics/ink.ts drawInk",
+      "job": "the viewer notices the one number because it is written by hand and ringed as it is said",
+      "fails": "Two rings in one frame cancel each other; for a figure that must land big, a full-frame type cut does better.",
+      "code": "engine/src/engine/graphics/ink.ts inkWrite | engine/src/engine/graphics/ink.ts inkEllipse | engine/src/engine/graphics/ink.ts drawInk | engine/src/engine/graphics/ink.ts inkLabels | HF.boil",
       "composes": [
-        "any kit's drawing or chart, beside the thing it sizes",
-        "a tracked point in footage (ride)",
-        "a figure on a screenshot",
-        "HF.count before it is ringed"
+        "any drawing or painting",
+        "a photo or footage under it (--alpha)",
+        "a ride on a tracked point",
+        "a level that reaches it"
       ],
       "covers": [
-        "ink"
+        "inkWrite",
+        "lettered"
       ],
       "carry": [
+        "200 L a week",
         "90%",
-        "'90%' written and ringed in the accent",
-        "#2F5E8C",
-        "What the ship missed",
-        "+4 m in 8 min"
+        "50 N lifts 150 N",
+        "6 bar",
+        "365 coins",
+        "+4 m in 8 min",
+        "100 °C"
       ],
-      "look": "A short figure in the accent beside the thing it sizes, a marker ellipse gone round it twice, kept above the captions."
-    },
-    {
-      "part": "pen-lettering",
-      "move": "reveal",
-      "takes": [
-        "type",
-        "drawn"
-      ],
-      "job": "the viewer notices a line as handmade because each letter is stroked on by the drawing's own pen",
-      "fails": "When the line is long or must be read in a second; set type revealed whole, or the captions alone, read faster.",
-      "code": "engine/src/engine/graphics/ink.ts inkWrite | engine/src/engine/stroke.ts strokeText | engine/src/engine/graphics/ink.ts inkWidth | HF.boil",
-      "composes": [
-        "a title over any drawn kit",
-        "a word on a tracked page (planeLayer, drawOnPlane)",
-        "a spark riding the nib (inkTip)",
-        "an HF.cue pen sound"
-      ],
-      "covers": [
-        "plotter type",
-        "ink"
-      ],
-      "carry": [
-        "Twelve hours in one bowl",
-        "How plants travel",
-        "Why snow keeps houses warm",
-        "Why leaves turn red",
-        "Interest grows on interest"
-      ],
-      "look": "One short title lettered across the top in a script or print hand, centred, written left to right before the drawing starts."
+      "look": "The figure written in the accent beside the thing it sizes, off every line, then a marker ring drawn round it twice."
     },
     {
       "part": "hand-labels",
       "move": "reveal",
       "takes": [
         "drawn",
-        "object",
-        "photo"
+        "photo",
+        "screen"
       ],
-      "job": "the viewer notices which piece is which because each name is written beside it on a short leader",
-      "fails": "When more than five names crowd one small thing; name only the part the line speaks of, or cut closer to it.",
-      "code": "engine/src/engine/graphics/ink.ts inkLabels | engine/src/engine/graphics/ink.ts inkWrite | HF.labels",
+      "job": "the viewer notices each part's name because it is written beside it, a short leader touching it",
+      "fails": "More than four names crowd the picture into a chart; name only the part the line is about, or none.",
+      "code": "engine/src/engine/graphics/ink.ts inkLabels | engine/src/engine/graphics/ink.ts inkWrite | engine/src/engine/graphics/ink.ts inkWidth | engine/src/engine/stroke.ts strokeText | HF.labels",
       "composes": [
-        "any drawn mechanism's parts",
-        "a cut-out of a real object",
-        "a painted picture, lettered in its medium",
-        "the beat's own part names"
+        "any drawing, painting or photo",
+        "a moving part, the label riding it",
+        "a ringed figure kept clear of it"
       ],
       "covers": [
-        "ink"
+        "inkWrite",
+        "lettered",
+        "plotter type"
       ],
       "carry": [
         "carotene and anthocyanin labelled",
@@ -217,111 +305,82 @@
         "frond, ginkgo and seeds labelled in white",
         "the strip, the latch and the toast labelled in script"
       ],
-      "look": "Names in a small hand at either side of the object, thin leaders landing on its outline, none over a line or another name."
+      "look": "Each name placed by one solver off lines, fills and other names, a thin leader under 260 px, written once its part is half drawn."
     },
     {
-      "part": "stroke-connect",
+      "part": "written-line",
       "move": "reveal",
       "takes": [
-        "drawn",
-        "type",
-        "screen",
-        "photo"
+        "type"
       ],
-      "job": "the viewer notices one thing leads to another because a line draws from the first to the second",
-      "fails": "When the link is obvious or lines cross each other; a plain cut from the first thing to the second says it.",
-      "code": "engine/src/engine/graphics/ink.ts inkArrow | engine/src/engine/graphics/ink.ts inkPoly | engine/src/engine/graphics/ink.ts drawInk | HF.draw",
+      "job": "the viewer notices the claim as it forms because a pen writes it stroke by stroke",
+      "fails": "Slow for a long line; past five words set it as type and cut it in whole.",
+      "code": "engine/src/engine/graphics/ink.ts inkWrite | engine/src/engine/stroke.ts strokeText | engine/src/engine/stroke.ts STROKE_FONTS | engine/src/engine/legible.ts endsOnLittleWord",
       "composes": [
-        "boxes or cut-outs from any kit",
-        "an italic verb label riding the arrow",
-        "screenshots side by side",
-        "a route over a map or field"
+        "over any drawing, photo or footage",
+        "a hand riding the pen",
+        "a ringed word in it"
       ],
       "covers": [
-        "inkLine",
-        "ink"
+        "plotter type",
+        "inkWrite"
       ],
       "carry": [
-        "the accent arrow of hot air on 'heats'",
-        "a dashed arc"
+        "What the ship missed",
+        "How plants travel",
+        "Twelve hours in one bowl",
+        "Distance for force",
+        "Why snow keeps houses warm",
+        "Push, and the tyre fills",
+        "Why the toast pops",
+        "One coin a day",
+        "Interest grows on interest",
+        "How a lock lifts a boat",
+        "Why leaves turn red",
+        "Why it rises"
       ],
-      "look": "A curved arrow drawn tip-last between two drawn things, a slight bow in it, its head flicked on at the end."
+      "look": "At most five words written across above the picture, one stroke face, broken onto two lines at the middle space when too wide."
     },
     {
-      "part": "traced-subject",
-      "move": "transform",
+      "part": "scrawl",
+      "move": "strike",
       "takes": [
         "photo",
-        "object",
-        "person",
-        "footage"
+        "footage",
+        "type"
       ],
-      "job": "the viewer notices the real thing as an idea because its own outline is redrawn by hand",
-      "fails": "When the cut-out's edge is noisy or the thing is unknown by shape; hold the photo itself with one ringed detail.",
-      "code": "engine/src/engine/media.ts mediaCanvas | engine/src/engine/graphics/ink.ts inkPoly | engine/src/engine/graphics/ink.ts drawInk",
+      "job": "the viewer notices the word the picture means because it is lettered onto it, boiling, then scribbled out",
+      "fails": "A word over a busy patch of the picture is lost; set it on open area or cut to type.",
+      "code": "engine/src/engine/graphics/ink.ts inkScrawl | engine/src/engine/stroke.ts STROKE_FONTS | HF.boil",
       "composes": [
-        "a lifted cut-out (.cut.png)",
-        "a moving clip's Matte outline, on twos",
-        "the brand's logo traced",
-        "footage under the transparent layer"
+        "a photo or footage",
+        "a tracked plane in the shot",
+        "any painting's quiet area"
       ],
       "covers": [
-        "ink",
-        "scalePath"
-      ],
-      "carry": [],
-      "look": "The subject's own silhouette drawn round in one pen over or beside its photo, redrawn on twos."
-    },
-    {
-      "part": "painted-picture",
-      "move": "reveal",
-      "takes": [
-        "drawn",
-        "person",
-        "object"
-      ],
-      "job": "the viewer notices a scene forming because it is laid in big masses first, then shapes, then detail",
-      "fails": "When the line needs a mechanism or a fact read fast; a labelled line drawing or real photo of the place reads quicker.",
-      "code": "kit ink-watercolor --alpha | engine/src/engine/graphics/ink.ts inkFill | engine/src/engine/graphics/ink.ts inkReveal | engine/src/engine/graphics/props.ts paperGround",
-      "composes": [
-        "a person at work as head, hand and jacket planes",
-        "the subject's own place as a bleed backdrop",
-        "names lettered in the medium",
-        "a slow HF.push"
-      ],
-      "covers": [
-        "ink"
+        "plotter type"
       ],
       "carry": [
-        "An editorial dry-brush painting of a ramen cook at his counter",
-        "A linocut of a winter village at night",
-        "An autumn lake in transparent watercolour",
-        "An editorial risograph print",
-        "A cyanotype sun print",
-        "#E0431F",
-        "#E8A33A",
-        "#B5402C",
-        "#EF5A4C",
-        "#E6EFF4"
+        "media/bernina.jpg",
+        "'climb' arrives on 'climbs'",
+        "holds in the sky over the mountain as white brush letters boiling"
       ],
-      "look": "A painting edge to edge on a board under the title, its subject above the captions, only its ground below; names lettered inside it."
+      "look": "One to three joined-up words over the picture's open area, scribbled in on their word, boiling at 15 drawings a second, scribbled out on the leave word."
     },
     {
-      "part": "paper-cutout",
+      "part": "torn-card",
       "move": "reveal",
       "takes": [
         "drawn",
-        "object",
-        "photo"
+        "object"
       ],
-      "job": "the viewer notices one thing as handmade and separate because it is torn from card and stitched",
-      "fails": "When every piece is a cut-out or the torn edge hides a detail that matters; keep it drawn, or hold the clean photo.",
-      "code": "engine/src/engine/graphics/props.ts piece | kit ink-print --alpha",
+      "job": "the viewer notices the thing as made by hand because it is torn from card and stitched round",
+      "fails": "Crafty texture undercuts a serious or technical claim; a clean drawn outline or the real photo does better.",
+      "code": "engine/src/engine/graphics/props.ts piece | engine/src/engine/graphics/props.ts paperGround",
       "composes": [
-        "a photo printed and torn (piece's content)",
-        "a drawn outline inked over it",
-        "the collage kit's tape and cut letters",
-        "a level-gauge inside it"
+        "a brush outline drawn over it",
+        "a level act inside it",
+        "the halftone print finish"
       ],
       "covers": [
         "paper collage"
@@ -329,62 +388,105 @@
       "carry": [
         "a jar torn from blue card with a stitch sewn round it"
       ],
-      "look": "One torn card shape in the middle of the drawing, a running stitch round its edge, a brush outline over it."
+      "look": "One cut-out shape under its ink outline, torn edge and lift shadow, a stitch running round its rim."
     },
     {
-      "part": "halftone-print",
-      "move": "transform",
+      "part": "print-finish",
+      "move": "hold",
       "takes": [
         "drawn",
         "photo",
         "footage"
       ],
-      "job": "the viewer notices the picture as a printed page because it is screened in dots slightly off register",
-      "fails": "When fine detail or small words must be read; the dots eat them, so hold the clean picture.",
-      "code": "engine/src/engine/graphics/print.ts ScreenPrint | kit ink-print --alpha",
+      "job": "the viewer notices it was printed because the whole picture passes through one dot screen, plates off register",
+      "fails": "Over a screen capture or small type the dots eat legibility; leave real material clean.",
+      "code": "engine/src/engine/graphics/print.ts ScreenPrint | HF.halftone",
       "composes": [
-        "any kit's frame rendered into it",
-        "a photo or cut-out",
-        "pen lettering at a heavier stroke"
+        "any drawing or painting",
+        "a torn-card piece",
+        "a photo under it"
       ],
       "covers": [
         "ink"
       ],
       "carry": [
         "the whole frame printed through one fixed 45-degree halftone with its plates out of register",
-        "A storybook print"
+        "#C2452D"
       ],
-      "look": "The whole frame under one fine dot screen at 45 degrees, its inks a couple of px apart."
+      "look": "The finished frame screened at 45 degrees, its colour plates shifted 2-3 px apart."
     },
     {
-      "part": "scrawl-word",
-      "move": "strike",
+      "part": "traced-real",
+      "move": "transform",
       "takes": [
         "photo",
         "footage",
-        "type"
+        "object",
+        "person"
       ],
-      "job": "the viewer notices the stressed word because it is lettered by hand onto the picture it belongs to",
-      "fails": "When the word repeats the caption or sits over busy detail; a cut to the picture alone, captions carrying the word, reads cleaner.",
-      "code": "engine/src/engine/graphics/ink.ts inkScrawl | kit ink-scrawl --alpha | HF.boil",
+      "job": "the viewer notices the real thing's own outline because the pen traces it from its cut-out",
+      "fails": "An outline loses what makes the real thing recognisable; when its look matters, keep the photo or footage.",
+      "code": "engine/src/engine/media.ts mediaCanvas | engine/src/engine/graphics/ink.ts inkPoly | engine/src/engine/graphics/ink.ts inkPath | engine/src/engine/graphics/ink.ts drawInk",
       "composes": [
-        "a photo or footage of the place",
-        "a tracked point (ride)",
-        "any drawn kit's picture",
-        "a stroke font of the brand"
+        "a lift cut-out or clip matte",
+        "a brand's mark or icon",
+        "a ringed figure on a tracked point",
+        "the footage it was traced from"
       ],
       "covers": [
-        "plotter type",
+        "scalePath",
         "ink"
       ],
-      "carry": [
-        "media/bernina.jpg",
-        "climb",
-        "climbs",
-        "hour.",
-        "an animator's flipbook at 15 drawings a second"
+      "carry": [],
+      "look": "The cut-out's contour drawn on by one pen over or beside the real picture, redrawn on twos when it moves."
+    },
+    {
+      "part": "connector",
+      "move": "carry",
+      "takes": [
+        "drawn",
+        "object",
+        "screen"
       ],
-      "look": "One word large in the open sky over the photo, joined-up script, above the subject."
+      "job": "the viewer notices what leads to what because a line draws between them on its verb",
+      "fails": "An arrow between boxes reads as a flowchart; draw the thing itself acting, or cut between the two.",
+      "code": "engine/src/engine/graphics/ink.ts inkArrow | engine/src/engine/graphics/ink.ts inkPoly | engine/src/engine/graphics/ink.ts drawInk | HF.draw",
+      "composes": [
+        "two parts of any drawing",
+        "a screen capture's two elements",
+        "a label on its curve"
+      ],
+      "covers": [
+        "inkLine"
+      ],
+      "carry": [
+        "the accent arrow of hot air on 'heats'",
+        "a dashed arc"
+      ],
+      "look": "A slightly curved line drawn from its start to its head in about half a second, in the accent."
+    },
+    {
+      "part": "pen-rider",
+      "move": "carry",
+      "takes": [
+        "drawn",
+        "object"
+      ],
+      "job": "the viewer notices someone is drawing this now because a marker rides the line's growing tip",
+      "fails": "A pen on every stroke slows and cartoons it; ride only the first line or the ringed figure.",
+      "code": "engine/src/engine/graphics/ink.ts drawInk | engine/src/engine/graphics/ink.ts inkReveal",
+      "composes": [
+        "a real hand cut-out riding the tip",
+        "a spark at the tip",
+        "any written line or outline"
+      ],
+      "covers": [
+        "inkTip"
+      ],
+      "carry": [
+        "A hot-air balloon drawn in marker on a whiteboard"
+      ],
+      "look": "A marker drawn at the end of the stroke being laid, leaving the frame when the part is done."
     }
   ],
   "not_parts": []
