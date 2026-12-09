@@ -66,9 +66,8 @@ test("time-outs are bounded", () => {
   assert.deepEqual(failsWith({ "budgets.directorMinutes": "lots" }), ["budgets.directorMinutes"]);
 });
 
-test("settings: efforts are checked; FACTORY_ENABLED is the host's", () => {
+test("settings: efforts are checked", () => {
   assert.deepEqual(failsWith({ "models.director.effort": "turbo", "models.tasks.effort": "max", "models.filmView.effort": "" }), ["models.director.effort"], "an effort Claude Code does not know is refused");
-  assert.equal(configWith({ FACTORY_ENABLED: "true" }, "[c.enabled, c.production.enabled, c.host.enabled].every((v) => v === undefined)"), true, "FACTORY_ENABLED belongs to the host pipeline, not the factory");
   assert.deepEqual(failsWith({ "advanced.openrouterBaseUrl": "proxy.example.com" }), ["advanced.openrouterBaseUrl"]);
 });
 
@@ -83,18 +82,17 @@ function runFrom(cwd, vars, code) {
 test("configured paths: a relative one is taken from the factory folder, wherever the process starts; an absolute one is kept", () => {
   const elsewhere = tmp("cwd");
   const state = tmp("state-rel");
-  // the host's folders from .env; the state folder from config.js (machine.stateDir), set before paths.js loads
+  // the state folder from config.js (machine.stateDir), set before paths.js loads
   // (FACTORY_STATE_DIR, tests/_env.js's throwaway, would win over config.js: the child has none)
-  const vars = { FACTORY_HOST_DIR: "..", FACTORY_STATE_DIR: "" };
+  const vars = { FACTORY_STATE_DIR: "" };
   const lib = (p) => JSON.stringify(path.join(ROOT, p));
   const r = runFrom(elsewhere, vars, `require(${lib("config.js")}).machine.stateDir = ${JSON.stringify(path.relative(ROOT, state))};
 const p = require(${lib("lib/util/paths.js")});
-process.stdout.write(JSON.stringify([p.STATE_DIR, p.HOST_ROOT, p.fromFactory("~/a-folder"), p.fromFactory(${JSON.stringify(path.join(elsewhere, "x"))})]));`);
+process.stdout.write(JSON.stringify([p.STATE_DIR, p.fromFactory("~/a-folder"), p.fromFactory(${JSON.stringify(path.join(elsewhere, "x"))})]));`);
   assert.equal(r.status, 0, r.out);
-  const [stateDir, host, home, abs] = JSON.parse(r.out);
+  const [stateDir, home, abs] = JSON.parse(r.out);
   assert.equal(home, path.join(require("node:os").homedir(), "a-folder"), "~ is the home folder");
   assert.equal(stateDir, state);
-  assert.equal(host, path.resolve(ROOT, ".."));
   assert.equal(abs, path.join(elsewhere, "x"));
 });
 

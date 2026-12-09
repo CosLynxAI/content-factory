@@ -1,9 +1,9 @@
 // Preloaded by `npm test` (node --require) and required at the top of every test file, so a file
-// run on its own is isolated too: no .env (the factory's or its host's) reaches a test, no real key or
-// posting flag is set, and every state file, the host folder and the run locks live in a throwaway dir.
+// run on its own is isolated too: no .env reaches a test, no real key or
+// posting flag is set, and every state file and the run locks live in a throwaway dir.
 // Nothing here ever reaches the network.
 //
-// Settings: the .env names (keys, the go-live switches, the Instagram account, the host) are set in
+// Settings: the .env names (keys, the go-live switches, the Instagram account) are set in
 // process.env before config.js loads; every other setting, the channel too, is set on the config object
 // itself (withConfig below), as a buyer edits config.js.
 const fs = require("fs");
@@ -38,12 +38,11 @@ process.on("exit", () => {
   process.exitCode = 1;
 });
 
-// config.js loads factory/.env (or the host's) with dotenv: here that load does nothing, so a test sees
+// config.js loads factory/.env with dotenv: here that load does nothing, so a test sees
 // the defaults and what it sets itself, never the machine's settings (its account, a key).
 require("dotenv").config = () => ({ parsed: {} });
 
 for (const key of ["OPENROUTER_API_KEY", "ELEVENLABS_API_KEY", "ANTHROPIC_API_KEY", "FACTORY_IG_GRAPH_TOKEN", "FACTORY_STORE_KEY", "FACTORY_OWNER_KEY"]) process.env[key] = "";
-process.env.FACTORY_ENABLED = "false";
 // (never the machine's channel.json: lib/channelFile.js; the tests' own channel is laid on below)
 process.env.FACTORY_CHANNEL_FILE = "none";
 // (node --test sets it per file; a file run alone sets it here; never in the runner itself)
@@ -62,8 +61,6 @@ for (const name of fs.readdirSync(os.tmpdir())) {
 const TMP_ROOT = fs.mkdtempSync(path.join(os.tmpdir(), `factory-test-${process.pid}-`));
 // (and it is the temp folder: what the code, a child (a trial, Chrome, bun) or a killed one leaves in os.tmpdir() goes with it)
 for (const key of ["TEMP", "TMP", "TMPDIR"]) process.env[key] = TMP_ROOT;
-process.env.FACTORY_HOST_DIR = path.join(TMP_ROOT, "host");
-fs.mkdirSync(process.env.FACTORY_HOST_DIR);
 
 // The library a test reads (lib/util/paths.js LIBRARY_DIR): a throwaway view of this checkout's library/, so no test writes or
 // deletes in the real one (a run's end deletes the films and recordings it used: lib/store.js cleanRun) and each test file

@@ -117,7 +117,7 @@ The run writes a `wait` line with the wait's own id (`wait`, like `film-1a2b3c4d
 - The time a checkpoint waits counts toward no budget.
 - Stop ends the run at a waiting checkpoint: the wait is recorded as `stopped`, nothing is chosen (never an approval), and the reel started again asks you again. Director's time out does the same, recorded as `timeout`.
 - Holding a reel in the studio is the same hold as `node run.js --hold`, and `--release` frees it.
-- Runs from the command line and a host pipeline's runs are always Autopilot.
+- Runs from the command line are always Autopilot.
 
 ## The channel
 
@@ -284,11 +284,10 @@ A kept film is a draft you own, and a held reel too. You can always take it furt
 
 **New reel** starts `node run.js --make --request <file>` detached from the app ([Making the video you ask for](#making-the-video-you-ask-for)). Closing the browser or the app never stops it. The app finds it again when it opens (`state/runs.jsonl`, the run's own log, and the factory lock).
 
-- A New reel pressed while another run (a host pipeline's too) holds the factory lock is queued (`state/studio-queue.json`). It starts once the factory is free, while the app is open.
+- A New reel pressed while another run holds the factory lock is queued (`state/studio-queue.json`). It starts once the factory is free, while the app is open.
 - One reel waits at a time. New reel is off while one does (Stop cancels it).
 - **Stop** is in the sidebar while a run the app can stop is going, or a reel is queued (and beside the reel being made on Home). It asks you first, then reads **Stopping…** until the run ends. Then it asks the run to stop (`state/studio-stop.json`, read by the run every 2 s). It ends the run at its next step, as Ctrl+C does in its terminal; a film's director session is paused by it, not ended.
 - A make reads the stop too while it sets its channel up. Stopped then, nothing is run. Once its director session has started, the Stop pauses the reel: everything made so far is kept, and **Resume now** (in Waiting for you on Home, at the top of its page and on Final) goes on from there in a fresh director session (`node run.js --resume <job>`).
-- A host pipeline's run is stopped where it runs.
 - A New reel posts by itself only on Autopilot with posting on, once you have rated a reel of the channel 7 or more ([Posting](#posting)).
 
 **A run that died.** A run whose process ends without its last line (the computer turned off, the process killed) shows **Stopped without an end** in Home's Run history. Its view keeps what its job folder holds.

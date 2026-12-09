@@ -36,19 +36,12 @@ test("setup: a key typed in setup reaches this process and its config at once", 
   assert.deepEqual([cfg.keys, env], [{ store: "good", openrouter: "sk-or-v1-x" }, { FACTORY_STORE_KEY: "good", OPENROUTER_API_KEY: "sk-or-v1-x" }], "the downloads, the doctor and the commands setup runs use the new key");
 });
 
-test("setup: the .env is the factory's own, else the host's above it, else a new one of its own", () => {
-  const host = tmp("host");
-  const root = path.join(host, "factory");
+test("setup: the .env is the factory's own, never one in the folder above", () => {
+  const above = tmp("above");
+  const root = path.join(above, "factory");
   fs.mkdirSync(root);
-  assert.equal(envFile(root), path.join(root, ".env"), "neither: a new one of its own");
-  fs.writeFileSync(path.join(host, ".env"), "A=1\n");
-  assert.equal(envFile(root), path.join(root, ".env"), "an unrelated .env above (~/.env, say) is never read or written");
-  fs.writeFileSync(path.join(host, ".env"), "A=1\nFACTORY_ENABLED=true\n");
-  assert.equal(envFile(root), path.join(host, ".env"), "inside a host pipeline");
-  fs.writeFileSync(path.join(host, ".env"), "FACTORY_HOST_DIR=/srv/pipeline\n");
-  assert.equal(envFile(root), path.join(host, ".env"), "a host that names its folder");
-  fs.writeFileSync(path.join(root, ".env"), "A=2\n");
-  assert.equal(envFile(root), path.join(root, ".env"), "its own wins");
+  fs.writeFileSync(path.join(above, ".env"), "A=1\n");
+  assert.equal(envFile(root), path.join(root, ".env"), "a .env above (~/.env, say) is never read or written");
 });
 
 test("setup: each system's install command, and none where only the tool's page can say how", () => {

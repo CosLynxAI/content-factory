@@ -3,8 +3,8 @@
 // │                                                                                                  │
 // │  Three files, one rule each:                                                                     │
 // │    .env          what is secret or differs per machine and must never be committed: API keys,    │
-// │                  the install token, a bought copy's release switch and the host wiring (posting is │
-// │                  a studio switch; the Instagram account is in channel.json).                     │
+// │                  the install token (posting is a studio switch; the Instagram account is in      │
+// │                  channel.json).                                                                  │
 // │    channel.json  your channel: what the reels are about, who they are for, the brand brief and   │
 // │                  its sources. The studio's onboarding (npm start) writes it and its Channel page │
 // │                  edits it; it is laid over section 1 and the sources in 4b (lib/channelFile.js), │
@@ -19,9 +19,7 @@
 // │  Anthropic API key, set on the studio's Machine page).                                           │
 // └──────────────────────────────────────────────────────────────────────────────────────────────────┘
 
-// .env: the factory's own (factory/.env); when it has none, the one in the folder above only when it is the host
-// pipeline's (it sets FACTORY_ENABLED or FACTORY_HOST_DIR: never an unrelated ~/.env), lib/util/envFile.js.
-// Values already in the environment win (a CI secret, a host that loaded its own .env first).
+// .env: the factory's own (factory/.env, lib/util/envFile.js). Values already in the environment win (a CI secret).
 require("dotenv").config({ path: require("./lib/util/envFile").envFile(__dirname), quiet: true });
 const env = (name) => String(process.env[name] ?? "").trim();
 
@@ -390,12 +388,6 @@ const config = {
       debugShots: 14, //          Instagram debug screenshots
       voiceCache: 30, //          cached narration takes
     },
-  },
-
-  // ═══ HOST PIPELINE ═══════════════════════════════════════════════════════════════ (from .env) ═══
-  // Only when the factory runs inside a host pipeline (which itself reads FACTORY_ENABLED).
-  host: {
-    dir: env("FACTORY_HOST_DIR"), //           the host repo; "" = the folder above this one
   },
 };
 

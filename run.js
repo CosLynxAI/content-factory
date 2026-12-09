@@ -1,7 +1,7 @@
 #!/usr/bin/env node
 /**
  * Content factory CLI (nothing is posted to Instagram unless --publish AND posting is on in the studio).
- * Settings: .env (keys, the Instagram account, the host), the studio (the run mode, posting) and config.js (everything
+ * Settings: .env (keys, the Instagram account), the studio (the run mode, posting) and config.js (everything
  * else; section 1 is the channel).
  *
  *   node run.js --make "<brief>" [--url <page>] [--app <address>] [--captures <folder>] [--form <form>]

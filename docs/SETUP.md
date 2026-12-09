@@ -212,12 +212,11 @@ A key is paid from its Console organization's prepaid credits. A Max or Team pla
 cp .env.example .env       # PowerShell: Copy-Item .env.example .env
 ```
 
-`.env` holds only the keys and the host wiring ([every name](CONFIGURATION.md#env)). The brand's own accounts belong to the channel (`channel.accounts`, the studio's **Your accounts** step and Channel page):
+`.env` holds only the keys ([every name](CONFIGURATION.md#env)). The brand's own accounts belong to the channel (`channel.accounts`, the studio's **Your accounts** step and Channel page):
 
 1. **Keys:** `OPENROUTER_API_KEY` (it starts with `sk-or-v1-`) or `ELEVENLABS_API_KEY` gives the reels ElevenLabs's voices and the hook's audition. With neither, the doctor WARNs and the reels are still made. Kokoro-82M narrates them on this machine (downloaded and tested on the first run that needs it). Where it cannot run, they are unnarrated (music, effects and on-screen type). Leave a line empty when you have no key.
 
    `FIGMA_TOKEN` is for a brand that keeps its look in Figma. Make your own token (Figma, Settings, Security, Personal access tokens, scope `file_content:read`). The Channel page's Brand kit card then reads a Figma link into the kit. The token goes to api.figma.com only.
-2. **Host:** leave `FACTORY_HOST_DIR` blank. It is only for a factory run inside another pipeline.
 
 **Make the channel yours in the studio.** The first time the studio opens with no `channel.json`, Home offers its setup. There are two ways in:
 
