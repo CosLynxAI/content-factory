@@ -6,7 +6,12 @@ const assert = require("node:assert/strict");
 const fs = require("node:fs");
 const path = require("node:path");
 const { tmp } = require("./_fixtures");
-const { setEnv, writeEnv, envFile, installCommand, fixFor, refreshPath, runFix, step, signIn } = require("../lib/setup");
+const { setEnv, writeEnv, envFile, installCommand, fixFor, refreshPath, runFix, step, signIn, missingPackages } = require("../lib/setup");
+
+test("setup: installed packages count as installed, also those whose exports hide package.json (sharp, kokoro-js)", () => {
+  assert.deepEqual(missingPackages(), [], "every dependency of an installed copy");
+  assert.deepEqual(missingPackages(["sharp", "no-such-package-xyz"]), ["no-such-package-xyz"]);
+});
 
 test("setup: a key is set on its own line, kept literally; every other line, comment and blank stays as it was", () => {
   const text = "# Keys\nOPENROUTER_API_KEY=\nOTHER_KEY=old\n\n# Instagram\nFACTORY_IG_USERNAME=your_account";
