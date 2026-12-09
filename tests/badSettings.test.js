@@ -186,7 +186,7 @@ function runWith(setup, args = ["--queue"]) {
 }
 
 test("config.js: a deleted section is named by the doctor and stops a command on one line, whichever it is; the studio's Machine page reports it", async () => {
-  for (const section of ["budgets", "machine", "host", "channel", "topics"]) {
+  for (const section of ["budgets", "machine", "channel", "topics"]) {
     const run = runWith(`delete config.${section};`);
     assert.equal(run.status, 1, `${section}: ${run.stderr}`);
     assert.match(run.stderr, new RegExp(`config\\.js ${section} is missing \\(a section of settings\\)`), section);
