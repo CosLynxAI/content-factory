@@ -2,7 +2,7 @@
 
 The factory reads three files.
 
-- **`.env`** holds what is secret or differs per machine: API keys, the free install token and the host-pipeline wiring. Posting is a studio switch, and the Instagram account is in `channel.json`.
+- **`.env`** holds what is secret or differs per machine: API keys and the free install token. Posting is a studio switch, and the Instagram account is in `channel.json`.
 - **`config.js`** holds how the system works, as plain values. Each value has a one-line comment with its units and allowed values. It ships in git, and its section 1 is only the channel's empty template.
 - **`channel.json`**, beside it, holds your channel. The studio's onboarding (`npm start`) writes it and its Channel page edits it, so you never edit `config.js` to make the channel theirs ([channel](#channel)).
 
@@ -17,11 +17,11 @@ flowchart LR
     DOC -.->|"a FAIL stops every command"| RUN
 ```
 
-- `config.js` loads the factory's own `.env`. When there is none, it loads the `.env` in the folder above, but only when that one belongs to a host pipeline (it sets `FACTORY_ENABLED` or `FACTORY_HOST_DIR`). An unrelated one there (`~/.env`, say) is never read, and setup never writes to it. `npm run setup` gives a standalone clone its own `.env` (a copy of `.env.example`). A value already in the environment wins over the file (a CI secret, or a host that loaded its own `.env` first).
+- `config.js` loads the factory's own `.env`, never one in another folder (`~/.env`, say). `npm run setup` gives a standalone clone its own `.env` (a copy of `.env.example`). A value already in the environment wins over the file (a CI secret).
 - `config.js` reads nothing from the environment except the `.env` names below. Child processes are the one exception. Every render is handed the render workers and GPU backend from `config.machine` explicitly.
 - `npm run doctor` checks every value against a type and range schema (`SCHEMA` in `lib/doctor.js`, which holds exactly the settings on this page). It warns on a key `config.js` does not know, which is usually a typo. A wrong value is a FAIL. Every CLI command refuses to start on one, and names the value and what it takes. A form's `seconds` need at least 6 s between its ends.
 
-**Contents:** [.env](#env) · [Recipes](#recipes) · [channel](#channel) · [instagram](#instagram) · [production](#production) · [topics](#topics) · [models](#models) · [budgets](#budgets) · [sources](#sources) · [voice](#voice) · [film](#film) · [music](#music) · [machine](#machine) · [quality](#quality) · [advanced](#advanced) · [host pipeline](#host-pipeline) · [For a company's account](#for-a-companys-account)
+**Contents:** [.env](#env) · [Recipes](#recipes) · [channel](#channel) · [instagram](#instagram) · [production](#production) · [topics](#topics) · [models](#models) · [budgets](#budgets) · [sources](#sources) · [voice](#voice) · [film](#film) · [music](#music) · [machine](#machine) · [quality](#quality) · [advanced](#advanced) · [For a company's account](#for-a-companys-account)
 
 ## .env
 
@@ -37,8 +37,6 @@ Copy `.env.example` to `.env`. The doctor looks at these by name only and never 
 | Claude | `ANTHROPIC_API_KEY` | Optional. An Anthropic Console API key (platform.claude.com/settings/keys, starts with `sk-ant-`). It is used only as the studio's Machine page says ([plan or API key](#claude-your-plan-or-an-api-key)), and only the factory's `claude -p` calls get it | `keys.anthropic` |
 | Instagram stats | `FACTORY_IG_GRAPH_TOKEN` | Optional. An Instagram API token for the full stats ([Stats](#stats)) | `instagram.graphToken` |
 | | `FACTORY_IG_USER_ID` | Optional. The account id, needed only with a Facebook Login token | `instagram.graphUser` (else `me`) |
-| Host | `FACTORY_ENABLED` | The host pipeline reads it from its own `.env`. `true` ends each host run with a factory pass | (the host) |
-| | `FACTORY_HOST_DIR` | The host repository (default: the folder above this one) | `host.dir` |
 
 Four more names come from the environment and never from `.env.example`:
 
@@ -483,10 +481,6 @@ The film engine is the only renderer. It needs bun, its packages (`npm run engin
 | `keepDays.quarantine` | `14` | Library files set aside by the library guard |
 | `keepDays.debugShots` | `14` | Instagram debug screenshots |
 | `keepDays.voiceCache` | `30` | Cached narration takes |
-
-### host pipeline
-
-This applies only when the factory runs inside a host pipeline. It reads `host.dir` from `.env` (`FACTORY_HOST_DIR`, default the folder above). Each host run ends with a factory pass that posts the next reel that waits, while posting is on.
 
 ## For a company's account
 

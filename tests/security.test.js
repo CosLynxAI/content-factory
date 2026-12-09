@@ -326,13 +326,13 @@ test("the director's tool policy: WebFetch, secrets (all of ~/.claude), the libr
   const commands = require("../lib/agentCommands");
   const library = require("../lib/library");
   const policy = require("../lib/util/agentPolicy");
-  const { HOST_ROOT } = require("../lib/util/paths");
+  const { FACTORY_ROOT } = require("../lib/util/paths");
   const ws = path.join(os.tmpdir(), "jobs", "agent-pdoom");
   // the web: search, and public pages through the factory's reader alone; never WebFetch
   assert.ok(commands.agentToolSet().includes("WebSearch") && !commands.agentToolSet().includes("WebFetch"));
   const denied = commands.agentDenied(ws);
   const rp = policy.rulePath;
-  for (const r of ["WebFetch", `Edit(${rp(library.LIB)}/**)`, `Read(${rp(HOST_ROOT)}/.env)`, `Read(${rp(path.join(os.homedir(), "chrome-debug"))}/**)`, `Read(${rp(path.join(os.homedir(), ".ssh"))}/**)`, `Edit(${rp(ws)}/node_modules/**)`, `Edit(${rp(ws)}/package.json)`]) assert.ok(denied.includes(r), r);
+  for (const r of ["WebFetch", `Edit(${rp(library.LIB)}/**)`, `Read(${rp(FACTORY_ROOT)}/.env)`, `Read(${rp(path.join(os.homedir(), "chrome-debug"))}/**)`, `Read(${rp(path.join(os.homedir(), ".ssh"))}/**)`, `Edit(${rp(ws)}/node_modules/**)`, `Edit(${rp(ws)}/package.json)`]) assert.ok(denied.includes(r), r);
   for (const g of ["scripts/**", "vite.config.*", "src/format*", "bunfig.toml"]) assert.ok(denied.includes(`Edit(${rp(ws)}/${g})`), g);
   assert.ok(denied.includes(`Read(${rp(process.env.CLAUDE_CONFIG_DIR || path.join(os.homedir(), ".claude"))}/**)`), "all of ~/.claude");
   assert.equal(policy.rulePath("C:\\Users\\x\\a b"), process.platform === "win32" ? "//c/Users/x/a b" : policy.rulePath("C:\\Users\\x\\a b"));

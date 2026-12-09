@@ -14,7 +14,7 @@ Every film is made by two sessions (`lib/directorSession.js`): an agent on the `
 
 Settings come from `config.js`, which loads `.env`; its section 1 is the channel (`channel.json`), read through `lib/channel.js`. `lib/doctor.js` validates the settings before any command runs. `lib/forms.js` holds what a reel is (its form: explainer, product, showreel, launch-story, story, launch, brandfilm, testimonial or teaser). Every Claude Code session the launcher starts goes through `lib/opus.js`: `claude -p --safe-mode` on the plan, or an Anthropic API key when the studio says so, at the model and effort of its stage, with a receipt kept of each.
 
-A host pipeline calls `index.runCycle()`, which posts the next reel that waits when posting is on and makes none; `index.stop()` and `opus.abortAll()` end it on shutdown.
+`node run.js --publish` and the studio's Post now post a reel that waits through `index.publishDue()`; `index.stop()` and `opus.abortAll()` end a run on shutdown.
 
 ```mermaid
 flowchart TD
@@ -27,7 +27,8 @@ flowchart TD
     SK --> TV["tools/verbs.js<br/>node run.js &lt;verb&gt;"]
     TV --> FE["filmEngine.js · hfguard.js<br/>engine/"] & MED["grab · capture · lift · vault"] & SND["voice · music · sfx · mix"] & FJ["filmJudge.js<br/>judge record"] & CK["checkpoints.js<br/>ask"]
     DS --> Q["queue.js<br/>the ledger"]
-    HOST["host pipeline"] -->|"runCycle"| IDX["index.js<br/>upkeep · publish"]
+    CLI -->|"--publish"| IDX["index.js<br/>upkeep · publish"]
+    APP -->|"Post now"| IDX
     IDX --> IG["instagramChrome.js<br/>publisher (Claude in Chrome)"] & INS["insights.js<br/>stats"]
 ```
 
@@ -37,8 +38,8 @@ Several entry modules lean on focused modules, shown indented under them.
 
 ```
 run.js                the CLI; --make makes a film, --resume goes on with a paused one, --studio serves the app (lib/studio/), help lists the toolbox
-config.js             every setting: section 1 the channel; .env's keys, go-live switch, account and host wiring
-                      (this folder's .env, else the host pipeline's); plain commented values for the rest
+config.js             every setting: section 1 the channel; .env's keys, go-live switch and account
+                      (this folder's .env); plain commented values for the rest
 .agents/skills/       the skills any agent follows: prep, build, story, look-review, beat-builder, material-scout, gold-study, film-judge, research, onboard, post
 lib/
   make.js             one way in: the make's request, the channel it is made on (makeChannel.js for a new one), its
@@ -53,8 +54,7 @@ lib/
   tools/              the toolbox: index.js runs a verb (its budget, its receipt in calls.jsonl, TOOLS.md), verbs.js
                       wraps today's functions and commands as verbs
   index.js            upkeep and posting: the finished jobs' upkeep (pruneState), parking the oldest reels waiting for
-                      sign-off when the disk is under its floor (parkPending), a stop, publishNow and publishDue, and
-                      the host pipeline's runCycle
+                      sign-off when the disk is under its floor (parkPending), a stop, publishNow and publishDue
   events.js           the run's event log (state/runs.jsonl, state/runs/<run>.jsonl, <job>/events.jsonl): preflight, the
                       director, its checkpoints C1, C2 and C4 and the post, each step's start, end, notes, waits, failures and files
   checkpoints.js      the owner's checkpoints (the ask verb): the run mode, the wait, the owner's decision or the
@@ -179,7 +179,7 @@ lib/
     zip.js            a small ZIP writer and reader for a film's project and a review pack
     pdfText.js        the text of a PDF with no PDF library, for a brand guide sent as a PDF
     wav.js, text.js, hash.js      WAV writing and noise, word helpers, short stable hashes
-    paths.js, log.js, banned.js   state and host paths (and the guard that keeps tests off the live state/),
+    paths.js, log.js, banned.js   state, library and tool paths (and the guard that keeps tests off the live state/),
                                   the logger, the banned-word list and its matcher
 engine/               the film engine: ENGINE.md, src/engine (core, seams, hand-offs, the cutaway, the
                       legibility checks on every string a frame draws and their reading time),

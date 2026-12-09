@@ -681,27 +681,20 @@ test("studio: one New reel waits in the queue at a time: another while one is qu
   }
 });
 
-test("studio: Stop asks the run going on to stop (a file naming its pid, read at its next step), never the host pipeline's run", async () => {
+test("studio: Stop asks the run going on to stop (a file naming its pid, read at its next step)", async () => {
   const studio = await openStudio({ jobs: tmp("jobs") });
   const had = fs.existsSync(events.RUNS) ? fs.readFileSync(events.RUNS) : null;
   fs.rmSync(control.STOP, { force: true });
   try {
-    for (const who of ["main pipeline", "app"]) {
-      fs.writeFileSync(events.RUNS, `${JSON.stringify({ t: new Date().toISOString(), kind: "start", run: `run-${who}`, who, pid: process.pid })}
+    fs.writeFileSync(events.RUNS, `${JSON.stringify({ t: new Date().toISOString(), kind: "start", run: "run-app", who: "app", pid: process.pid })}
 `);
-      await withFactoryLock("cycle", async () => {
-        const cur = jsonOf(await call(studio, "/api/state")).current;
-        assert.deepEqual([cur.run, cur.who, cur.live], [`run-${who}`, who, true]);
-        const r = await call(studio, "/api/stop", { method: "POST" });
-        if (who === "app") {
-          assert.deepEqual([r.status, jsonOf(r).stopping], [200, process.pid]);
-          assert.equal(JSON.parse(fs.readFileSync(control.STOP, "utf8")).pid, process.pid);
-        } else {
-          assert.equal(r.status, 409);
-          assert.equal(fs.existsSync(control.STOP), false, "the host pipeline is stopped where it runs");
-        }
-      });
-    }
+    await withFactoryLock("cycle", async () => {
+      const cur = jsonOf(await call(studio, "/api/state")).current;
+      assert.deepEqual([cur.run, cur.who, cur.live], ["run-app", "app", true]);
+      const r = await call(studio, "/api/stop", { method: "POST" });
+      assert.deepEqual([r.status, jsonOf(r).stopping], [200, process.pid]);
+      assert.equal(JSON.parse(fs.readFileSync(control.STOP, "utf8")).pid, process.pid);
+    });
   } finally {
     await studio.close();
     fs.rmSync(control.STOP, { force: true });
@@ -1006,7 +999,7 @@ test("checkpoints: the time running out gives the fallback (and writes it first:
   assert.deepEqual(auto.map((l) => [l.step, l.kind, l.checkpoint, l.decided, l.by, l.wait]), [["C1", "note", "concepts", "A", "director", null], ["C4", "note", "film", "done", "judge", null]], "recorded, and nothing waited");
   assert.equal(fs.existsSync(path.join(dir3, "decisions")), false, "no decision file: no wait to bind it to");
   await assert.rejects(asApp(dir3, "autopilot", () => checkpoints.ask("concepts", { choices: ["A"], fallback: "A", by: "owner" })), /by is one of director, judge/, "Autopilot never answers as the owner");
-  assert.equal(checkpoints.mode(), "autopilot", "a run not started by the studio (a host pipeline's, the CLI's)");
+  assert.equal(checkpoints.mode(), "autopilot", "a run not started by the studio (the CLI's)");
   assert.ok(checkpoints.waitedIn(dir) >= 50 && checkpoints.waitedIn(dir3) === 0, "the time the owner was waited for is kept in the job, for the clocks to leave out");
   // (a wait longer than one command: ask returns its wait id once maxMs is up, and waitFor goes on with it, as often as needed)
   const dir4 = tmp("job");

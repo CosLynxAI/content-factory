@@ -284,7 +284,7 @@ test("doctor: .env.example names exactly what config.js reads from .env, and its
   const ex = require("dotenv").parse(text);
   const source = fs.readFileSync(path.join(ROOT, "config.js"), "utf8");
   const read = new Set([...source.matchAll(/env\("([A-Z0-9_]+)"\)|process\.env\.([A-Z0-9_]+)/g)].map((m) => m[1] || m[2]));
-  assert.deepEqual(Object.keys(ex).filter((k) => k !== "FACTORY_ENABLED").sort(), [...read].sort(), "FACTORY_ENABLED is the host's own");
+  assert.deepEqual(Object.keys(ex).sort(), [...read].sort());
   assert.ok(!Object.keys(ex).some((k) => /^FACTORY_(CHANNEL|CONTACT)/.test(k)), "the channel lives in config.js section 1, never in .env");
   const by = byName(doctor.checkEnv(ex, config));
   assert.equal(by.voice.level, "WARN", "a copy with no key still makes reels");
