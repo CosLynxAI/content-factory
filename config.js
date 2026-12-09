@@ -3,8 +3,8 @@
 // │                                                                                                  │
 // │  Three files, one rule each:                                                                     │
 // │    .env          what is secret or differs per machine and must never be committed: API keys,    │
-// │                  the install token and a bought copy's release switch (posting is                │
-// │                  a studio switch; the Instagram account is in channel.json).                     │
+// │                  the install token (posting is a studio switch; the Instagram account is in      │
+// │                  channel.json).                                                                  │
 // │    channel.json  your channel: what the reels are about, who they are for, the brand brief and   │
 // │                  its sources. The studio's onboarding (npm start) writes it and its Channel page │
 // │                  edits it; it is laid over section 1 and the sources in 4b (lib/channelFile.js), │
