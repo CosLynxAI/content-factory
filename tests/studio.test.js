@@ -53,6 +53,23 @@ function call(studio, p, { method = "GET", headers = {}, token = "t0ken" } = {})
 }
 const jsonOf = (r) => JSON.parse(r.body.toString("utf8"));
 
+test("a missing voice sample leaves the studio serving later samples", async (t) => {
+  const studio = await openStudio();
+  t.after(() => studio.close());
+  const sample = path.join(tmp("voice-sample"), "sample.wav");
+  t.mock.method(require("../lib/voice"), "sample", async () => sample);
+  const missing = await call(studio, "/api/voice/sample?name=test");
+  assert.equal(missing.status, 404);
+
+  const audio = Buffer.from("RIFF");
+  fs.writeFileSync(sample, audio);
+  const found = await call(studio, "/api/voice/sample?name=test");
+  assert.equal(found.status, 200);
+  assert.equal(found.headers["content-type"], "audio/wav");
+  assert.equal(found.headers["cache-control"], "private, max-age=86400");
+  assert.deepEqual(found.body, audio);
+});
+
 /** The first `n` events a stream sends (after `then()` runs, once it is open). */
 function sse(studio, p, n, then = () => {}) {
   return new Promise((resolve, reject) => {
