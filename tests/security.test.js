@@ -84,6 +84,15 @@ test("hfguard: a beat renders only as a staged copy that can reach nothing: URLs
   fs.mkdirSync(path.join(ws, "hf", "nohead"), { recursive: true });
   fs.writeFileSync(path.join(ws, "hf", "nohead", "index.html"), "<body></body>");
   refused("nohead", /no <head>/);
+  // (a <header>, a commented <head> or one after <body> is no head: the CSP would land in the body, where Chrome ignores it)
+  for (const [name, html] of [["header", "<html><body><header id=x></header></body></html>"], ["comment", "<!-- <head> --><body></body>"], ["late", "<html><body><head></head></body></html>"]]) {
+    beat(name, html);
+    refused(name, /no <head>/);
+    assert.throws(() => hf.pageFor(html, [1080, 1920]), /no <head>/, name);
+  }
+  const withCsp = hf.pageFor('<!-- <head> --><html><head lang="en"><title>t</title></head><body><header></header></body></html>', [1080, 1920]);
+  assert.match(withCsp, /<head lang="en">\n<meta http-equiv="Content-Security-Policy"/);
+  assert.equal(withCsp.match(/Content-Security-Policy/g).length, 1);
   for (const name of ["../x", "A", "", "a b"]) assert.throws(() => hf.checkBeat(ws, name), /a-z, 0-9 and dashes/, name);
   assert.throws(() => hf.checkBeat(ws, "missing"), /no folder hf\/missing/);
   // the arguments are the gate's, whatever is asked
