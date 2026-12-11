@@ -533,3 +533,26 @@ test("toolbox docs: every format example in help <verb> passes the reader that t
   assert.deepEqual([look.overall, look.axes.ai_look, look.ask[0].delivered, look.root_causes[0].beat], [7, 6, true, "b1-hook"]);
 });
 
+
+
+test("toolbox: inherited Object properties are not verbs", async (tt) => {
+  const ws = tmp("tools-inherited-props");
+  for (const name of ["constructor", "toString"]) {
+    const out = [];
+    assert.equal(await tools.run(name, [], { ws, print: (s) => out.push(s) }), 2);
+    assert.match(out.join("\n"), new RegExp(`no verb "${name}"`));
+  }
+  assert.deepEqual(tools.calls(ws), []);
+});
+
+test("toolbox cli: help for an inherited Object property is refused", async () => {
+  const logged = [];
+  const log = console.log;
+  console.log = (s) => logged.push(s);
+  try {
+    assert.equal(await tools.cli(["help", "constructor"]), 2);
+  } finally {
+    console.log = log;
+  }
+  assert.match(logged.join("\n"), /no verb "constructor"/);
+});
