@@ -18,7 +18,7 @@
  * shipped licence file that git carries is in the tree, no doc links to and no shipped file requires what does not
  * ship, no file is a user's own (.env, channel.json, brand/), and no shipped file path or content matches an identity
  * pattern (owner/scan-patterns.txt, git-ignored, one regex a line, a "text:" prefix for text files only; missing: the run
- * fails, unless --test) or a local path (a drive letter, Users and a name, as on Windows or macOS), nor names a source withheld in every form
+ * fails, unless --test) or a Windows, macOS, or Linux home path, nor names a source withheld in every form
  * (WITHHELD). The version is package.json's, or --version (written into the tree's package.json). Exits 1 on any
  * problem, leaving the tree uncommitted to inspect: fix it here, commit, and run it again into the same folder.
  */

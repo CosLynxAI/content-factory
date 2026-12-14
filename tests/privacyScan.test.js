@@ -85,9 +85,26 @@ test("with no patterns file only local paths are checked, silently", () => {
   assert.equal(staged(dir).status, 1);
 });
 
+test("Linux home paths fail in staged files, tracked files and commit messages", () => {
+  const dir = repo(null);
+  const localPath = "/home/example-user/project/file.js";
+  put(dir, "a.txt", `stack trace\n${localPath}\n`);
+  for (const mode of ["--staged", "--all"]) {
+    const result = run(dir, mode);
+    assert.equal(result.status, 1, mode);
+    assert.match(result.stderr, /a\.txt:2:/);
+    assert.doesNotMatch(result.stderr, /example-user/);
+  }
+  fs.writeFileSync(path.join(dir, "msg"), `fix: stack trace\n${localPath}\n`);
+  const message = run(dir, "--message", "msg");
+  assert.equal(message.status, 1);
+  assert.match(message.stderr, /commit message:2:/);
+  assert.doesNotMatch(message.stderr, /example-user/);
+});
+
 test("a <name> placeholder in a local path passes", () => {
   const dir = repo(null);
-  put(dir, "a.txt", "e.g. /Users/<name>/project and C:\\Users\\<name>\\project\n");
+  put(dir, "a.txt", "e.g. /home/<name>/project, /Users/<name>/project and C:\\Users\\<name>\\project\n");
   assert.equal(staged(dir).status, 0);
 });
 
