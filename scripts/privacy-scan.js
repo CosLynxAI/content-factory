@@ -17,8 +17,8 @@ const ROOT = path.resolve(__dirname, "..");
 const NL = String.fromCharCode(10);
 
 // Local paths: never in a shipped file or file name. Names, handles and addresses are in owner/scan-patterns.txt, never listed here.
-// (a <placeholder> right after Users\ or /Users/ is documentation, not a path)
-const LOCAL_PATHS = [/[A-Za-z]:\\+Users\\+(?![\\<])/i, /\/Users\/(?!<)[^/\s]+\//];
+// A <placeholder> after Users\, /Users/, or /home/ is documentation.
+const LOCAL_PATHS = [/[A-Za-z]:\\+Users\\+(?![\\<])/i, /\/Users\/(?!<)[^/\s]+\//, /\/home\/(?!<)[^/\s]+\//];
 
 /**
  * The identity patterns of `file` (one regex a line, case-insensitive; blank lines and # comments skipped; a "text:" prefix

@@ -116,13 +116,14 @@ test("make-release: HEAD's files less the internal (owner/ among it), nothing re
 });
 
 test("make-release: a file the library withholds, a gap, a file or path matching an identity or local-path pattern, a withheld source, a doc's link or a require to what does not ship, or a release check problem, fails it", async () => {
-  const root = repo({ ...FILES, "channel.json": "{}\n", "brand/fonts/x.ttf": "font", "lib/a.js": '// by Zork10\nrequire("./owner/stage");\n', "lib/b.js": "// C:\\Users\\x\\y\n", "lib/blorf.js": "x\n", "docs/STUDIO.md": "write to someone@quuxlabs.com\n", "docs/SECURITY.md": "rebuilt from what " + NC + " showed\n", "owner/notes.md": NC + ", Zork10\n", "lib/feed.xml": "Jimi Hendrix\n", 
+  const root = repo({ ...FILES, "channel.json": "{}\n", "brand/fonts/x.ttf": "font", "lib/a.js": '// by Zork10\nrequire("./owner/stage");\n', "lib/b.js": "// C:\\Users\\x\\y\n", "lib/blorf.js": "x\n", "docs/STUDIO.md": "write to someone@quuxlabs.com\n", "docs/SECURITY.md": "rebuilt from what " + NC + " showed\n", "owner/notes.md": NC + ", Zork10\n", "lib/feed.xml": "Jimi Hendrix\n",
+    "lib/local.js": "// /home/example-user/project/file.js\n",
     "README.md": '[Setup](docs/SETUP.md), [the launch notes](owner/docs/NOTES.md#steps), [a site](https://example.com), `[code](x.md)`, <img src="docs/assets/a.jpg"> <img src="docs/assets/gone.jpg">\n', "library/videos/gold-x/hook.jpg": "jpg", "library/videos/theirs/prompt.md": "theirs\n" });
   const out = path.join(tmp("release-out"), "tree");
   const r = await makeRelease({ root, out, check: () => ({ problems: ["sfx/x.mp3: ships with no credit"], shipped: [] }), gaps: () => ["library/craft/menu.json (a) names library/videos/nc/prompt.md"] });
   assert.deepEqual(JSON.parse(fs.readFileSync(path.join(out, "library/store.json"), "utf8")), FILES["library/store.json"], "the store's list as it is");
   const named = r.problems.filter((p) => p.startsWith("matches an identity"));
-  assert.deepEqual(named.map((p) => p.split(": ")[1]), ["docs/STUDIO.md:1", "lib/a.js:1", "lib/b.js:1", "lib/blorf.js:path"], "a path is scanned as well as contents; Hendrix is not a hit, and owner/ is not scanned");
+  assert.deepEqual(named.map((p) => p.split(": ")[1]), ["docs/STUDIO.md:1", "lib/a.js:1", "lib/b.js:1", "lib/blorf.js:path", "lib/local.js:1"], "a path is scanned as well as contents; Hendrix is not a hit, and owner/ is not scanned");
   assert.deepEqual(r.problems.filter((p) => /withheld source/.test(p)), ["names a withheld source: docs/SECURITY.md:1: lemo-?wake"]);
   assert.deepEqual(r.problems.filter((p) => /does not ship/.test(p)), ["a doc links to what does not ship: README.md: owner/docs/NOTES.md", "a doc links to what does not ship: README.md: docs/assets/gone.jpg", "a shipped file loads what does not ship: lib/a.js: ./owner/stage"], "a link outside, in code or to what ships is none");
   assert.ok(r.problems.includes("release check: sfx/x.mp3: ships with no credit"));
@@ -170,7 +171,7 @@ test("make-release: the identity patterns come from owner/scan-patterns.txt: a m
   const r = await makeRelease({ root, out: path.join(tmp("release-out"), "t2"), check: clean, gaps: noGaps, test: true });
   assert.deepEqual([r.problems, r.committed], [[], true], "a test tree needs no identity file");
   const loaded = release.loadPatterns(path.join(repo(FILES), "owner", "scan-patterns.txt"));
-  assert.deepEqual([loaded.text.length, loaded.binary.length], [5, 4], "text: patterns skip binary files; the local paths are always in");
+  assert.deepEqual([loaded.text.length, loaded.binary.length], [6, 5], "text: patterns skip binary files; the local paths are always in");
 });
 
 test("the release names no withheld source: every tracked file that ships, the store, the recipes and the verdicts; owner/ never ships", () => {
