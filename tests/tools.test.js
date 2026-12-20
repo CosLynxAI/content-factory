@@ -393,9 +393,13 @@ test("toolbox ask: a studio checkpoint; in Autopilot the fallback at once, recor
   const ws = tmp("tools-ask");
   const out = [];
   const print = (s) => out.push(s);
+  // A following flag is not a question. Refuse before recording a checkpoint.
+  await assert.rejects(VERBS.ask.run(["concepts", "--question", "--choices", "a|b"], { ws }), (e) => e.refused && /^ask takes --question/.test(e.message));
   assert.equal(await tools.run("ask", ["concepts", "--question", "Which direction?", "--choices", "a|b", "--fallback", "b"], { ws, print }), 0);
   assert.equal(out[0], "concepts: b (by: director)");
-  const noted = fs.readFileSync(path.join(ws, "events.jsonl"), "utf8").trim().split("\n").map((l) => JSON.parse(l)).find((l) => l.kind === "note");
+  const notes = fs.readFileSync(path.join(ws, "events.jsonl"), "utf8").trim().split("\n").map((l) => JSON.parse(l)).filter((l) => l.kind === "note");
+  assert.equal(notes.length, 1, "only the valid question records a checkpoint");
+  const [noted] = notes;
   assert.deepEqual([noted.step, noted.checkpoint, noted.decided, noted.by], ["C1", "concepts", "b", "director"]);
   // (no skill asks the script or the film: only the concepts are asked)
   for (const args of [["treatment", "--question", "q"], ["film", "--question", "q"], ["post", "--question", "q"], ["board", "--question", "q"], ["concepts"], ["concepts", "--question", "q", "--choices", "a|b", "--fallback", "maybe"]]) assert.equal(await tools.run("ask", args, { ws, print }), 2, args.join(" "));
