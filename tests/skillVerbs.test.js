@@ -81,6 +81,13 @@ test("caption: the agent's caption is checked against Instagram's limits, its ma
   assert.equal((await run("caption", [answer(ws, said, "caption.txt")], ws)).code, 0);
   assert.match(fs.readFileSync(path.join(job, "caption.txt"), "utf8"), /\n\nCredits: Photo: A\. Person \(CC BY\); Post: X\n\n#bridges/);
   assert.equal((await run("caption", [answer(ws, said, "caption.txt"), "--job", "no-such-job"], ws)).code, 2);
+  // (a film's session reaches its own job only: another job's caption is never written from it)
+  const other = path.join(path.dirname(job), "2026-01-01-other-reel-abc123");
+  fs.mkdirSync(other, { recursive: true });
+  const cross = await run("caption", [answer(ws, said, "caption.txt"), "--job", path.basename(other)], ws);
+  assert.deepEqual([cross.code, /another job/.test(cross.out), fs.existsSync(path.join(other, "caption.txt"))], [2, true, false]);
+  assert.equal((await run("caption", [answer(ws, said, "caption.txt"), "--job", path.basename(job)], ws)).code, 0, "its own job by name is fine");
+  fs.rmSync(other, { recursive: true, force: true });
   // (--cover: a frame of the job's reel.mp4 becomes cover.jpg; refused with no reel or a bad second)
   assert.equal((await run("caption", [answer(ws, said, "caption.txt"), "--cover", "1"], ws)).code, 2);
   require("../lib/util/media").ffmpeg(["-f", "lavfi", "-i", "testsrc2=size=108x192:rate=30:duration=2", "-pix_fmt", "yuv420p", path.join(job, "reel.mp4")]);

@@ -89,8 +89,9 @@ test("a press whose words name a change is refused; a sign-in, a view or a filte
   for (const words of ["Create reel", "Delete project", "Sign out", "Log out", "Publish", "Send invite", "Pay now", "Save changes", "Cancel subscription"]) assert.match(words, app.CHANGE, words);
   for (const words of ["Sign in", "Log in", "Revenue", "Acquisition", "Last 30 days", "Posts", "Compare"]) assert.doesNotMatch(words, app.CHANGE, words);
   // (a key that deletes, saves or sends is the same change with no words: refused before Chrome starts)
-  for (const key of ["Delete", "Backspace", "Control+S", "Cmd+s", "Meta+Enter", "Ctrl+Shift+S"]) assert.throws(() => app.stepsOf([`key:${key}`], "http://localhost:8787"), /a capture only looks/, key);
-  for (const key of ["Enter", "Escape", "Control+K", "ArrowDown", "Shift+Tab"]) assert.equal(app.stepsOf([`key:${key}`], "http://localhost:8787").length, 1, key);
+  // (a plain Enter or Space sends a typed message or presses the focused button)
+  for (const key of ["Delete", "Backspace", "Control+S", "Cmd+s", "Meta+Enter", "Ctrl+Shift+S", "Enter", "Space"]) assert.throws(() => app.stepsOf([`key:${key}`], "http://localhost:8787"), /a capture only looks/, key);
+  for (const key of ["Escape", "Control+K", "ArrowDown", "Shift+Tab"]) assert.equal(app.stepsOf([`key:${key}`], "http://localhost:8787").length, 1, key);
 });
 
 test("the capture proxy lets the app's own host and port through, local or not, and nothing else", async () => {
@@ -125,7 +126,7 @@ test("a test account (channel.product.demo true): presses and keys that change i
   for (const demo of [undefined, false]) {
     await withConfig({ "channel.product": { ...config.channel.product, app: at, demo } }, () => {
       assert.equal(app.testAccount(), false);
-      assert.throws(() => app.stepsOf(["key:Backspace"]), /a capture only looks/, String(demo));
+      for (const k of ["key:Backspace", "key:Enter", "key:Space", "key:Control+S"]) assert.throws(() => app.stepsOf([k]), /a capture only looks/, `${k} ${demo}`);
     });
   }
   await withConfig({ "channel.product": { ...config.channel.product, app: at, demo: true } }, () => {
